@@ -1,1061 +1,1061 @@
 [
-  {
-    "columnNumber": 12,
-    "era": "Modern era",
-    "techCost": 1800,
-    "buildingCost": 350,
-    "wonderCost": 900,
-    "techs": [
-      {
-        "name": "Small Arms Modernization",
-        "row": 20,
-        "cost": 1800,
-        "prerequisites": [
-          "Combustion"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Assault Rifle Doctrine",
-        "row": 21,
-        "cost": 1900,
-        "prerequisites": [
-          "Small Arms Modernization"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Modern Infantry Tactics",
-        "row": 22,
-        "cost": 2000,
-        "prerequisites": [
-          "Assault Rifle Doctrine"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Mechanized Infantry Doctrine",
-        "row": 23,
-        "cost": 2100,
-        "prerequisites": [
-          "Combustion"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Armored Personnel Carriers",
-        "row": 24,
-        "cost": 2100,
-        "prerequisites": [
-          "Mechanized Infantry Doctrine"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Infantry Fighting Vehicles",
-        "row": 25,
-        "cost": 2500,
-        "prerequisites": [
-          "Armored Personnel Carriers",
-          "Computers"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Portable Anti-Tank Weapons",
-        "row": 26,
-        "cost": 1900,
-        "prerequisites": [
-          "Small Arms Modernization"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Guided Anti-Tank Missiles",
-        "row": 27,
-        "cost": 2600,
-        "prerequisites": [
-          "Portable Anti-Tank Weapons",
-          "Electronics"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Self-Propelled Artillery",
-        "row": 28,
-        "cost": 2200,
-        "prerequisites": [
-          "Combustion",
-          "Mechanized Infantry Doctrine"
-        ],
-        "quote": "Cold War: World Divided — mechanized artillery development."
-      }
+ {
+  "columnNumber": 12,
+  "era": "Modern era",
+  "techCost": 1800,
+  "buildingCost": 350,
+  "wonderCost": 900,
+  "techs": [
+   {
+    "name": "Small Arms Modernization",
+    "row": 20,
+    "cost": 1800,
+    "prerequisites": [
+     "Combustion"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Assault Rifle Doctrine",
+    "row": 21,
+    "cost": 1900,
+    "prerequisites": [
+     "Small Arms Modernization"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Modern Infantry Tactics",
+    "row": 22,
+    "cost": 2000,
+    "prerequisites": [
+     "Assault Rifle Doctrine"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Mechanized Infantry Doctrine",
+    "row": 23,
+    "cost": 2100,
+    "prerequisites": [
+     "Combustion"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Armored Personnel Carriers",
+    "row": 24,
+    "cost": 2100,
+    "prerequisites": [
+     "Mechanized Infantry Doctrine"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Infantry Fighting Vehicles",
+    "row": 25,
+    "cost": 2500,
+    "prerequisites": [
+     "Armored Personnel Carriers",
+     "Computers"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Portable Anti-Tank Weapons",
+    "row": 26,
+    "cost": 1900,
+    "prerequisites": [
+     "Small Arms Modernization"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Guided Anti-Tank Missiles",
+    "row": 27,
+    "cost": 2600,
+    "prerequisites": [
+     "Portable Anti-Tank Weapons",
+     "Electronics"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Self-Propelled Artillery",
+    "row": 28,
+    "cost": 2200,
+    "prerequisites": [
+     "Combustion",
+     "Mechanized Infantry Doctrine"
+    ],
+    "quote": "Cold War: World Divided — mechanized artillery development."
+   }
+  ]
+ },
+ {
+  "columnNumber": 13,
+  "era": "Modern era",
+  "techCost": 2100,
+  "buildingCost": 350,
+  "wonderCost": 900,
+  "techs": [
+   {
+    "name": "Airborne Warfare",
+    "row": 20,
+    "cost": 2100,
+    "prerequisites": [
+     "Flight",
+     "Modern Infantry Tactics"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Special Operations Doctrine",
+    "row": 21,
+    "cost": 2400,
+    "prerequisites": [
+     "Airborne Warfare",
+     "Computers"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Mountain and Jungle Warfare",
+    "row": 22,
+    "cost": 1900,
+    "prerequisites": [
+     "Modern Infantry Tactics"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Amphibious Infantry Warfare",
+    "row": 23,
+    "cost": 2100,
+    "prerequisites": [
+     "Modern Infantry Tactics",
+     "Combustion"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Infantry Reconnaissance Systems",
+    "row": 24,
+    "cost": 2300,
+    "prerequisites": [
+     "Electronics",
+     "Modern Infantry Tactics"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Portable Air Defence",
+    "row": 25,
+    "cost": 2300,
+    "prerequisites": [
+     "Rocketry",
+     "Electronics"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Night Vision Equipment",
+    "row": 26,
+    "cost": 2400,
+    "prerequisites": [
+     "Electronics"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "NBC Protection Systems",
+    "row": 27,
+    "cost": 2200,
+    "prerequisites": [
+     "Nuclear Fission",
+     "Pharmaceuticals"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   }
+  ]
+ },
+ {
+  "columnNumber": 14,
+  "era": "Modern era",
+  "techCost": 2800,
+  "buildingCost": 350,
+  "wonderCost": 900,
+  "techs": [
+   {
+    "name": "Advanced Infantry Communications",
+    "row": 20,
+    "cost": 2800,
+    "prerequisites": [
+     "Computers",
+     "Infantry Reconnaissance Systems"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Digital Battlefield Systems",
+    "row": 21,
+    "cost": 3400,
+    "prerequisites": [
+     "Advanced Infantry Communications",
+     "Robotics"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Advanced Body Armour",
+    "row": 22,
+    "cost": 2800,
+    "prerequisites": [
+     "Plastics",
+     "NBC Protection Systems"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Thermal Imaging",
+    "row": 23,
+    "cost": 3000,
+    "prerequisites": [
+     "Electronics",
+     "Night Vision Equipment"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Modern Combat Engineering",
+    "row": 24,
+    "cost": 2600,
+    "prerequisites": [
+     "Computers",
+     "Mechanized Infantry Doctrine"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Precision Infantry Weapons",
+    "row": 25,
+    "cost": 3300,
+    "prerequisites": [
+     "Thermal Imaging",
+     "Guided Anti-Tank Missiles"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Integrated Air Defence Teams",
+    "row": 26,
+    "cost": 3000,
+    "prerequisites": [
+     "Portable Air Defence",
+     "Advanced Infantry Communications"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   },
+   {
+    "name": "Late Cold War Infantry Doctrine",
+    "row": 27,
+    "cost": 3600,
+    "prerequisites": [
+     "Digital Battlefield Systems",
+     "Advanced Body Armour"
+    ],
+    "quote": "Cold War: World Divided — technology progression, 1949–1991."
+   }
+  ]
+ },
+ {
+  "columnNumber": 15,
+  "era": "Modern era",
+  "techCost": 2800,
+  "buildingCost": 350,
+  "wonderCost": 900,
+  "techs": [
+   {
+    "name": "Jet Aviation Development",
+    "row": 20,
+    "cost": 2200,
+    "prerequisites": [
+     "Flight"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Supersonic Interceptors",
+    "row": 21,
+    "cost": 2600,
+    "prerequisites": [
+     "Jet Aviation Development"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Multirole Combat Aircraft",
+    "row": 22,
+    "cost": 2600,
+    "prerequisites": [
+     "Jet Aviation Development"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Close Air Support Doctrine",
+    "row": 23,
+    "cost": 2500,
+    "prerequisites": [
+     "Jet Aviation Development"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Strategic Bombardment Systems",
+    "row": 24,
+    "cost": 2700,
+    "prerequisites": [
+     "Rocketry"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Airborne Early Warning",
+    "row": 25,
+    "cost": 2800,
+    "prerequisites": [
+     "Radar"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Anti-Submarine Aviation",
+    "row": 26,
+    "cost": 2500,
+    "prerequisites": [
+     "Radar"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Aerial Refuelling",
+    "row": 27,
+    "cost": 2600,
+    "prerequisites": [
+     "Combustion"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Multiple Rocket Launcher Systems",
+    "row": 28,
+    "cost": 2500,
+    "prerequisites": [
+     "Rocketry",
+     "Self-Propelled Artillery"
+    ],
+    "quote": "Cold War: World Divided — saturation rocket artillery and mobile launchers."
+   }
+  ]
+ },
+ {
+  "columnNumber": 16,
+  "era": "Modern era",
+  "techCost": 3000,
+  "buildingCost": 350,
+  "wonderCost": 900,
+  "techs": [
+   {
+    "name": "Guided Air-to-Air Missiles",
+    "row": 20,
+    "cost": 2800,
+    "prerequisites": [
+     "Supersonic Interceptors"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Precision Strike Aircraft",
+    "row": 21,
+    "cost": 3000,
+    "prerequisites": [
+     "Multirole Combat Aircraft"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Electronic Countermeasures",
+    "row": 22,
+    "cost": 2700,
+    "prerequisites": [
+     "Electronics"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Integrated Air Defence Networks",
+    "row": 23,
+    "cost": 2900,
+    "prerequisites": [
+     "Radar"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Rotary-Wing Assault Doctrine",
+    "row": 24,
+    "cost": 2400,
+    "prerequisites": [
+     "Combustion"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Advanced Helicopter Systems",
+    "row": 25,
+    "cost": 2800,
+    "prerequisites": [
+     "Rotary-Wing Assault Doctrine"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Air Mobility Command",
+    "row": 26,
+    "cost": 2400,
+    "prerequisites": [
+     "Flight"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Strategic Reconnaissance Aircraft",
+    "row": 27,
+    "cost": 2800,
+    "prerequisites": [
+     "Computers"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   }
+  ]
+ },
+ {
+  "columnNumber": 17,
+  "era": "Modern era",
+  "techCost": 3800,
+  "buildingCost": 350,
+  "wonderCost": 900,
+  "techs": [
+   {
+    "name": "Ballistic Missile Engineering",
+    "row": 20,
+    "cost": 2600,
+    "prerequisites": [
+     "Rocketry"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Intermediate-Range Ballistic Missiles",
+    "row": 21,
+    "cost": 3000,
+    "prerequisites": [
+     "Ballistic Missile Engineering"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Intercontinental Ballistic Missiles",
+    "row": 22,
+    "cost": 3400,
+    "prerequisites": [
+     "Ballistic Missile Engineering"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Submarine-Launched Ballistic Missiles",
+    "row": 23,
+    "cost": 3200,
+    "prerequisites": [
+     "Ballistic Missile Engineering"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Nuclear Warhead Miniaturization",
+    "row": 24,
+    "cost": 3200,
+    "prerequisites": [
+     "Nuclear Fission"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991.",
+    "uniques": [
+     "Triggers a [Cuban Missile Crisis] event"
     ]
-  },
-  {
-    "columnNumber": 13,
-    "era": "Modern era",
-    "techCost": 2100,
-    "buildingCost": 350,
-    "wonderCost": 900,
-    "techs": [
-      {
-        "name": "Airborne Warfare",
-        "row": 20,
-        "cost": 2100,
-        "prerequisites": [
-          "Flight",
-          "Modern Infantry Tactics"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Special Operations Doctrine",
-        "row": 21,
-        "cost": 2400,
-        "prerequisites": [
-          "Airborne Warfare",
-          "Computers"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Mountain and Jungle Warfare",
-        "row": 22,
-        "cost": 1900,
-        "prerequisites": [
-          "Modern Infantry Tactics"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Amphibious Infantry Warfare",
-        "row": 23,
-        "cost": 2100,
-        "prerequisites": [
-          "Modern Infantry Tactics",
-          "Combustion"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Infantry Reconnaissance Systems",
-        "row": 24,
-        "cost": 2300,
-        "prerequisites": [
-          "Electronics",
-          "Modern Infantry Tactics"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Portable Air Defence",
-        "row": 25,
-        "cost": 2300,
-        "prerequisites": [
-          "Rocketry",
-          "Electronics"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Night Vision Equipment",
-        "row": 26,
-        "cost": 2400,
-        "prerequisites": [
-          "Electronics"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "NBC Protection Systems",
-        "row": 27,
-        "cost": 2200,
-        "prerequisites": [
-          "Nuclear Fission",
-          "Pharmaceuticals"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      }
+   },
+   {
+    "name": "Multiple Independently Targetable Reentry Vehicles",
+    "row": 25,
+    "cost": 3800,
+    "prerequisites": [
+     "Nuclear Warhead Miniaturization"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Cruise Missile Guidance",
+    "row": 26,
+    "cost": 3000,
+    "prerequisites": [
+     "Electronics"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Early Warning Satellite Networks",
+    "row": 27,
+    "cost": 3300,
+    "prerequisites": [
+     "Satellites"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Mobile Ballistic Missile Launchers",
+    "row": 28,
+    "cost": 3200,
+    "prerequisites": [
+     "Ballistic Missile Engineering",
+     "Computers"
+    ],
+    "quote": "Cold War: World Divided — mobile theatre missile forces and survivability."
+   }
+  ]
+ },
+ {
+  "columnNumber": 18,
+  "era": "Modern era",
+  "techCost": 3400,
+  "buildingCost": 350,
+  "wonderCost": 900,
+  "techs": [
+   {
+    "name": "Signals Intelligence",
+    "row": 20,
+    "cost": 2400,
+    "prerequisites": [
+     "Electronics"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Photographic Reconnaissance Satellites",
+    "row": 21,
+    "cost": 2900,
+    "prerequisites": [
+     "Satellites"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Electronic Intelligence Stations",
+    "row": 22,
+    "cost": 2800,
+    "prerequisites": [
+     "Signals Intelligence"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Secure Military Communications",
+    "row": 23,
+    "cost": 2700,
+    "prerequisites": [
+     "Computers"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Counterintelligence Doctrine",
+    "row": 24,
+    "cost": 2300,
+    "prerequisites": [
+     "Modern Infantry Tactics"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Electronic Warfare Doctrine",
+    "row": 25,
+    "cost": 3100,
+    "prerequisites": [
+     "Electronic Countermeasures"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Military Cybernetics",
+    "row": 26,
+    "cost": 3000,
+    "prerequisites": [
+     "Computers"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Integrated Command Systems",
+    "row": 27,
+    "cost": 3400,
+    "prerequisites": [
+     "Secure Military Communications"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   }
+  ]
+ },
+ {
+  "columnNumber": 19,
+  "era": "Modern era",
+  "techCost": 3900,
+  "buildingCost": 350,
+  "wonderCost": 900,
+  "techs": [
+   {
+    "name": "Orbital Launch Vehicles",
+    "row": 20,
+    "cost": 2600,
+    "prerequisites": [
+     "Rocketry"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Manned Spaceflight",
+    "row": 21,
+    "cost": 3000,
+    "prerequisites": [
+     "Orbital Launch Vehicles"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Lunar Exploration",
+    "row": 22,
+    "cost": 3600,
+    "prerequisites": [
+     "Manned Spaceflight"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Space Stations",
+    "row": 23,
+    "cost": 3300,
+    "prerequisites": [
+     "Manned Spaceflight"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Military Reconnaissance Satellites",
+    "row": 24,
+    "cost": 3300,
+    "prerequisites": [
+     "Photographic Reconnaissance Satellites"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Satellite Navigation",
+    "row": 25,
+    "cost": 3500,
+    "prerequisites": [
+     "Military Reconnaissance Satellites"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Space-Based Communications",
+    "row": 26,
+    "cost": 3400,
+    "prerequisites": [
+     "Early Warning Satellite Networks"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Reusable Space Systems",
+    "row": 27,
+    "cost": 3900,
+    "prerequisites": [
+     "Space Stations"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   }
+  ]
+ },
+ {
+  "columnNumber": 20,
+  "era": "Modern era",
+  "techCost": 3200,
+  "buildingCost": 350,
+  "wonderCost": 900,
+  "techs": [
+   {
+    "name": "Advanced Industrial Automation",
+    "row": 20,
+    "cost": 2700,
+    "prerequisites": [
+     "Computers"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Computer-Aided Manufacturing",
+    "row": 21,
+    "cost": 3000,
+    "prerequisites": [
+     "Advanced Industrial Automation"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Nuclear Power Engineering",
+    "row": 22,
+    "cost": 2600,
+    "prerequisites": [
+     "Nuclear Fission"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991.",
+    "uniques": [
+     "Triggers a [Three Mile Island Accident] event"
     ]
-  },
-  {
-    "columnNumber": 14,
-    "era": "Modern era",
-    "techCost": 2800,
-    "buildingCost": 350,
-    "wonderCost": 900,
-    "techs": [
-      {
-        "name": "Advanced Infantry Communications",
-        "row": 20,
-        "cost": 2800,
-        "prerequisites": [
-          "Computers",
-          "Infantry Reconnaissance Systems"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Digital Battlefield Systems",
-        "row": 21,
-        "cost": 3400,
-        "prerequisites": [
-          "Advanced Infantry Communications",
-          "Robotics"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Advanced Body Armour",
-        "row": 22,
-        "cost": 2800,
-        "prerequisites": [
-          "Plastics",
-          "NBC Protection Systems"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Thermal Imaging",
-        "row": 23,
-        "cost": 3000,
-        "prerequisites": [
-          "Electronics",
-          "Night Vision Equipment"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Modern Combat Engineering",
-        "row": 24,
-        "cost": 2600,
-        "prerequisites": [
-          "Computers",
-          "Mechanized Infantry Doctrine"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Precision Infantry Weapons",
-        "row": 25,
-        "cost": 3300,
-        "prerequisites": [
-          "Thermal Imaging",
-          "Guided Anti-Tank Missiles"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Integrated Air Defence Teams",
-        "row": 26,
-        "cost": 3000,
-        "prerequisites": [
-          "Portable Air Defence",
-          "Advanced Infantry Communications"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      },
-      {
-        "name": "Late Cold War Infantry Doctrine",
-        "row": 27,
-        "cost": 3600,
-        "prerequisites": [
-          "Digital Battlefield Systems",
-          "Advanced Body Armour"
-        ],
-        "quote": "Cold War: World Divided — technology progression, 1949–1991."
-      }
+   },
+   {
+    "name": "Advanced Materials Science",
+    "row": 23,
+    "cost": 2600,
+    "prerequisites": [
+     "Plastics"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Microelectronics Industry",
+    "row": 24,
+    "cost": 2800,
+    "prerequisites": [
+     "Electronics"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Semiconductor Manufacturing",
+    "row": 25,
+    "cost": 3200,
+    "prerequisites": [
+     "Microelectronics Industry"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Integrated Logistics Systems",
+    "row": 26,
+    "cost": 2800,
+    "prerequisites": [
+     "Computers"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991.",
+    "uniques": [
+     "Triggers a [Berlin Airlift Crisis] event"
     ]
-  },
-  {
-    "columnNumber": 15,
-    "era": "Modern era",
-    "techCost": 2800,
-    "buildingCost": 350,
-    "wonderCost": 900,
-    "techs": [
-      {
-        "name": "Jet Aviation Development",
-        "row": 20,
-        "cost": 2200,
-        "prerequisites": [
-          "Flight"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Supersonic Interceptors",
-        "row": 21,
-        "cost": 2600,
-        "prerequisites": [
-          "Jet Aviation Development"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Multirole Combat Aircraft",
-        "row": 22,
-        "cost": 2600,
-        "prerequisites": [
-          "Jet Aviation Development"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Close Air Support Doctrine",
-        "row": 23,
-        "cost": 2500,
-        "prerequisites": [
-          "Jet Aviation Development"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Strategic Bombardment Systems",
-        "row": 24,
-        "cost": 2700,
-        "prerequisites": [
-          "Rocketry"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Airborne Early Warning",
-        "row": 25,
-        "cost": 2800,
-        "prerequisites": [
-          "Radar"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Anti-Submarine Aviation",
-        "row": 26,
-        "cost": 2500,
-        "prerequisites": [
-          "Sonar"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Aerial Refuelling",
-        "row": 27,
-        "cost": 2600,
-        "prerequisites": [
-          "Combustion"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Multiple Rocket Launcher Systems",
-        "row": 28,
-        "cost": 2500,
-        "prerequisites": [
-          "Rocketry",
-          "Self-Propelled Artillery"
-        ],
-        "quote": "Cold War: World Divided — saturation rocket artillery and mobile launchers."
-      }
+   },
+   {
+    "name": "Military-Industrial Mobilization",
+    "row": 27,
+    "cost": 2400,
+    "prerequisites": [
+     "Industrialization"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   }
+  ]
+ },
+ {
+  "columnNumber": 21,
+  "era": "Modern era",
+  "techCost": 3100,
+  "buildingCost": 350,
+  "wonderCost": 900,
+  "techs": [
+   {
+    "name": "Alliance Command Structures",
+    "row": 20,
+    "cost": 2200,
+    "prerequisites": [
+     "Writing"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Collective Defence Planning",
+    "row": 21,
+    "cost": 2600,
+    "prerequisites": [
+     "Alliance Command Structures"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Economic Integration",
+    "row": 22,
+    "cost": 2400,
+    "prerequisites": [
+     "Banking"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Strategic Arms Limitation",
+    "row": 23,
+    "cost": 2800,
+    "prerequisites": [
+     "Nuclear Fission"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Arms Control Verification",
+    "row": 24,
+    "cost": 3100,
+    "prerequisites": [
+     "Strategic Arms Limitation"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Peacekeeping Operations",
+    "row": 25,
+    "cost": 2500,
+    "prerequisites": [
+     "Alliance Command Structures"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Proxy War Doctrine",
+    "row": 26,
+    "cost": 2700,
+    "prerequisites": [
+     "Military Science"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   },
+   {
+    "name": "Counterinsurgency Doctrine",
+    "row": 27,
+    "cost": 2600,
+    "prerequisites": [
+     "Modern Infantry Tactics"
+    ],
+    "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
+   }
+  ]
+ },
+ {
+  "columnNumber": 22,
+  "era": "Modern era",
+  "techCost": 2600,
+  "buildingCost": 350,
+  "wonderCost": 900,
+  "techs": [
+   {
+    "name": "United Nations and Global Governance",
+    "row": 20,
+    "cost": 2600,
+    "prerequisites": [
+     "Alliance Command Structures",
+     "Peacekeeping Operations"
+    ],
+    "quote": "Cold War: World Divided — multilateral institutions and international governance."
+   },
+   {
+    "name": "Strategic Warning and Public Alert Systems",
+    "row": 21,
+    "cost": 2300,
+    "prerequisites": [
+     "Integrated Command Systems",
+     "Radar"
+    ],
+    "quote": "National warning networks, public sirens and emergency broadcast systems."
+   },
+   {
+    "name": "Hardened National Infrastructure",
+    "row": 22,
+    "cost": 2500,
+    "prerequisites": [
+     "Strategic Warning and Public Alert Systems",
+     "Advanced Industrial Automation"
+    ],
+    "quote": "Redundant utilities, protected transport nodes and hardened public infrastructure."
+   },
+   {
+    "name": "Government Continuity Planning",
+    "row": 23,
+    "cost": 2400,
+    "prerequisites": [
+     "Secure Military Communications",
+     "Strategic Warning and Public Alert Systems"
+    ],
+    "quote": "Continuity of government, protected records and alternate command facilities."
+   },
+   {
+    "name": "Emergency Medicine and Civil Protection",
+    "row": 24,
+    "cost": 2200,
+    "prerequisites": [
+     "NBC Protection Systems",
+     "Pharmaceuticals"
+    ],
+    "quote": "Mass-casualty medicine, emergency hospitals and civil protection services."
+   },
+   {
+    "name": "Strategic Utility Redundancy",
+    "row": 25,
+    "cost": 2600,
+    "prerequisites": [
+     "Hardened National Infrastructure",
+     "Nuclear Power Engineering"
+    ],
+    "quote": "Redundant electricity, water, fuel and communications networks."
+   },
+   {
+    "name": "Post-Disaster Reconstruction Doctrine",
+    "row": 26,
+    "cost": 2800,
+    "prerequisites": [
+     "Emergency Medicine and Civil Protection",
+     "Strategic Utility Redundancy"
+    ],
+    "quote": "Long-term recovery of housing, public health, transport and industrial capacity.",
+    "uniques": [
+     "Triggers a [Chernobyl Disaster] event"
     ]
-  },
-  {
-    "columnNumber": 16,
-    "era": "Modern era",
-    "techCost": 3000,
-    "buildingCost": 350,
-    "wonderCost": 900,
-    "techs": [
-      {
-        "name": "Guided Air-to-Air Missiles",
-        "row": 20,
-        "cost": 2800,
-        "prerequisites": [
-          "Supersonic Interceptors"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Precision Strike Aircraft",
-        "row": 21,
-        "cost": 3000,
-        "prerequisites": [
-          "Multirole Combat Aircraft"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Electronic Countermeasures",
-        "row": 22,
-        "cost": 2700,
-        "prerequisites": [
-          "Electronics"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Integrated Air Defence Networks",
-        "row": 23,
-        "cost": 2900,
-        "prerequisites": [
-          "Radar"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Rotary-Wing Assault Doctrine",
-        "row": 24,
-        "cost": 2400,
-        "prerequisites": [
-          "Combustion"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Advanced Helicopter Systems",
-        "row": 25,
-        "cost": 2800,
-        "prerequisites": [
-          "Rotary-Wing Assault Doctrine"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Air Mobility Command",
-        "row": 26,
-        "cost": 2400,
-        "prerequisites": [
-          "Flight"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Strategic Reconnaissance Aircraft",
-        "row": 27,
-        "cost": 2800,
-        "prerequisites": [
-          "Computers"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      }
+   },
+   {
+    "name": "National Resilience Systems",
+    "row": 27,
+    "cost": 3000,
+    "prerequisites": [
+     "Government Continuity Planning",
+     "Post-Disaster Reconstruction Doctrine"
+    ],
+    "quote": "Integrated national continuity, civil defence and recovery planning."
+   }
+  ]
+ },
+ {
+  "columnNumber": 23,
+  "era": "Modern era",
+  "techCost": 2100,
+  "buildingCost": 350,
+  "wonderCost": 900,
+  "techs": [
+   {
+    "name": "Early Rocketry",
+    "row": 40,
+    "cost": 1700,
+    "prerequisites": [
+     "Rocketry"
+    ],
+    "quote": "Cold War: World Divided — space race, launch vehicles and exploration."
+   },
+   {
+    "name": "Military Logistics Automation",
+    "row": 20,
+    "cost": 3000,
+    "prerequisites": [
+     "Integrated Logistics Systems"
+    ],
+    "quote": "Computerized inventory, transport scheduling, depots and supply coordination."
+   },
+   {
+    "name": "Strategic Industrial Dispersal",
+    "row": 21,
+    "cost": 2900,
+    "prerequisites": [
+     "Military-Industrial Mobilization"
+    ],
+    "quote": "Dispersed production, alternate workshops, reserve tooling and distributed supply chains.",
+    "uniques": [
+     "Triggers a [Strategic Industrial Dispersal] event"
     ]
-  },
-  {
-    "columnNumber": 17,
-    "era": "Modern era",
-    "techCost": 3800,
-    "buildingCost": 350,
-    "wonderCost": 900,
-    "techs": [
-      {
-        "name": "Ballistic Missile Engineering",
-        "row": 20,
-        "cost": 2600,
-        "prerequisites": [
-          "Rocketry"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Intermediate-Range Ballistic Missiles",
-        "row": 21,
-        "cost": 3000,
-        "prerequisites": [
-          "Ballistic Missile Engineering"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Intercontinental Ballistic Missiles",
-        "row": 22,
-        "cost": 3400,
-        "prerequisites": [
-          "Ballistic Missile Engineering"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Submarine-Launched Ballistic Missiles",
-        "row": 23,
-        "cost": 3200,
-        "prerequisites": [
-          "Ballistic Missile Engineering"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Nuclear Warhead Miniaturization",
-        "row": 24,
-        "cost": 3200,
-        "prerequisites": [
-          "Nuclear Fission"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991.",
-        "uniques": [
-          "Triggers a [Cuban Missile Crisis] event"
-        ]
-      },
-      {
-        "name": "Multiple Independently Targetable Reentry Vehicles",
-        "row": 25,
-        "cost": 3800,
-        "prerequisites": [
-          "Nuclear Warhead Miniaturization"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Cruise Missile Guidance",
-        "row": 26,
-        "cost": 3000,
-        "prerequisites": [
-          "Electronics"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Early Warning Satellite Networks",
-        "row": 27,
-        "cost": 3300,
-        "prerequisites": [
-          "Satellites"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Mobile Ballistic Missile Launchers",
-        "row": 28,
-        "cost": 3200,
-        "prerequisites": [
-          "Ballistic Missile Engineering",
-          "Computers"
-        ],
-        "quote": "Cold War: World Divided — mobile theatre missile forces and survivability."
-      }
+   },
+   {
+    "name": "Strategic Petroleum Logistics",
+    "row": 22,
+    "cost": 2450,
+    "prerequisites": [
+     "Combustion"
+    ],
+    "quote": "Strategic reserves, pipelines, terminals and protected fuel distribution.",
+    "uniques": [
+     "Triggers a [Suez Crisis] event"
     ]
-  },
-  {
-    "columnNumber": 18,
-    "era": "Modern era",
-    "techCost": 3400,
-    "buildingCost": 350,
-    "wonderCost": 900,
-    "techs": [
-      {
-        "name": "Signals Intelligence",
-        "row": 20,
-        "cost": 2400,
-        "prerequisites": [
-          "Electronics"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Photographic Reconnaissance Satellites",
-        "row": 21,
-        "cost": 2900,
-        "prerequisites": [
-          "Satellites"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Electronic Intelligence Stations",
-        "row": 22,
-        "cost": 2800,
-        "prerequisites": [
-          "Signals Intelligence"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Secure Military Communications",
-        "row": 23,
-        "cost": 2700,
-        "prerequisites": [
-          "Computers"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Counterintelligence Doctrine",
-        "row": 24,
-        "cost": 2300,
-        "prerequisites": [
-          "Modern Infantry Tactics"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Electronic Warfare Doctrine",
-        "row": 25,
-        "cost": 3100,
-        "prerequisites": [
-          "Electronic Countermeasures"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Military Cybernetics",
-        "row": 26,
-        "cost": 3000,
-        "prerequisites": [
-          "Computers"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Integrated Command Systems",
-        "row": 27,
-        "cost": 3400,
-        "prerequisites": [
-          "Secure Military Communications"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      }
+   },
+   {
+    "name": "National Rail Mobilization",
+    "row": 23,
+    "cost": 2500,
+    "prerequisites": [
+     "Railroads"
+    ],
+    "quote": "Railway capacity, military timetables, rolling-stock reserves and intermodal terminals.",
+    "uniques": [
+     "Triggers a [National Rail Mobilization] event"
     ]
-  },
-  {
-    "columnNumber": 19,
-    "era": "Modern era",
-    "techCost": 3900,
-    "buildingCost": 350,
-    "wonderCost": 900,
-    "techs": [
-      {
-        "name": "Orbital Launch Vehicles",
-        "row": 20,
-        "cost": 2600,
-        "prerequisites": [
-          "Rocketry"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Manned Spaceflight",
-        "row": 21,
-        "cost": 3000,
-        "prerequisites": [
-          "Orbital Launch Vehicles"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Lunar Exploration",
-        "row": 22,
-        "cost": 3600,
-        "prerequisites": [
-          "Manned Spaceflight"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Space Stations",
-        "row": 23,
-        "cost": 3300,
-        "prerequisites": [
-          "Manned Spaceflight"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Military Reconnaissance Satellites",
-        "row": 24,
-        "cost": 3300,
-        "prerequisites": [
-          "Photographic Reconnaissance Satellites"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Satellite Navigation",
-        "row": 25,
-        "cost": 3500,
-        "prerequisites": [
-          "Military Reconnaissance Satellites"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Space-Based Communications",
-        "row": 26,
-        "cost": 3400,
-        "prerequisites": [
-          "Early Warning Satellite Networks"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Reusable Space Systems",
-        "row": 27,
-        "cost": 3900,
-        "prerequisites": [
-          "Space Stations"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      }
+   },
+   {
+    "name": "Integrated Power Networks",
+    "row": 24,
+    "cost": 2600,
+    "prerequisites": [
+     "Electricity"
+    ],
+    "quote": "Interconnected grids, dispatch centres, backup generation and cross-border interties.",
+    "uniques": [
+     "Triggers a [1973 Oil Crisis] event"
     ]
-  },
-  {
-    "columnNumber": 20,
-    "era": "Modern era",
-    "techCost": 3200,
-    "buildingCost": 350,
-    "wonderCost": 900,
-    "techs": [
-      {
-        "name": "Advanced Industrial Automation",
-        "row": 20,
-        "cost": 2700,
-        "prerequisites": [
-          "Computers"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Computer-Aided Manufacturing",
-        "row": 21,
-        "cost": 3000,
-        "prerequisites": [
-          "Advanced Industrial Automation"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Nuclear Power Engineering",
-        "row": 22,
-        "cost": 2600,
-        "prerequisites": [
-          "Nuclear Fission"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991.",
-        "uniques": [
-          "Triggers a [Three Mile Island Accident] event"
-        ]
-      },
-      {
-        "name": "Advanced Materials Science",
-        "row": 23,
-        "cost": 2600,
-        "prerequisites": [
-          "Plastics"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Microelectronics Industry",
-        "row": 24,
-        "cost": 2800,
-        "prerequisites": [
-          "Electronics"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Semiconductor Manufacturing",
-        "row": 25,
-        "cost": 3200,
-        "prerequisites": [
-          "Microelectronics Industry"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Integrated Logistics Systems",
-        "row": 26,
-        "cost": 2800,
-        "prerequisites": [
-          "Computers"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991.",
-        "uniques": [
-          "Triggers a [Berlin Airlift Crisis] event"
-        ]
-      },
-      {
-        "name": "Military-Industrial Mobilization",
-        "row": 27,
-        "cost": 2400,
-        "prerequisites": [
-          "Industrialization"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      }
-    ]
-  },
-  {
-    "columnNumber": 21,
-    "era": "Modern era",
-    "techCost": 3100,
-    "buildingCost": 350,
-    "wonderCost": 900,
-    "techs": [
-      {
-        "name": "Alliance Command Structures",
-        "row": 20,
-        "cost": 2200,
-        "prerequisites": [
-          "Writing"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Collective Defence Planning",
-        "row": 21,
-        "cost": 2600,
-        "prerequisites": [
-          "Alliance Command Structures"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Economic Integration",
-        "row": 22,
-        "cost": 2400,
-        "prerequisites": [
-          "Banking"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Strategic Arms Limitation",
-        "row": 23,
-        "cost": 2800,
-        "prerequisites": [
-          "Nuclear Fission"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Arms Control Verification",
-        "row": 24,
-        "cost": 3100,
-        "prerequisites": [
-          "Strategic Arms Limitation"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Peacekeeping Operations",
-        "row": 25,
-        "cost": 2500,
-        "prerequisites": [
-          "Alliance Command Structures"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Proxy War Doctrine",
-        "row": 26,
-        "cost": 2700,
-        "prerequisites": [
-          "Military Science"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      },
-      {
-        "name": "Counterinsurgency Doctrine",
-        "row": 27,
-        "cost": 2600,
-        "prerequisites": [
-          "Modern Infantry Tactics"
-        ],
-        "quote": "Cold War: World Divided — global military, scientific and diplomatic development, 1949–1991."
-      }
-    ]
-  },
-  {
-    "columnNumber": 22,
-    "era": "Modern era",
-    "techCost": 2600,
-    "buildingCost": 350,
-    "wonderCost": 900,
-    "techs": [
-      {
-        "name": "United Nations and Global Governance",
-        "row": 20,
-        "cost": 2600,
-        "prerequisites": [
-          "Alliance Command Structures",
-          "Peacekeeping Operations"
-        ],
-        "quote": "Cold War: World Divided — multilateral institutions and international governance."
-      },
-      {
-        "name": "Strategic Warning and Public Alert Systems",
-        "row": 21,
-        "cost": 2300,
-        "prerequisites": [
-          "Integrated Command Systems",
-          "Radar"
-        ],
-        "quote": "National warning networks, public sirens and emergency broadcast systems."
-      },
-      {
-        "name": "Hardened National Infrastructure",
-        "row": 22,
-        "cost": 2500,
-        "prerequisites": [
-          "Strategic Warning and Public Alert Systems",
-          "Advanced Industrial Automation"
-        ],
-        "quote": "Redundant utilities, protected transport nodes and hardened public infrastructure."
-      },
-      {
-        "name": "Government Continuity Planning",
-        "row": 23,
-        "cost": 2400,
-        "prerequisites": [
-          "Secure Military Communications",
-          "Strategic Warning and Public Alert Systems"
-        ],
-        "quote": "Continuity of government, protected records and alternate command facilities."
-      },
-      {
-        "name": "Emergency Medicine and Civil Protection",
-        "row": 24,
-        "cost": 2200,
-        "prerequisites": [
-          "NBC Protection Systems",
-          "Pharmaceuticals"
-        ],
-        "quote": "Mass-casualty medicine, emergency hospitals and civil protection services."
-      },
-      {
-        "name": "Strategic Utility Redundancy",
-        "row": 25,
-        "cost": 2600,
-        "prerequisites": [
-          "Hardened National Infrastructure",
-          "Nuclear Power Engineering"
-        ],
-        "quote": "Redundant electricity, water, fuel and communications networks."
-      },
-      {
-        "name": "Post-Disaster Reconstruction Doctrine",
-        "row": 26,
-        "cost": 2800,
-        "prerequisites": [
-          "Emergency Medicine and Civil Protection",
-          "Strategic Utility Redundancy"
-        ],
-        "quote": "Long-term recovery of housing, public health, transport and industrial capacity.",
-        "uniques": [
-          "Triggers a [Chernobyl Disaster] event"
-        ]
-      },
-      {
-        "name": "National Resilience Systems",
-        "row": 27,
-        "cost": 3000,
-        "prerequisites": [
-          "Government Continuity Planning",
-          "Post-Disaster Reconstruction Doctrine"
-        ],
-        "quote": "Integrated national continuity, civil defence and recovery planning."
-      }
-    ]
-  },
-  {
-    "columnNumber": 23,
-    "era": "Modern era",
-    "techCost": 2100,
-    "buildingCost": 350,
-    "wonderCost": 900,
-    "techs": [
-      {
-        "name": "Early Rocketry",
-        "row": 40,
-        "cost": 1700,
-        "prerequisites": [
-          "Rocketry"
-        ],
-        "quote": "Cold War: World Divided — space race, launch vehicles and exploration."
-      },
-      {
-        "name": "Military Logistics Automation",
-        "row": 20,
-        "cost": 3000,
-        "prerequisites": [
-          "Integrated Logistics Systems"
-        ],
-        "quote": "Computerized inventory, transport scheduling, depots and supply coordination."
-      },
-      {
-        "name": "Strategic Industrial Dispersal",
-        "row": 21,
-        "cost": 2900,
-        "prerequisites": [
-          "Military-Industrial Mobilization"
-        ],
-        "quote": "Dispersed production, alternate workshops, reserve tooling and distributed supply chains.",
-        "uniques": [
-          "Triggers a [Strategic Industrial Dispersal] event"
-        ]
-      },
-      {
-        "name": "Strategic Petroleum Logistics",
-        "row": 22,
-        "cost": 2450,
-        "prerequisites": [
-          "Combustion"
-        ],
-        "quote": "Strategic reserves, pipelines, terminals and protected fuel distribution.",
-        "uniques": [
-          "Triggers a [Suez Crisis] event"
-        ]
-      },
-      {
-        "name": "National Rail Mobilization",
-        "row": 23,
-        "cost": 2500,
-        "prerequisites": [
-          "Railroad"
-        ],
-        "quote": "Railway capacity, military timetables, rolling-stock reserves and intermodal terminals.",
-        "uniques": [
-          "Triggers a [National Rail Mobilization] event"
-        ]
-      },
-      {
-        "name": "Integrated Power Networks",
-        "row": 24,
-        "cost": 2600,
-        "prerequisites": [
-          "Electricity"
-        ],
-        "quote": "Interconnected grids, dispatch centres, backup generation and cross-border interties.",
-        "uniques": [
-          "Triggers a [1973 Oil Crisis] event"
-        ]
-      },
-      {
-        "name": "Strategic Food Reserves",
-        "row": 25,
-        "cost": 2450,
-        "prerequisites": [
-          "Refrigeration"
-        ],
-        "quote": "Grain silos, cold storage, rationing systems and emergency distribution."
-      },
-      {
-        "name": "Underground Infrastructure Engineering",
-        "row": 26,
-        "cost": 2750,
-        "prerequisites": [
-          "Reinforced Concrete"
-        ],
-        "quote": "Protected command facilities, tunnels, underground utilities and hardened depots."
-      },
-      {
-        "name": "National Telecommunications Backbone",
-        "row": 27,
-        "cost": 2700,
-        "prerequisites": [
-          "Electronics"
-        ],
-        "quote": "Microwave relays, trunk lines, switching centres and resilient communications."
-      }
-    ]
-  }
+   },
+   {
+    "name": "Strategic Food Reserves",
+    "row": 25,
+    "cost": 2450,
+    "prerequisites": [
+     "Refrigeration"
+    ],
+    "quote": "Grain silos, cold storage, rationing systems and emergency distribution."
+   },
+   {
+    "name": "Underground Infrastructure Engineering",
+    "row": 26,
+    "cost": 2750,
+    "prerequisites": [
+     "Replaceable Parts"
+    ],
+    "quote": "Protected command facilities, tunnels, underground utilities and hardened depots."
+   },
+   {
+    "name": "National Telecommunications Backbone",
+    "row": 27,
+    "cost": 2700,
+    "prerequisites": [
+     "Electronics"
+    ],
+    "quote": "Microwave relays, trunk lines, switching centres and resilient communications."
+   }
+  ]
+ }
 ]
