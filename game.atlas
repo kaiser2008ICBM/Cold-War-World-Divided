@@ -13,7 +13,7 @@ BuildingPortraits/Antillana de Acero – Havana
   index: -1
 BuildingPortraits/Atelier de construction de Roanne
   rotate: false
-  xy: 796, 1820
+  xy: 4, 764
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
@@ -118,21 +118,21 @@ BuildingPortraits/평양–원산 전략철도 보급망
   index: -1
 BuildingPortraits/Bernardini SA – São Paulo
   rotate: false
-  xy: 4, 764
+  xy: 1004, 1820
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Bofors – Karlskoga
   rotate: false
-  xy: 268, 1028
+  xy: 4, 556
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Bumar-Łabędy – Gliwice
   rotate: false
-  xy: 532, 1348
+  xy: 1420, 1820
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
@@ -286,28 +286,28 @@ BuildingPortraits/경부고속도로 국가물류축
   index: -1
 BuildingPortraits/Commonwealth Aircraft Corporation – Fishermans Bend
   rotate: false
-  xy: 1004, 1820
+  xy: 532, 1140
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Csepel Művek
   rotate: false
-  xy: 4, 556
+  xy: 740, 1556
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/DAF Trucks – Eindhoven
   rotate: false
-  xy: 1212, 1820
+  xy: 948, 1612
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Detroit Arsenal Tank Plant
   rotate: false
-  xy: 4, 348
+  xy: 948, 1404
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
@@ -356,7 +356,7 @@ BuildingPortraits/ČSD – Železniční uzel Praha
   index: -1
 BuildingPortraits/Eidgenössische Konstruktionswerkstätte Thun
   rotate: false
-  xy: 1420, 1820
+  xy: 1156, 1404
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
@@ -412,84 +412,84 @@ BuildingPortraits/新幹線総合指令所 – 東海道新幹線
   index: -1
 BuildingPortraits/FAMAE – Santiago
   rotate: false
-  xy: 4, 140
+  xy: 1364, 1612
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Factory 200 – Abu Zaabal
   rotate: false
-  xy: 1628, 1820
+  xy: 1156, 1196
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/First Tractor Works – Luoyang
   rotate: false
-  xy: 1836, 1820
+  xy: 1572, 1612
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Heavy Vehicles Factory – Avadi
   rotate: false
-  xy: 532, 1140
+  xy: 1572, 1404
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Hyundai Precision & Industries – Changwon
   rotate: false
-  xy: 740, 1556
+  xy: 1572, 1196
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Iranian Defense Industries Organization – Vehicle Works
   rotate: false
-  xy: 740, 1348
+  xy: 212, 764
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Israel Military Industries – Ramat HaSharon
   rotate: false
-  xy: 740, 1140
+  xy: 212, 348
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Krauss-Maffei Werk München-Allach
   rotate: false
-  xy: 948, 1612
+  xy: 684, 932
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Kremikovtsi Metallurgical Combine
   rotate: false
-  xy: 948, 1404
+  xy: 420, 724
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/MKEK Ankara Works
   rotate: false
-  xy: 1156, 1612
+  xy: 420, 516
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Mitsubishi Heavy Industries – Sagamihara
   rotate: false
-  xy: 948, 1196
+  xy: 628, 724
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Montreal Locomotive Works
   rotate: false
-  xy: 1156, 1404
+  xy: 420, 308
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
@@ -545,91 +545,336 @@ BuildingPortraits/大庆油田 – 国家石油生产与输送体系
   index: -1
 BuildingPortraits/OGMA – Alverca Industrial Works
   rotate: false
-  xy: 1364, 1612
+  xy: 420, 100
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/OTO Melara – La Spezia
   rotate: false
-  xy: 1156, 1196
+  xy: 628, 100
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Royal Ordnance Factory Leeds
   rotate: false
-  xy: 1364, 1404
+  xy: 1572, 988
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Ryu Kyong-su Tank Factory
   rotate: false
-  xy: 1572, 1612
+  xy: 1780, 988
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Santa Bárbara – Trubia
   rotate: false
-  xy: 1364, 1196
+  xy: 836, 724
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Steyr-Daimler-Puch – Steyr Works
   rotate: false
-  xy: 1572, 1404
+  xy: 1044, 780
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/TAMSE – Boulogne Sur Mer
   rotate: false
-  xy: 1780, 1612
+  xy: 1044, 364
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Uralvagonzavod – Nizhny Tagil
   rotate: false
-  xy: 1572, 1196
+  xy: 1252, 364
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Uzina Mecanică București
   rotate: false
-  xy: 1780, 1404
+  xy: 1460, 572
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/VEB Schwermaschinenbau Heinrich Rau
   rotate: false
-  xy: 1780, 1196
+  xy: 1668, 780
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Valmet – Rautpohja Works
   rotate: false
-  xy: 212, 764
+  xy: 1252, 156
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/ZŤS Martin
   rotate: false
-  xy: 212, 556
+  xy: 1460, 156
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 BuildingPortraits/Đuro Đaković – Slavonski Brod
   rotate: false
-  xy: 212, 348
+  xy: 1668, 364
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Argentina
+  rotate: false
+  xy: 796, 1820
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Australia
+  rotate: false
+  xy: 268, 1028
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Austria
+  rotate: false
+  xy: 532, 1348
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Brazil
+  rotate: false
+  xy: 1212, 1820
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Bulgaria
+  rotate: false
+  xy: 4, 348
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Canada
+  rotate: false
+  xy: 4, 140
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Chile
+  rotate: false
+  xy: 1628, 1820
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/China
+  rotate: false
+  xy: 1836, 1820
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Cuba
+  rotate: false
+  xy: 740, 1348
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Czechoslovakia
+  rotate: false
+  xy: 740, 1140
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/East Germany
+  rotate: false
+  xy: 1156, 1612
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Egypt
+  rotate: false
+  xy: 948, 1196
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Finland
+  rotate: false
+  xy: 1364, 1404
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/France
+  rotate: false
+  xy: 1364, 1196
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Hungary
+  rotate: false
+  xy: 1780, 1612
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/India
+  rotate: false
+  xy: 1780, 1404
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Iran
+  rotate: false
+  xy: 1780, 1196
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Israel
+  rotate: false
+  xy: 212, 556
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Italy
+  rotate: false
+  xy: 212, 140
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Japan
+  rotate: false
+  xy: 476, 932
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Netherlands
+  rotate: false
+  xy: 628, 516
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/North Korea
+  rotate: false
+  xy: 628, 308
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Poland
+  rotate: false
+  xy: 948, 988
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Portugal
+  rotate: false
+  xy: 1156, 988
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Romania
+  rotate: false
+  xy: 1364, 988
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/South Korea
+  rotate: false
+  xy: 836, 516
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Soviet Union
+  rotate: false
+  xy: 836, 308
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Spain
+  rotate: false
+  xy: 836, 100
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Sweden
+  rotate: false
+  xy: 1044, 572
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Switzerland
+  rotate: false
+  xy: 1252, 780
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Turkey
+  rotate: false
+  xy: 1252, 572
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/United Kingdom
+  rotate: false
+  xy: 1460, 780
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/United States
+  rotate: false
+  xy: 1044, 156
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/West Germany
+  rotate: false
+  xy: 1460, 364
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationPortraits/Yugoslavia
+  rotate: false
+  xy: 1668, 572
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
@@ -713,140 +958,140 @@ UnitIcons/TRF1 155 mm Howitzer
   index: -1
 UnitIcons/2S1 Gvozdika
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/2S1 Gvozdika NVA
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/2S3 Akatsiya
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/AMX-13 Mk F3 155 mm
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/AMX-30 AuF1
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW-spg
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Dana vz.77
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/FV433 Abbot
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/M-84 Nora-A
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/M109 155 mm Self-Propelled Howitzer
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/M109A2NL
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/M109A3B Canadian Howitzer
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/M109G Bundeswehr Howitzer
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/M52T Self-Propelled Howitzer
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Model 1981 152 mm Self-Propelled Howitzer
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Nora B-52
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Palmaria 155 mm Self-Propelled Howitzer
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Type 75 155 mm Self-Propelled Howitzer
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Type 83 152 mm Self-Propelled Howitzer
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/VCA Palmaria
   rotate: false
-  xy: 212, 212
+  xy: 1668, 228
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
@@ -909,952 +1154,958 @@ UnitIcons/M110 203 mm Self-Propelled Howitzer
   index: -1
 UnitIcons/9K79 Tochka Launcher
   rotate: false
-  xy: 348, 212
+  xy: 276, 4
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW-tactical
   rotate: false
-  xy: 348, 212
+  xy: 276, 4
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Hadès Missile Launcher
   rotate: false
-  xy: 348, 212
+  xy: 276, 4
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Hwasong-5 (Scud-B) Launcher
   rotate: false
-  xy: 348, 212
+  xy: 276, 4
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Hyunmoo-1 Missile Launcher
   rotate: false
-  xy: 348, 212
+  xy: 276, 4
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/MGM-29 Sergeant Launcher
   rotate: false
-  xy: 348, 212
+  xy: 276, 4
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/MGM-52 Lance Launcher
   rotate: false
-  xy: 348, 212
+  xy: 276, 4
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Pluton Tactical Missile Launcher
   rotate: false
-  xy: 348, 212
+  xy: 276, 4
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/R-17 Elbrus (Scud-B) Launcher
   rotate: false
-  xy: 348, 212
+  xy: 276, 4
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/AMX-32 (prototype)
   rotate: false
-  xy: 276, 76
+  xy: 1876, 852
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/APR-40
   rotate: false
-  xy: 948, 1060
+  xy: 1876, 716
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/BM-21 Grad
   rotate: false
-  xy: 948, 1060
+  xy: 1876, 716
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/BM-27 Uragan
   rotate: false
-  xy: 948, 1060
+  xy: 1876, 716
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW-mlrs
   rotate: false
-  xy: 948, 1060
+  xy: 1876, 716
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/K136 Kooryong
   rotate: false
-  xy: 948, 1060
+  xy: 1876, 716
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/LAR-160
   rotate: false
-  xy: 948, 1060
+  xy: 1876, 716
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/LARS 110 SF Rocket Launcher
   rotate: false
-  xy: 948, 1060
+  xy: 1876, 716
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/LARS 2
   rotate: false
-  xy: 948, 1060
+  xy: 1876, 716
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/M-77 Oganj
   rotate: false
-  xy: 948, 1060
+  xy: 1876, 716
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/PHL-81 Multiple Rocket Launcher
   rotate: false
-  xy: 948, 1060
+  xy: 1876, 716
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/RM-70
   rotate: false
-  xy: 948, 1060
+  xy: 1876, 716
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/RM-70 Vampire
   rotate: false
-  xy: 948, 1060
+  xy: 1876, 716
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Sakr-18 Multiple Rocket Launcher
   rotate: false
-  xy: 948, 1060
+  xy: 1876, 716
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Teruel Multiple Rocket Launcher
   rotate: false
-  xy: 948, 1060
+  xy: 1876, 716
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Type 75 Multiple Rocket Launcher
   rotate: false
-  xy: 948, 1060
+  xy: 1876, 716
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/ASTROS II Brazilian Battery
   rotate: false
-  xy: 1084, 1060
+  xy: 1876, 580
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/BM-30 Smerch
   rotate: false
-  xy: 1084, 1060
+  xy: 1876, 580
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW-mlrsheavy
   rotate: false
-  xy: 1084, 1060
+  xy: 1876, 580
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/M270 MLRS
   rotate: false
-  xy: 1084, 1060
+  xy: 1876, 580
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Army Medical Corps Field Ambulance
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Arméns sjukvårdsförband – Sjukvårdskompani
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW Medical NATO
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Corpo di Sanità dell’Esercito – Nucleo sanitario
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Egyptian Army Medical Corps Field Unit
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Field Ambulance Company
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Geneeskundige Dienst Koninklijke Landmacht – Geneeskundige Compagnie
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Imperial Iranian Army Medical Service Field Unit
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Israel Defense Forces Medical Corps – Medical Company
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Japan Ground Self-Defense Force Medical Service Unit
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Puolustusvoimien lääkintähuolto – Lääkintäjoukkue
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Republic of Korea Army Medical Corps Company
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Royal Army Medical Corps Field Ambulance
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Royal Australian Army Medical Corps Field Ambulance
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Royal Canadian Army Medical Corps Field Ambulance
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Sanidad Militar – Unidad Sanitaria de Campaña
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Sanidad del Ejército Argentino – Compañía de Sanidad
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Sanitätsdienst der Bundeswehr – Sanitätskompanie
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Sanitätsdienst der Schweizer Armee – Sanitätskompanie
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Sanitätsdienst des Österreichischen Bundesheeres – Sanitätszug
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Service de santé des armées – Antenne médicale
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Servicio de Sanidad del Ejército de Chile – Unidad Sanitaria
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Serviço de Saúde do Exército Brasileiro – Formação Sanitária
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Serviço de Saúde do Exército – Unidade Sanitária
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Türk Silahlı Kuvvetleri Sağlık Hizmetleri – Sıhhiye Birliği
   rotate: false
-  xy: 1220, 1060
+  xy: 1876, 444
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CBRN_Commonwealth
   rotate: false
-  xy: 1356, 1060
+  xy: 1876, 308
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CBRN_Japan
   rotate: false
-  xy: 1492, 1060
+  xy: 1668, 92
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CBRN_Soviet
   rotate: false
-  xy: 1628, 1060
+  xy: 1804, 172
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CBRN_US
   rotate: false
-  xy: 1764, 1060
+  xy: 1044, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW Medical Soviet
   rotate: false
-  xy: 1900, 1060
+  xy: 1180, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Forward Surgical Team
   rotate: false
-  xy: 1900, 1060
+  xy: 1180, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Korean People’s Army Medical Service Detachment
   rotate: false
-  xy: 1900, 1060
+  xy: 1180, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Magyar Néphadsereg Egészségügyi Szolgálata – Egészségügyi alegység
   rotate: false
-  xy: 1900, 1060
+  xy: 1180, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Medizinischer Dienst der NVA – Sanitätskompanie
   rotate: false
-  xy: 1900, 1060
+  xy: 1180, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/People’s Liberation Army Medical Service – Field Medical Unit
   rotate: false
-  xy: 1900, 1060
+  xy: 1180, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Sanitetska služba JNA – Sanitetska četa
   rotate: false
-  xy: 1900, 1060
+  xy: 1180, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Servicio Médico de las Fuerzas Armadas Revolucionarias – Unidad Sanitaria
   rotate: false
-  xy: 1900, 1060
+  xy: 1180, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Serviciul Medical al Armatei – Formațiune sanitară
   rotate: false
-  xy: 1900, 1060
+  xy: 1180, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Soviet Army Medical Service Detachment
   rotate: false
-  xy: 1900, 1060
+  xy: 1180, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Służba Zdrowia Wojska Polskiego – Kompania Medyczna
   rotate: false
-  xy: 1900, 1060
+  xy: 1180, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Zdravotnická služba ČSLA – Zdravotnická rota
   rotate: false
-  xy: 1900, 1060
+  xy: 1180, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Военномедицинска служба – Медицинска рота
   rotate: false
-  xy: 1900, 1060
+  xy: 1180, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW Medical UN
   rotate: false
-  xy: 476, 1004
+  xy: 1316, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/UN Medical Support Company
   rotate: false
-  xy: 476, 1004
+  xy: 1316, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW Medical US
   rotate: false
-  xy: 612, 1004
+  xy: 1452, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Combat Medic Section
   rotate: false
-  xy: 612, 1004
+  xy: 1452, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/U.S. Army Medical Department Field Detachment
   rotate: false
-  xy: 612, 1004
+  xy: 1452, 20
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
+
+game2.png
+size: 2048, 1024
+format: RGBA8888
+filter: MipMapLinearLinear, MipMapLinearLinear
+repeat: none
 UnitIcons/CW-coastal
   rotate: false
-  xy: 748, 1004
+  xy: 4, 820
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW-cruisemissile
   rotate: false
-  xy: 420, 868
+  xy: 4, 684
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW-icbm
   rotate: false
-  xy: 420, 732
+  xy: 140, 820
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/RT-2PM Topol Mobile ICBM Launcher
   rotate: false
-  xy: 420, 732
+  xy: 140, 820
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW-icbm2
   rotate: false
-  xy: 556, 868
+  xy: 4, 548
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW-irbm
   rotate: false
-  xy: 420, 596
+  xy: 140, 684
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/DF-3A Launcher
   rotate: false
-  xy: 420, 596
+  xy: 140, 684
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Jericho II Mobile Launcher
   rotate: false
-  xy: 420, 596
+  xy: 140, 684
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/MGM-31 Pershing II Launcher
   rotate: false
-  xy: 420, 596
+  xy: 140, 684
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/R-12 Dvina Launcher
   rotate: false
-  xy: 420, 596
+  xy: 140, 684
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/RSD-10 Pioneer (SS-20) Launcher
   rotate: false
-  xy: 420, 596
+  xy: 140, 684
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW-mlrs2
   rotate: false
-  xy: 556, 732
+  xy: 276, 820
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW-mlrstracked
   rotate: false
-  xy: 692, 868
+  xy: 4, 412
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW-mobileicbm
   rotate: false
-  xy: 420, 460
+  xy: 140, 548
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW-silo
   rotate: false
-  xy: 556, 596
+  xy: 276, 684
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/DF-5 ICBM Silo Complex
   rotate: false
-  xy: 556, 596
+  xy: 276, 684
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW-towed2
   rotate: false
-  xy: 692, 732
+  xy: 412, 820
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW_BAT_M_Heavy_Combat_Dozer
   rotate: false
-  xy: 556, 460
+  xy: 4, 276
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW_BelAZ
   rotate: false
-  xy: 692, 596
+  xy: 140, 412
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: 540
 UnitIcons/CW_Caterpillar_D7
   rotate: false
-  xy: 692, 460
+  xy: 276, 548
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW_Caterpillar_D9
   rotate: false
-  xy: 828, 868
+  xy: 412, 684
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW_DET
   rotate: false
-  xy: 828, 732
+  xy: 548, 820
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: 250
 UnitIcons/CW_Euclid_R
   rotate: false
-  xy: 828, 596
+  xy: 4, 140
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: 50
 UnitIcons/CW_K_700_Kirovets
   rotate: false
-  xy: 828, 460
+  xy: 140, 276
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW_KrAZ_255B
   rotate: false
-  xy: 964, 924
+  xy: 276, 412
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW_M60A1_AVLB
   rotate: false
-  xy: 964, 788
+  xy: 412, 548
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW_M728_Combat_Engineer_Vehicle
   rotate: false
-  xy: 1100, 924
+  xy: 548, 684
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW_MAZ_537_Heavy_Artillery_Tractor
   rotate: false
-  xy: 964, 652
+  xy: 684, 820
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW_MDK_2_Trench_Digger
   rotate: false
-  xy: 1100, 788
+  xy: 4, 4
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW_Mack_M123_10_ton_6
   rotate: false
-  xy: 1236, 924
+  xy: 140, 140
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: 6
 UnitIcons/CW_PTS_M_Amphibious_Transporter
   rotate: false
-  xy: 964, 516
+  xy: 276, 276
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW_Tatra_813_8_8_Kolos
   rotate: false
-  xy: 1100, 652
+  xy: 412, 412
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CW_Terex_33_19_Titan
   rotate: false
-  xy: 1236, 788
+  xy: 548, 548
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Centurion Mk 3
   rotate: false
-  xy: 1372, 924
+  xy: 684, 684
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Chieftain
   rotate: false
-  xy: 1100, 516
+  xy: 820, 820
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CivilEngineeringSurveyTeam
   rotate: false
-  xy: 1236, 652
+  xy: 140, 4
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/CombatEngineer
   rotate: false
-  xy: 1372, 788
+  xy: 276, 140
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/EE-T1 Osório (prototype)
   rotate: false
-  xy: 1508, 924
+  xy: 412, 276
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Leopard 1
   rotate: false
-  xy: 1236, 516
+  xy: 548, 412
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Leopard 2 (prototype)
   rotate: false
-  xy: 1372, 652
+  xy: 684, 548
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/M1 Abrams (early)
   rotate: false
-  xy: 1508, 788
+  xy: 820, 684
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/M48 Patton
   rotate: false
-  xy: 1644, 924
+  xy: 956, 820
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/M60 Patton
   rotate: false
-  xy: 1372, 516
+  xy: 276, 4
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/PontoonBridgeSection
   rotate: false
-  xy: 1508, 652
+  xy: 412, 140
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/RedCrossDelegate
   rotate: false
-  xy: 1644, 788
+  xy: 548, 276
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Resilience_Bunker
   rotate: false
-  xy: 1780, 924
+  xy: 684, 412
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Resilience_Comms
   rotate: false
-  xy: 1916, 924
+  xy: 820, 548
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Resilience_Engineering
   rotate: false
-  xy: 1508, 516
+  xy: 956, 684
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Resilience_Fire
   rotate: false
-  xy: 1644, 652
+  xy: 1092, 820
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Resilience_Hospital
   rotate: false
-  xy: 1780, 788
+  xy: 412, 4
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Resilience_Power
   rotate: false
-  xy: 1916, 788
+  xy: 548, 140
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Resilience_Shelter
   rotate: false
-  xy: 1644, 516
+  xy: 684, 276
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Resilience_Water
   rotate: false
-  xy: 1780, 652
+  xy: 820, 412
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/T-34-85
   rotate: false
-  xy: 964, 380
+  xy: 684, 140
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/T-54
   rotate: false
-  xy: 1916, 652
+  xy: 956, 548
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/T-55
   rotate: false
-  xy: 1780, 516
+  xy: 1092, 684
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/T-62
   rotate: false
-  xy: 1916, 516
+  xy: 1228, 820
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/T-64A
   rotate: false
-  xy: 1100, 380
+  xy: 820, 276
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/T-72 Ural
   rotate: false
-  xy: 1236, 380
+  xy: 956, 412
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/T-80
   rotate: false
-  xy: 1916, 380
+  xy: 548, 4
   size: 128, 128
   orig: 128, 128
   offset: 0, 0

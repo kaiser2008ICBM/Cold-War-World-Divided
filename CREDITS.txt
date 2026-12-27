@@ -21,3 +21,5 @@ Historical references and individual details remain subject to review.
 0.9.0: original Cold War artillery and missile unit icons generated specifically for this mod; no external sprite pack redistributed.
 
 Version 1.0.0 additions: historical figures, spaceflight programmes, and national elite formations researched from public historical references; gameplay abstractions are original mod design.
+
+Nation flags (Images/NationPortraits): flag artwork from Wikimedia Commons (commons.wikimedia.org), cropped to round icons. Period flags used for Spain (1945-1977), Hungary (1949-1956), Romania (1952-1965), Bulgaria (1948-1967), Egypt (1922-1953), Iran (1964-1980) and Yugoslavia (1946-1992).
