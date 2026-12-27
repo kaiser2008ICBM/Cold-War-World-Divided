@@ -42,7 +42,7 @@
       "Rationalism": 20
     },
     "uniques": [
-      "[+30]% weight to [Armor] for AI decisions",
+      "[+30]% weight to [Armored] for AI decisions",
       "[+25]% weight to [WaterSubmarine] for AI decisions",
       "[+25]% weight to [WaterRanged] for AI decisions",
       "[+20]% weight to [Missile] for AI decisions"
@@ -90,7 +90,7 @@
       "Rationalism": 25
     },
     "uniques": [
-      "[+20]% weight to [Armor] for AI decisions",
+      "[+20]% weight to [Armored] for AI decisions",
       "[+15]% weight to [WaterRanged] for AI decisions"
     ]
   },
@@ -158,7 +158,7 @@
       "Rationalism": 10
     },
     "uniques": [
-      "[+20]% weight to [Armor] for AI decisions",
+      "[+20]% weight to [Armored] for AI decisions",
       "[+15]% weight to [WaterRanged] for AI decisions"
     ]
   },

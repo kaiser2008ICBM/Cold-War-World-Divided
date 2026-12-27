@@ -289,7 +289,7 @@
   },
   {
     "name": "AH-1 Cobra",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 96,
     "movement": 4,
     "strength": 42,
@@ -299,7 +299,7 @@
   },
   {
     "name": "AH-64A Apache",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 140,
     "movement": 4,
     "strength": 62,
@@ -309,7 +309,7 @@
   },
   {
     "name": "AML-90",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 76,
     "movement": 4,
     "strength": 32,
@@ -351,7 +351,7 @@
   },
   {
     "name": "AMX-10P",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 90,
     "movement": 3,
     "strength": 39,
@@ -361,7 +361,7 @@
   },
   {
     "name": "AMX-10RC",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 108,
     "movement": 4,
     "strength": 46,
@@ -371,7 +371,7 @@
   },
   {
     "name": "AMX-32 (prototype)",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 126,
     "movement": 2,
     "strength": 65,
@@ -986,7 +986,7 @@
   },
   {
     "name": "BMP-1",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 82,
     "movement": 3,
     "strength": 34,
@@ -1066,7 +1066,7 @@
   },
   {
     "name": "BMP-2",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 102,
     "movement": 3,
     "strength": 44,
@@ -1118,7 +1118,7 @@
   },
   {
     "name": "BMP-3 (prototype/late Cold War)",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 122,
     "movement": 3,
     "strength": 52,
@@ -1142,7 +1142,7 @@
   },
   {
     "name": "BRDM-1",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 58,
     "movement": 4,
     "strength": 25,
@@ -1152,7 +1152,7 @@
   },
   {
     "name": "BRDM-2",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 78,
     "movement": 4,
     "strength": 33,
@@ -1162,7 +1162,7 @@
   },
   {
     "name": "BTR-152",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 52,
     "movement": 3,
     "strength": 24,
@@ -1170,7 +1170,7 @@
   },
   {
     "name": "BTR-40",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 48,
     "movement": 3,
     "strength": 22,
@@ -1178,7 +1178,7 @@
   },
   {
     "name": "BTR-50",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 58,
     "movement": 3,
     "strength": 26,
@@ -1200,7 +1200,7 @@
   },
   {
     "name": "BTR-60",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 68,
     "movement": 3,
     "strength": 30,
@@ -1208,7 +1208,7 @@
   },
   {
     "name": "BTR-70",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 78,
     "movement": 3,
     "strength": 34,
@@ -1216,7 +1216,7 @@
   },
   {
     "name": "BTR-80",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 92,
     "movement": 3,
     "strength": 40,
@@ -1238,7 +1238,7 @@
   },
   {
     "name": "BTR-90 (prototype)",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 105,
     "movement": 3,
     "strength": 45,
@@ -1246,7 +1246,7 @@
   },
   {
     "name": "BVP-1",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 84,
     "movement": 3,
     "strength": 36,
@@ -1898,7 +1898,7 @@
   },
   {
     "name": "Centurion Mk 3",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 70,
     "movement": 2,
     "strength": 39,
@@ -1952,7 +1952,7 @@
   },
   {
     "name": "Chieftain",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 108,
     "movement": 2,
     "strength": 57,
@@ -2406,7 +2406,7 @@
   },
   {
     "name": "EE-11 Urutu",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 80,
     "movement": 3,
     "strength": 35,
@@ -2414,7 +2414,7 @@
   },
   {
     "name": "EE-9 Cascavel",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 88,
     "movement": 4,
     "strength": 38,
@@ -2424,7 +2424,7 @@
   },
   {
     "name": "EE-T1 Osório (prototype)",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 136,
     "movement": 2,
     "strength": 69,
@@ -2917,7 +2917,7 @@
   },
   {
     "name": "FV432",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 72,
     "movement": 3,
     "strength": 32,
@@ -4811,7 +4811,7 @@
   },
   {
     "name": "Leopard 1",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 102,
     "movement": 2,
     "strength": 54,
@@ -4819,7 +4819,7 @@
   },
   {
     "name": "Leopard 2 (prototype)",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 132,
     "movement": 2,
     "strength": 68,
@@ -4862,7 +4862,7 @@
   },
   {
     "name": "Luchs",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 96,
     "movement": 4,
     "strength": 41,
@@ -4932,7 +4932,7 @@
   },
   {
     "name": "M1 Abrams (early)",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 138,
     "movement": 2,
     "strength": 70,
@@ -4940,7 +4940,7 @@
   },
   {
     "name": "M113",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 62,
     "movement": 3,
     "strength": 28,
@@ -4976,7 +4976,7 @@
   },
   {
     "name": "M2 Bradley",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 118,
     "movement": 3,
     "strength": 50,
@@ -4986,7 +4986,7 @@
   },
   {
     "name": "M48 Patton",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 76,
     "movement": 2,
     "strength": 42,
@@ -4994,7 +4994,7 @@
   },
   {
     "name": "M59 APC",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 50,
     "movement": 3,
     "strength": 24,
@@ -5002,7 +5002,7 @@
   },
   {
     "name": "M60 Patton",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 96,
     "movement": 2,
     "strength": 52,
@@ -5124,7 +5124,7 @@
   },
   {
     "name": "Marder 1",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 88,
     "movement": 3,
     "strength": 38,
@@ -5220,7 +5220,7 @@
   },
   {
     "name": "Mi-24 Hind",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 112,
     "movement": 4,
     "strength": 50,
@@ -5230,7 +5230,7 @@
   },
   {
     "name": "Mi-8 Hip",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 78,
     "movement": 4,
     "strength": 36,
@@ -6341,7 +6341,7 @@
   },
   {
     "name": "OT-64 SKOT",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 70,
     "movement": 3,
     "strength": 31,
@@ -6643,7 +6643,7 @@
   },
   {
     "name": "Pbv 302",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 86,
     "movement": 3,
     "strength": 38,
@@ -8155,7 +8155,7 @@
   },
   {
     "name": "T-34/85",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 55,
     "movement": 2,
     "strength": 32,
@@ -8163,7 +8163,7 @@
   },
   {
     "name": "T-54",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 78,
     "movement": 2,
     "strength": 43,
@@ -8171,7 +8171,7 @@
   },
   {
     "name": "T-55",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 84,
     "movement": 2,
     "strength": 46,
@@ -8179,7 +8179,7 @@
   },
   {
     "name": "T-62",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 98,
     "movement": 2,
     "strength": 53,
@@ -8187,7 +8187,7 @@
   },
   {
     "name": "T-64A",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 116,
     "movement": 2,
     "strength": 61,
@@ -8195,7 +8195,7 @@
   },
   {
     "name": "T-72 Ural",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 122,
     "movement": 2,
     "strength": 64,
@@ -8203,7 +8203,7 @@
   },
   {
     "name": "T-80",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 142,
     "movement": 2,
     "strength": 72,
@@ -8692,7 +8692,7 @@
   },
   {
     "name": "Type 60 APC",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 60,
     "movement": 3,
     "strength": 27,
@@ -8847,7 +8847,7 @@
   },
   {
     "name": "UH-1 Iroquois",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 74,
     "movement": 4,
     "strength": 34,
@@ -9020,7 +9020,7 @@
   },
   {
     "name": "VAB",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 88,
     "movement": 3,
     "strength": 38,
@@ -9138,7 +9138,7 @@
   },
   {
     "name": "Warrior",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 112,
     "movement": 3,
     "strength": 48,
@@ -9234,7 +9234,7 @@
   },
   {
     "name": "YPR-765",
-    "unitType": "Armor",
+    "unitType": "Armored",
     "cost": 94,
     "movement": 3,
     "strength": 41,
