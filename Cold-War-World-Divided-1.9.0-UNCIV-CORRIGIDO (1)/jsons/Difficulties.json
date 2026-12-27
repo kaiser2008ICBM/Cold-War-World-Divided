@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Cold War Realism",
+    "baseHappiness": -1,
+    "extraHappinessPerLuxury": 0.5,
+    "researchCostModifier": 1.08,
+    "unitCostModifier": 1.12,
+    "unitSupplyBase": 4,
+    "unitSupplyPerCity": 1,
+    "buildingCostModifier": 1.08,
+    "policyCostModifier": 1.05,
+    "unhappinessModifier": 1.12,
+    "barbarianBonus": 0.2,
+    "barbarianSpawnDelay": 4,
+    "aiDifficultyLevel": "Prince",
+    "aiCityGrowthModifier": 1.05,
+    "aiUnitCostModifier": 0.95,
+    "aiBuildingCostModifier": 0.95,
+    "aiWonderCostModifier": 0.98,
+    "aiBuildingMaintenanceModifier": 0.95,
+    "aiUnitMaintenanceModifier": 0.95,
+    "aiUnitSupplyModifier": 0.1,
+    "aiUnhappinessModifier": 0.95,
+    "turnBarbariansCanEnterPlayerTiles": 0,
+    "clearBarbarianCampReward": 20
+  }
+]

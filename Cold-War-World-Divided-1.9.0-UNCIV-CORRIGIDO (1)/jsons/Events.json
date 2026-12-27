@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Berlin Airlift Crisis",
+    "text": "The blockade of West Berlin threatens the survival of the western sectors. How should the government respond?",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Organize a massive airlift",
+        "uniques": [
+          "Gain [120] [Gold]",
+          "Gain [80] [Science]"
+        ]
+      },
+      {
+        "text": "Negotiate a temporary settlement",
+        "uniques": [
+          "Gain [70] [Gold]",
+          "Gain [40] [Culture]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Suez Crisis",
+    "text": "The Suez Canal has been nationalized and international access is contested. Choose a diplomatic and logistical response.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Secure alternative shipping routes",
+        "uniques": [
+          "Gain [100] [Gold]",
+          "Gain [60] [Production]"
+        ]
+      },
+      {
+        "text": "Pursue diplomatic mediation",
+        "uniques": [
+          "Gain [90] [Culture]",
+          "Gain [60] [Gold]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cuban Missile Crisis",
+    "text": "A nuclear confrontation has brought the world to the brink. Choose between escalation and de-escalation.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Establish a negotiated withdrawal",
+        "uniques": [
+          "Gain [120] [Culture]",
+          "Gain [80] [Gold]"
+        ]
+      },
+      {
+        "text": "Maintain maximum strategic alert",
+        "uniques": [
+          "Gain [100] [Science]",
+          "Gain [60] [Production]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "1973 Oil Crisis",
+    "text": "An oil embargo and supply shock disrupt energy markets. The government must respond to shortages and industrial pressure.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Accelerate energy diversification",
+        "uniques": [
+          "Gain [100] [Science]",
+          "Gain [80] [Production]"
+        ]
+      },
+      {
+        "text": "Subsidize strategic fuel supplies",
+        "uniques": [
+          "Gain [130] [Gold]",
+          "Gain [50] [Production]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Three Mile Island Accident",
+    "text": "A serious nuclear power station accident has shaken public confidence. Choose a regulatory response.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Strengthen nuclear safety oversight",
+        "uniques": [
+          "Gain [100] [Science]",
+          "Gain [80] [Culture]"
+        ]
+      },
+      {
+        "text": "Maintain generation while reviewing procedures",
+        "uniques": [
+          "Gain [100] [Production]",
+          "Gain [50] [Gold]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Chernobyl Disaster",
+    "text": "A catastrophic reactor accident has caused a major radiological emergency. Emergency response and long-term recovery require national resources.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Prioritize evacuation and containment",
+        "uniques": [
+          "Gain [100] [Culture]",
+          "Gain [80] [Science]"
+        ]
+      },
+      {
+        "text": "Mobilize industrial recovery resources",
+        "uniques": [
+          "Gain [120] [Production]",
+          "Gain [60] [Gold]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Strategic Industrial Dispersal",
+    "text": "Rising strategic tensions raise concerns about concentrated industrial capacity. Decide how to prepare the national economy.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Disperse critical production",
+        "uniques": [
+          "Gain [100] [Production]",
+          "Gain [70] [Science]"
+        ]
+      },
+      {
+        "text": "Expand hardened central facilities",
+        "uniques": [
+          "Gain [100] [Gold]",
+          "Gain [80] [Production]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "National Rail Mobilization",
+    "text": "A strategic transport review identifies the need to coordinate civilian and military rail capacity.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Prioritize military freight capacity",
+        "uniques": [
+          "Gain [120] [Production]",
+          "Gain [50] [Gold]"
+        ]
+      },
+      {
+        "text": "Prioritize civilian freight and trade",
+        "uniques": [
+          "Gain [100] [Gold]",
+          "Gain [70] [Culture]"
+        ]
+      }
+    ]
+  }
+]

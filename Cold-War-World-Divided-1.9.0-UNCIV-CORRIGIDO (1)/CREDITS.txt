@@ -1,0 +1,23 @@
+Cold War: World Divided
+
+Mod implementation and generated project files: ChatGPT (OpenAI), acting as AI development assistant.
+Project concept, creative direction, and prompts: Renan.
+Historical references and individual details remain subject to review.
+
+0.4.0 — Expansão naval, perfis de IA e documentação: ChatGPT (OpenAI), assistência de implementação; Renan, conceito e direção criativa.
+
+0.5.0 update: Cold War Realism difficulty, insurgency/security abstractions, nuclear shipyard infrastructure, and national research/industrial projects.
+
+0.6.0 — Infantry catalogue, national research establishments and Cold War technology tree. Historical naming and balance remain subject to further review.
+
+0.7.0 — Added 36 nation-exclusive historical landmarks and NATIONAL_LANDMARKS.md.
+
+0.8.0 — Global Cold War Expansion: air forces, strategic missiles, research institutions, intelligence, space race, military-industrial systems, support formations, resources and international institutions.
+
+
+
+
+
+0.9.0: original Cold War artillery and missile unit icons generated specifically for this mod; no external sprite pack redistributed.
+
+Version 1.0.0 additions: historical figures, spaceflight programmes, and national elite formations researched from public historical references; gameplay abstractions are original mod design.

@@ -1,0 +1,79 @@
+# Artilharia e forças de mísseis — 0.9.0
+
+- Unidades adicionadas: 69.
+- Tecnologias adicionadas: Self-Propelled Artillery; Multiple Rocket Launcher Systems; Mobile Ballistic Missile Launchers.
+- Ícones: sprites originais em pixel art, incluídos em `Images/UnitIcons/`, com transparência e dimensões de 128×128.
+
+## Catálogo
+
+- **M114 155 mm Howitzer** — Disponível no catálogo comum; tecnologia: Mechanized Infantry Doctrine.
+- **M109 155 mm Self-Propelled Howitzer** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **M110 203 mm Self-Propelled Howitzer** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **M107 175 mm Self-Propelled Gun** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **D-30 122 mm Howitzer** — Disponível no catálogo comum; tecnologia: Mechanized Infantry Doctrine.
+- **D-20 152 mm Howitzer** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **2S1 Gvozdika** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **2S3 Akatsiya** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **2S5 Giatsint-S** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **2S7 Pion** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **BM-21 Grad** — Disponível no catálogo comum; tecnologia: Multiple Rocket Launcher Systems.
+- **BM-27 Uragan** — Disponível no catálogo comum; tecnologia: Multiple Rocket Launcher Systems.
+- **BM-30 Smerch** — Disponível no catálogo comum; tecnologia: Multiple Rocket Launcher Systems.
+- **M270 MLRS** — Disponível no catálogo comum; tecnologia: Multiple Rocket Launcher Systems.
+- **LARS 2** — Disponível no catálogo comum; tecnologia: Multiple Rocket Launcher Systems.
+- **RM-70** — Disponível no catálogo comum; tecnologia: Multiple Rocket Launcher Systems.
+- **FH-70 155 mm Howitzer** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **AMX-30 AuF1** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **TRF1 155 mm Howitzer** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **Bandkanon 1** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **Type 75 155 mm Self-Propelled Howitzer** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **Type 75 Multiple Rocket Launcher** — Disponível no catálogo comum; tecnologia: Multiple Rocket Launcher Systems.
+- **M-46 130 mm Field Gun** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **M-1977 Koksan** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **Dana vz.77** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **Nora B-52** — Disponível no catálogo comum; tecnologia: Self-Propelled Artillery.
+- **M-77 Oganj** — Disponível no catálogo comum; tecnologia: Multiple Rocket Launcher Systems.
+- **LAR-160** — Disponível no catálogo comum; tecnologia: Multiple Rocket Launcher Systems.
+- **Pluton Tactical Missile Launcher** — Disponível no catálogo comum; tecnologia: Ballistic Missile Engineering.
+- **MGM-52 Lance Launcher** — Disponível no catálogo comum; tecnologia: Ballistic Missile Engineering.
+- **MGM-31 Pershing II Launcher** — Disponível no catálogo comum; tecnologia: Intermediate-Range Ballistic Missiles.
+- **R-17 Elbrus (Scud-B) Launcher** — Disponível no catálogo comum; tecnologia: Ballistic Missile Engineering.
+- **9K79 Tochka Launcher** — Disponível no catálogo comum; tecnologia: Mobile Ballistic Missile Launchers.
+- **RSD-10 Pioneer (SS-20) Launcher** — Disponível no catálogo comum; tecnologia: Intermediate-Range Ballistic Missiles.
+- **R-12 Dvina Launcher** — Disponível no catálogo comum; tecnologia: Intermediate-Range Ballistic Missiles.
+- **DF-3A Launcher** — Disponível no catálogo comum; tecnologia: Intermediate-Range Ballistic Missiles.
+- **DF-5 ICBM Silo Complex** — Disponível no catálogo comum; tecnologia: Intercontinental Ballistic Missiles.
+- **Jericho II Mobile Launcher** — Disponível no catálogo comum; tecnologia: Intermediate-Range Ballistic Missiles.
+- **Hwasong-5 (Scud-B) Launcher** — Disponível no catálogo comum; tecnologia: Ballistic Missile Engineering.
+- **Hyunmoo-1 Missile Launcher** — Disponível no catálogo comum; tecnologia: Mobile Ballistic Missile Launchers.
+- **M198 155 mm Howitzer** — United States; tecnologia: Self-Propelled Artillery.
+- **MGM-29 Sergeant Launcher** — United States; tecnologia: Ballistic Missile Engineering.
+- **2S4 Tyulpan** — Soviet Union; tecnologia: Self-Propelled Artillery.
+- **RT-2PM Topol Mobile ICBM Launcher** — Soviet Union; tecnologia: Intercontinental Ballistic Missiles.
+- **FV433 Abbot** — United Kingdom; tecnologia: Self-Propelled Artillery.
+- **AMX-13 Mk F3 155 mm** — France; tecnologia: Self-Propelled Artillery.
+- **Hadès Missile Launcher** — France; tecnologia: Mobile Ballistic Missile Launchers.
+- **M109A3B Canadian Howitzer** — Canada; tecnologia: Self-Propelled Artillery.
+- **M109G Bundeswehr Howitzer** — West Germany; tecnologia: Self-Propelled Artillery.
+- **LARS 110 SF Rocket Launcher** — West Germany; tecnologia: Multiple Rocket Launcher Systems.
+- **Palmaria 155 mm Self-Propelled Howitzer** — Italy; tecnologia: Self-Propelled Artillery.
+- **Teruel Multiple Rocket Launcher** — Spain; tecnologia: Multiple Rocket Launcher Systems.
+- **2S1 Gvozdika NVA** — East Germany; tecnologia: Self-Propelled Artillery.
+- **BM-21 Grad (Polish production)** — Poland; tecnologia: Multiple Rocket Launcher Systems.
+- **RM-70 (Czechoslovak Army)** — Czechoslovakia; tecnologia: Multiple Rocket Launcher Systems.
+- **APR-40** — Romania; tecnologia: Multiple Rocket Launcher Systems.
+- **Model 1981 152 mm Howitzer** — Romania; tecnologia: Self-Propelled Artillery.
+- **Type 83 152 mm Self-Propelled Howitzer** — China; tecnologia: Self-Propelled Artillery.
+- **PHL-81 Multiple Rocket Launcher** — China; tecnologia: Multiple Rocket Launcher Systems.
+- **K136 Kooryong** — South Korea; tecnologia: Multiple Rocket Launcher Systems.
+- **Soltam M-68 155 mm Howitzer** — Israel; tecnologia: Self-Propelled Artillery.
+- **Sakr-18 Multiple Rocket Launcher** — Egypt; tecnologia: Multiple Rocket Launcher Systems.
+- **VCA Palmaria** — Argentina; tecnologia: Self-Propelled Artillery.
+- **M-84 Nora-A** — Yugoslavia; tecnologia: Self-Propelled Artillery.
+- **M52 Self-Propelled Howitzer (Turkish Army)** — Turkey; tecnologia: Self-Propelled Artillery.
+- **122 H 63 Field Howitzer** — Finland; tecnologia: Self-Propelled Artillery.
+- **M109A2NL** — Netherlands; tecnologia: Self-Propelled Artillery.
+- **M198 Australian Howitzer Battery** — Australia; tecnologia: Self-Propelled Artillery.
+- **ASTROS II (Brazilian Army)** — Brazil; tecnologia: Multiple Rocket Launcher Systems.
+
+**Nota histórica:** os valores de combate, alcance e custo são abstrações de balanceamento do Unciv, não dados técnicos ou instruções de emprego. Protótipos, projetos cancelados e sistemas posteriores a 1991 foram excluídos do catálogo operacional.

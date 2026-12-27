@@ -1,0 +1,731 @@
+[
+  {
+    "name": "Natural Gas",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Desert",
+      "Tundra"
+    ],
+    "improvedBy": [
+      "Oil well"
+    ],
+    "revealedBy": "Combustion",
+    "production": 1,
+    "gold": 2,
+    "civilopediaText": [
+      "A major twentieth-century energy source. Historically important fields included the Soviet Urengoy and Yamburg basins, the North Sea and the Persian Gulf."
+    ]
+  },
+  {
+    "name": "Bauxite",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Jungle",
+      "Hill"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Industrialization",
+    "production": 2,
+    "civilopediaText": [
+      "The principal ore of aluminium, crucial to aircraft, vehicles and electrical industries. Major Cold War producers included Australia, Guinea, Jamaica and the Soviet Union."
+    ]
+  },
+  {
+    "name": "Nickel",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Tundra",
+      "Hill",
+      "Forest"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Industrialization",
+    "production": 2,
+    "civilopediaText": [
+      "Used in corrosion-resistant and high-temperature alloys, including naval and aerospace applications. Norilsk and Sudbury were major mining centers."
+    ]
+  },
+  {
+    "name": "Cobalt",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Jungle",
+      "Plains"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Electronics",
+    "production": 1,
+    "science": 1,
+    "civilopediaText": [
+      "A critical alloying material for high-performance steels, magnets and industrial chemistry. Central African production was especially important during the Cold War."
+    ]
+  },
+  {
+    "name": "Tungsten",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Forest",
+      "Jungle"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Industrialization",
+    "production": 2,
+    "civilopediaText": [
+      "A dense, heat-resistant metal used in machine tools, armor-piercing ammunition and industrial equipment. China was a major global source."
+    ]
+  },
+  {
+    "name": "Chromium",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Plains",
+      "Tundra"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Industrialization",
+    "production": 2,
+    "civilopediaText": [
+      "Essential for stainless and heat-resistant steel. South African, Zimbabwean and Soviet ores were strategically significant."
+    ]
+  },
+  {
+    "name": "Manganese",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Plains",
+      "Jungle"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Iron Working",
+    "production": 2,
+    "civilopediaText": [
+      "A key steelmaking additive, important to heavy industry and armored-vehicle production. Major sources included the Soviet Union, South Africa and Brazil."
+    ]
+  },
+  {
+    "name": "Molybdenum",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Tundra",
+      "Desert"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Electronics",
+    "production": 1,
+    "science": 1,
+    "civilopediaText": [
+      "Used in high-strength steel and aerospace alloys. Its strategic value rose with advanced aircraft, missiles and power-generation technology."
+    ]
+  },
+  {
+    "name": "Rare Earth Elements",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Desert",
+      "Plains"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Computers",
+    "production": 1,
+    "science": 2,
+    "civilopediaText": [
+      "A group of elements increasingly important to electronics, precision guidance, magnets and advanced industrial systems. The Mountain Pass mine in the United States and Chinese deposits became strategically important."
+    ]
+  },
+  {
+    "name": "Titanium",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Desert",
+      "Tundra"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Robotics",
+    "production": 2,
+    "science": 1,
+    "civilopediaText": [
+      "A high strength-to-weight metal used in advanced aircraft, submarines, aerospace structures and chemical plants. Soviet and US aerospace programs were major consumers."
+    ]
+  },
+  {
+    "name": "Lithium",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Hill",
+      "Plains"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Computers",
+    "production": 1,
+    "science": 1,
+    "civilopediaText": [
+      "A light metal with growing importance in batteries, lubricants and specialized alloys. The Andean salt flats became a major long-term strategic reserve."
+    ]
+  },
+  {
+    "name": "Tin",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Hill",
+      "Plains"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Bronze Working",
+    "production": 1,
+    "gold": 1,
+    "civilopediaText": [
+      "Used in solder, coatings and alloys. Malaysian, Bolivian and Indonesian production featured prominently in twentieth-century trade."
+    ]
+  },
+  {
+    "name": "Phosphates",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Plains",
+      "Coast"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Fertilizer",
+    "production": 1,
+    "food": 1,
+    "civilopediaText": [
+      "Essential to industrial fertilizer and agricultural productivity. Moroccan and Western Saharan deposits were among the world’s most important reserves."
+    ]
+  },
+  {
+    "name": "Platinum Group Metals",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Plains",
+      "Tundra"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Electronics",
+    "production": 1,
+    "gold": 2,
+    "science": 1,
+    "civilopediaText": [
+      "Platinum-group metals were valuable for industrial catalysts, electronics and specialized equipment; South Africa held exceptionally important reserves."
+    ]
+  },
+  {
+    "name": "Uranium",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Plains",
+      "Tundra",
+      "Hill"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Atomic Theory",
+    "production": 1,
+    "science": 2,
+    "civilopediaText": [
+      "The central fuel of the nuclear age, used in civilian reactors and military nuclear programs. Important Cold War producers included Canada, the United States, South Africa, Australia and the Soviet Union."
+    ]
+  },
+  {
+    "name": "High-Grade Iron Ore",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Tundra",
+      "Plains"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Iron Working",
+    "production": 2,
+    "civilopediaText": [
+      "High-grade iron ore supported steel production at scale. The Kursk Magnetic Anomaly, the Brazilian Quadrilátero Ferrífero and the Mesabi Range were major industrial sources."
+    ]
+  },
+  {
+    "name": "Coking Coal",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Plains",
+      "Tundra"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Industrialization",
+    "production": 2,
+    "civilopediaText": [
+      "Metallurgical coal used in blast furnaces and heavy steelmaking. The Ruhr, Upper Silesia, Appalachia and Kuzbass were major industrial basins."
+    ]
+  },
+  {
+    "name": "Rubber",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Forest"
+    ],
+    "improvedBy": [
+      "Plantation"
+    ],
+    "revealedBy": "The Corporation",
+    "production": 1,
+    "gold": 1,
+    "civilopediaText": [
+      "Natural rubber was vital to tires, seals, cables and military logistics. Southeast Asian plantations and Brazilian Amazonian production shaped its history."
+    ]
+  },
+  {
+    "name": "Coffee",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Plains",
+      "Hill"
+    ],
+    "improvedBy": [
+      "Plantation"
+    ],
+    "revealedBy": "The Corporation",
+    "gold": 3,
+    "food": 1,
+    "civilopediaText": [
+      "A major export commodity of Brazil, Colombia, Ethiopia and Central America; coffee trade was economically and diplomatically significant during the Cold War."
+    ]
+  },
+  {
+    "name": "Cocoa",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Plains"
+    ],
+    "improvedBy": [
+      "Plantation"
+    ],
+    "revealedBy": "The Corporation",
+    "gold": 2,
+    "food": 1,
+    "civilopediaText": [
+      "A valuable tropical export, especially from Ghana, Côte d’Ivoire and Brazil."
+    ]
+  },
+  {
+    "name": "Tobacco",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "improvedBy": [
+      "Plantation"
+    ],
+    "revealedBy": "The Corporation",
+    "gold": 2,
+    "food": 1,
+    "civilopediaText": [
+      "A globally traded crop associated with exports from Cuba, the United States, Turkey and several Balkan countries."
+    ]
+  },
+  {
+    "name": "Tea",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Forest",
+      "Jungle"
+    ],
+    "improvedBy": [
+      "Plantation"
+    ],
+    "revealedBy": "The Corporation",
+    "gold": 2,
+    "food": 1,
+    "civilopediaText": [
+      "A major export from India, Ceylon (Sri Lanka), China and East Africa, with long-standing importance in global trade."
+    ]
+  },
+  {
+    "name": "Diamonds",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Desert",
+      "Plains"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Industrialization",
+    "gold": 4,
+    "civilopediaText": [
+      "Gem-quality diamonds were a major export and source of prestige, with important Cold War-era production in South Africa, the Soviet Union and Botswana."
+    ]
+  },
+  {
+    "name": "Amber",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Tundra",
+      "Forest",
+      "Plains"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "The Corporation",
+    "gold": 2,
+    "culture": 2,
+    "civilopediaText": [
+      "Baltic amber remained a regional luxury and cultural commodity, especially around the Baltic Sea."
+    ]
+  },
+  {
+    "name": "Olives",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Hill"
+    ],
+    "improvedBy": [
+      "Plantation"
+    ],
+    "revealedBy": "The Corporation",
+    "gold": 2,
+    "food": 1,
+    "civilopediaText": [
+      "Olive production supported Mediterranean food economies and exports, especially in Italy, Greece, Spain and Yugoslavia."
+    ]
+  },
+  {
+    "name": "Jade",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Jungle"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "The Corporation",
+    "gold": 2,
+    "culture": 2,
+    "civilopediaText": [
+      "Jade was a high-value ornamental stone, especially associated with China, Burma and East Asian cultural markets."
+    ]
+  },
+  {
+    "name": "Precious Gemstones",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Jungle",
+      "Desert"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "The Corporation",
+    "gold": 3,
+    "culture": 1,
+    "civilopediaText": [
+      "A broad representation of emeralds, rubies and sapphires traded through South Asia, Africa and Latin America."
+    ]
+  },
+  {
+    "name": "Uranium Ore",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Desert"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Nuclear Fission",
+    "production": 2,
+    "gold": 1,
+    "civilopediaText": [
+      "Uranium Ore, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+    ]
+  },
+  {
+    "name": "Plutonium",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Desert"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Nuclear Warhead Miniaturization",
+    "production": 1,
+    "gold": 2,
+    "civilopediaText": [
+      "Plutonium, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+    ]
+  },
+  {
+    "name": "Beryllium",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Mountain"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Advanced Materials Science",
+    "production": 1,
+    "gold": 1,
+    "civilopediaText": [
+      "Beryllium, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+    ]
+  },
+  {
+    "name": "Helium-3 Research Reserve",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Tundra"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Lunar Exploration",
+    "production": 1,
+    "gold": 2,
+    "civilopediaText": [
+      "Helium-3 Research Reserve, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+    ]
+  },
+  {
+    "name": "High-Grade Silicon",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Plains"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Semiconductor Manufacturing",
+    "production": 1,
+    "gold": 2,
+    "civilopediaText": [
+      "High-Grade Silicon, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+    ]
+  },
+  {
+    "name": "Phosphate",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Plains"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Chemistry",
+    "production": 1,
+    "gold": 1,
+    "civilopediaText": [
+      "Phosphate, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+    ]
+  },
+  {
+    "name": "Industrial Diamonds",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Jungle"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Advanced Materials Science",
+    "production": 1,
+    "gold": 2,
+    "civilopediaText": [
+      "Industrial Diamonds, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+    ]
+  },
+  {
+    "name": "Cotton",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Desert"
+    ],
+    "improvedBy": [
+      "Plantation"
+    ],
+    "revealedBy": "Refrigeration",
+    "production": 0,
+    "gold": 3,
+    "civilopediaText": [
+      "Cotton, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+    ]
+  },
+  {
+    "name": "Sugar",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Jungle"
+    ],
+    "improvedBy": [
+      "Plantation"
+    ],
+    "revealedBy": "Refrigeration",
+    "production": 0,
+    "gold": 3,
+    "civilopediaText": [
+      "Sugar, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+    ]
+  },
+  {
+    "name": "Citrus",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Jungle"
+    ],
+    "improvedBy": [
+      "Plantation"
+    ],
+    "revealedBy": "Refrigeration",
+    "production": 0,
+    "gold": 3,
+    "civilopediaText": [
+      "Citrus, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+    ]
+  },
+  {
+    "name": "Wool",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Tundra"
+    ],
+    "improvedBy": [
+      "Pasture"
+    ],
+    "revealedBy": "Refrigeration",
+    "production": 0,
+    "gold": 3,
+    "civilopediaText": [
+      "Wool, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+    ]
+  },
+  {
+    "name": "Silk",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Plains"
+    ],
+    "improvedBy": [
+      "Plantation"
+    ],
+    "revealedBy": "Refrigeration",
+    "production": 0,
+    "gold": 4,
+    "civilopediaText": [
+      "Silk, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+    ]
+  },
+  {
+    "name": "Furs",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Tundra",
+      "Forest"
+    ],
+    "improvedBy": [
+      "Camp"
+    ],
+    "revealedBy": "Refrigeration",
+    "production": 0,
+    "gold": 3,
+    "civilopediaText": [
+      "Furs, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+    ]
+  },
+  {
+    "name": "Pearls",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Coast"
+    ],
+    "improvedBy": [
+      "Fishing Boats"
+    ],
+    "revealedBy": "Refrigeration",
+    "production": 0,
+    "gold": 4,
+    "civilopediaText": [
+      "Pearls, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+    ]
+  },
+  {
+    "name": "Vanadium",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Mountain"
+    ],
+    "improvedBy": [
+      "Mine"
+    ],
+    "revealedBy": "Advanced Materials Science",
+    "production": 2,
+    "gold": 0,
+    "civilopediaText": [
+      "Vanadium, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+    ]
+  }
+]
