@@ -14,7 +14,9 @@
     "production": 1,
     "gold": 2,
     "civilopediaText": [
-      "A major twentieth-century energy source. Historically important fields included the Soviet Urengoy and Yamburg basins, the North Sea and the Persian Gulf."
+      {
+        "text": "A major twentieth-century energy source. Historically important fields included the Soviet Urengoy and Yamburg basins, the North Sea and the Persian Gulf."
+      }
     ]
   },
   {
@@ -31,7 +33,9 @@
     "revealedBy": "Industrialization",
     "production": 2,
     "civilopediaText": [
-      "The principal ore of aluminium, crucial to aircraft, vehicles and electrical industries. Major Cold War producers included Australia, Guinea, Jamaica and the Soviet Union."
+      {
+        "text": "The principal ore of aluminium, crucial to aircraft, vehicles and electrical industries. Major Cold War producers included Australia, Guinea, Jamaica and the Soviet Union."
+      }
     ]
   },
   {
@@ -48,7 +52,9 @@
     "revealedBy": "Industrialization",
     "production": 2,
     "civilopediaText": [
-      "Used in corrosion-resistant and high-temperature alloys, including naval and aerospace applications. Norilsk and Sudbury were major mining centers."
+      {
+        "text": "Used in corrosion-resistant and high-temperature alloys, including naval and aerospace applications. Norilsk and Sudbury were major mining centers."
+      }
     ]
   },
   {
@@ -66,7 +72,9 @@
     "production": 1,
     "science": 1,
     "civilopediaText": [
-      "A critical alloying material for high-performance steels, magnets and industrial chemistry. Central African production was especially important during the Cold War."
+      {
+        "text": "A critical alloying material for high-performance steels, magnets and industrial chemistry. Central African production was especially important during the Cold War."
+      }
     ]
   },
   {
@@ -83,7 +91,9 @@
     "revealedBy": "Industrialization",
     "production": 2,
     "civilopediaText": [
-      "A dense, heat-resistant metal used in machine tools, armor-piercing ammunition and industrial equipment. China was a major global source."
+      {
+        "text": "A dense, heat-resistant metal used in machine tools, armor-piercing ammunition and industrial equipment. China was a major global source."
+      }
     ]
   },
   {
@@ -100,7 +110,9 @@
     "revealedBy": "Industrialization",
     "production": 2,
     "civilopediaText": [
-      "Essential for stainless and heat-resistant steel. South African, Zimbabwean and Soviet ores were strategically significant."
+      {
+        "text": "Essential for stainless and heat-resistant steel. South African, Zimbabwean and Soviet ores were strategically significant."
+      }
     ]
   },
   {
@@ -117,7 +129,9 @@
     "revealedBy": "Iron Working",
     "production": 2,
     "civilopediaText": [
-      "A key steelmaking additive, important to heavy industry and armored-vehicle production. Major sources included the Soviet Union, South Africa and Brazil."
+      {
+        "text": "A key steelmaking additive, important to heavy industry and armored-vehicle production. Major sources included the Soviet Union, South Africa and Brazil."
+      }
     ]
   },
   {
@@ -135,7 +149,9 @@
     "production": 1,
     "science": 1,
     "civilopediaText": [
-      "Used in high-strength steel and aerospace alloys. Its strategic value rose with advanced aircraft, missiles and power-generation technology."
+      {
+        "text": "Used in high-strength steel and aerospace alloys. Its strategic value rose with advanced aircraft, missiles and power-generation technology."
+      }
     ]
   },
   {
@@ -153,7 +169,9 @@
     "production": 1,
     "science": 2,
     "civilopediaText": [
-      "A group of elements increasingly important to electronics, precision guidance, magnets and advanced industrial systems. The Mountain Pass mine in the United States and Chinese deposits became strategically important."
+      {
+        "text": "A group of elements increasingly important to electronics, precision guidance, magnets and advanced industrial systems. The Mountain Pass mine in the United States and Chinese deposits became strategically important."
+      }
     ]
   },
   {
@@ -171,7 +189,9 @@
     "production": 2,
     "science": 1,
     "civilopediaText": [
-      "A high strength-to-weight metal used in advanced aircraft, submarines, aerospace structures and chemical plants. Soviet and US aerospace programs were major consumers."
+      {
+        "text": "A high strength-to-weight metal used in advanced aircraft, submarines, aerospace structures and chemical plants. Soviet and US aerospace programs were major consumers."
+      }
     ]
   },
   {
@@ -189,7 +209,9 @@
     "production": 1,
     "science": 1,
     "civilopediaText": [
-      "A light metal with growing importance in batteries, lubricants and specialized alloys. The Andean salt flats became a major long-term strategic reserve."
+      {
+        "text": "A light metal with growing importance in batteries, lubricants and specialized alloys. The Andean salt flats became a major long-term strategic reserve."
+      }
     ]
   },
   {
@@ -207,7 +229,9 @@
     "production": 1,
     "gold": 1,
     "civilopediaText": [
-      "Used in solder, coatings and alloys. Malaysian, Bolivian and Indonesian production featured prominently in twentieth-century trade."
+      {
+        "text": "Used in solder, coatings and alloys. Malaysian, Bolivian and Indonesian production featured prominently in twentieth-century trade."
+      }
     ]
   },
   {
@@ -225,7 +249,9 @@
     "production": 1,
     "food": 1,
     "civilopediaText": [
-      "Essential to industrial fertilizer and agricultural productivity. Moroccan and Western Saharan deposits were among the world’s most important reserves."
+      {
+        "text": "Essential to industrial fertilizer and agricultural productivity. Moroccan and Western Saharan deposits were among the world’s most important reserves."
+      }
     ]
   },
   {
@@ -244,7 +270,9 @@
     "gold": 2,
     "science": 1,
     "civilopediaText": [
-      "Platinum-group metals were valuable for industrial catalysts, electronics and specialized equipment; South Africa held exceptionally important reserves."
+      {
+        "text": "Platinum-group metals were valuable for industrial catalysts, electronics and specialized equipment; South Africa held exceptionally important reserves."
+      }
     ]
   },
   {
@@ -263,7 +291,9 @@
     "production": 1,
     "science": 2,
     "civilopediaText": [
-      "The central fuel of the nuclear age, used in civilian reactors and military nuclear programs. Important Cold War producers included Canada, the United States, South Africa, Australia and the Soviet Union."
+      {
+        "text": "The central fuel of the nuclear age, used in civilian reactors and military nuclear programs. Important Cold War producers included Canada, the United States, South Africa, Australia and the Soviet Union."
+      }
     ]
   },
   {
@@ -280,7 +310,9 @@
     "revealedBy": "Iron Working",
     "production": 2,
     "civilopediaText": [
-      "High-grade iron ore supported steel production at scale. The Kursk Magnetic Anomaly, the Brazilian Quadrilátero Ferrífero and the Mesabi Range were major industrial sources."
+      {
+        "text": "High-grade iron ore supported steel production at scale. The Kursk Magnetic Anomaly, the Brazilian Quadrilátero Ferrífero and the Mesabi Range were major industrial sources."
+      }
     ]
   },
   {
@@ -297,7 +329,9 @@
     "revealedBy": "Industrialization",
     "production": 2,
     "civilopediaText": [
-      "Metallurgical coal used in blast furnaces and heavy steelmaking. The Ruhr, Upper Silesia, Appalachia and Kuzbass were major industrial basins."
+      {
+        "text": "Metallurgical coal used in blast furnaces and heavy steelmaking. The Ruhr, Upper Silesia, Appalachia and Kuzbass were major industrial basins."
+      }
     ]
   },
   {
@@ -314,7 +348,9 @@
     "production": 1,
     "gold": 1,
     "civilopediaText": [
-      "Natural rubber was vital to tires, seals, cables and military logistics. Southeast Asian plantations and Brazilian Amazonian production shaped its history."
+      {
+        "text": "Natural rubber was vital to tires, seals, cables and military logistics. Southeast Asian plantations and Brazilian Amazonian production shaped its history."
+      }
     ]
   },
   {
@@ -332,7 +368,9 @@
     "gold": 3,
     "food": 1,
     "civilopediaText": [
-      "A major export commodity of Brazil, Colombia, Ethiopia and Central America; coffee trade was economically and diplomatically significant during the Cold War."
+      {
+        "text": "A major export commodity of Brazil, Colombia, Ethiopia and Central America; coffee trade was economically and diplomatically significant during the Cold War."
+      }
     ]
   },
   {
@@ -349,7 +387,9 @@
     "gold": 2,
     "food": 1,
     "civilopediaText": [
-      "A valuable tropical export, especially from Ghana, Côte d’Ivoire and Brazil."
+      {
+        "text": "A valuable tropical export, especially from Ghana, Côte d’Ivoire and Brazil."
+      }
     ]
   },
   {
@@ -366,7 +406,9 @@
     "gold": 2,
     "food": 1,
     "civilopediaText": [
-      "A globally traded crop associated with exports from Cuba, the United States, Turkey and several Balkan countries."
+      {
+        "text": "A globally traded crop associated with exports from Cuba, the United States, Turkey and several Balkan countries."
+      }
     ]
   },
   {
@@ -384,7 +426,9 @@
     "gold": 2,
     "food": 1,
     "civilopediaText": [
-      "A major export from India, Ceylon (Sri Lanka), China and East Africa, with long-standing importance in global trade."
+      {
+        "text": "A major export from India, Ceylon (Sri Lanka), China and East Africa, with long-standing importance in global trade."
+      }
     ]
   },
   {
@@ -401,7 +445,9 @@
     "revealedBy": "Industrialization",
     "gold": 4,
     "civilopediaText": [
-      "Gem-quality diamonds were a major export and source of prestige, with important Cold War-era production in South Africa, the Soviet Union and Botswana."
+      {
+        "text": "Gem-quality diamonds were a major export and source of prestige, with important Cold War-era production in South Africa, the Soviet Union and Botswana."
+      }
     ]
   },
   {
@@ -419,7 +465,9 @@
     "gold": 2,
     "culture": 2,
     "civilopediaText": [
-      "Baltic amber remained a regional luxury and cultural commodity, especially around the Baltic Sea."
+      {
+        "text": "Baltic amber remained a regional luxury and cultural commodity, especially around the Baltic Sea."
+      }
     ]
   },
   {
@@ -436,7 +484,9 @@
     "gold": 2,
     "food": 1,
     "civilopediaText": [
-      "Olive production supported Mediterranean food economies and exports, especially in Italy, Greece, Spain and Yugoslavia."
+      {
+        "text": "Olive production supported Mediterranean food economies and exports, especially in Italy, Greece, Spain and Yugoslavia."
+      }
     ]
   },
   {
@@ -453,7 +503,9 @@
     "gold": 2,
     "culture": 2,
     "civilopediaText": [
-      "Jade was a high-value ornamental stone, especially associated with China, Burma and East Asian cultural markets."
+      {
+        "text": "Jade was a high-value ornamental stone, especially associated with China, Burma and East Asian cultural markets."
+      }
     ]
   },
   {
@@ -471,7 +523,9 @@
     "gold": 3,
     "culture": 1,
     "civilopediaText": [
-      "A broad representation of emeralds, rubies and sapphires traded through South Asia, Africa and Latin America."
+      {
+        "text": "A broad representation of emeralds, rubies and sapphires traded through South Asia, Africa and Latin America."
+      }
     ]
   },
   {
@@ -488,7 +542,9 @@
     "production": 2,
     "gold": 1,
     "civilopediaText": [
-      "Uranium Ore, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      {
+        "text": "Uranium Ore, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      }
     ]
   },
   {
@@ -505,7 +561,9 @@
     "production": 1,
     "gold": 2,
     "civilopediaText": [
-      "Plutonium, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      {
+        "text": "Plutonium, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      }
     ]
   },
   {
@@ -522,7 +580,9 @@
     "production": 1,
     "gold": 1,
     "civilopediaText": [
-      "Beryllium, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      {
+        "text": "Beryllium, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      }
     ]
   },
   {
@@ -539,7 +599,9 @@
     "production": 1,
     "gold": 2,
     "civilopediaText": [
-      "Helium-3 Research Reserve, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      {
+        "text": "Helium-3 Research Reserve, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      }
     ]
   },
   {
@@ -556,7 +618,9 @@
     "production": 1,
     "gold": 2,
     "civilopediaText": [
-      "High-Grade Silicon, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      {
+        "text": "High-Grade Silicon, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      }
     ]
   },
   {
@@ -573,7 +637,9 @@
     "production": 1,
     "gold": 1,
     "civilopediaText": [
-      "Phosphate, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      {
+        "text": "Phosphate, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      }
     ]
   },
   {
@@ -590,7 +656,9 @@
     "production": 1,
     "gold": 2,
     "civilopediaText": [
-      "Industrial Diamonds, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      {
+        "text": "Industrial Diamonds, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      }
     ]
   },
   {
@@ -607,7 +675,9 @@
     "production": 0,
     "gold": 3,
     "civilopediaText": [
-      "Cotton, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      {
+        "text": "Cotton, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      }
     ]
   },
   {
@@ -624,7 +694,9 @@
     "production": 0,
     "gold": 3,
     "civilopediaText": [
-      "Sugar, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      {
+        "text": "Sugar, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      }
     ]
   },
   {
@@ -641,7 +713,9 @@
     "production": 0,
     "gold": 3,
     "civilopediaText": [
-      "Citrus, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      {
+        "text": "Citrus, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      }
     ]
   },
   {
@@ -658,7 +732,9 @@
     "production": 0,
     "gold": 3,
     "civilopediaText": [
-      "Wool, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      {
+        "text": "Wool, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      }
     ]
   },
   {
@@ -675,7 +751,9 @@
     "production": 0,
     "gold": 4,
     "civilopediaText": [
-      "Silk, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      {
+        "text": "Silk, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      }
     ]
   },
   {
@@ -692,7 +770,9 @@
     "production": 0,
     "gold": 3,
     "civilopediaText": [
-      "Furs, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      {
+        "text": "Furs, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      }
     ]
   },
   {
@@ -708,7 +788,9 @@
     "production": 0,
     "gold": 4,
     "civilopediaText": [
-      "Pearls, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      {
+        "text": "Pearls, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      }
     ]
   },
   {
@@ -725,7 +807,9 @@
     "production": 2,
     "gold": 0,
     "civilopediaText": [
-      "Vanadium, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      {
+        "text": "Vanadium, an economic and industrial resource represented for the Cold War era. Distribution follows the map and is not scripted by country."
+      }
     ]
   }
 ]

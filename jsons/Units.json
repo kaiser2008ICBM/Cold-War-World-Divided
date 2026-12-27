@@ -191,7 +191,9 @@
     "range": 3,
     "requiredTech": "Close Air Support Doctrine",
     "civilopediaText": [
-      "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      {
+        "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      }
     ]
   },
   {
@@ -225,7 +227,9 @@
     "requiredTech": "Close Air Support Doctrine",
     "uniqueTo": "Argentina",
     "civilopediaText": [
-      "Aircraft operated by Argentina during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Argentina during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -249,7 +253,9 @@
     "requiredTech": "Close Air Support Doctrine",
     "uniqueTo": "Portugal",
     "civilopediaText": [
-      "Aircraft operated by Portugal during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Portugal during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -276,7 +282,9 @@
     "range": 4,
     "requiredTech": "Cruise Missile Guidance",
     "civilopediaText": [
-      "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      {
+        "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      }
     ]
   },
   {
@@ -320,7 +328,9 @@
     "requiredTech": "Precision Strike Aircraft",
     "uniqueTo": "Brazil",
     "civilopediaText": [
-      "Aircraft operated by Brazil during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Brazil during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -334,7 +344,9 @@
     "requiredTech": "Precision Strike Aircraft",
     "uniqueTo": "Italy",
     "civilopediaText": [
-      "Aircraft operated by Italy during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Italy during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -387,7 +399,9 @@
     "strength": 31,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: ARA Veinticinco de Mayo (V-2), former Dutch Karel Doorman."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: ARA Veinticinco de Mayo (V-2), former Dutch Karel Doorman."
+      }
     ],
     "rangedStrength": 19,
     "range": 2,
@@ -418,7 +432,9 @@
     "requiredTech": "Close Air Support Doctrine",
     "uniqueTo": "Brazil",
     "civilopediaText": [
-      "Aircraft operated by Brazil during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Brazil during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -443,7 +459,9 @@
     "strength": 58,
     "requiredTech": "Robotics",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Admiral Kuznetsov (Адмирал Кузнецов), commissioned in 1991; late-period ship."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Admiral Kuznetsov (Адмирал Кузнецов), commissioned in 1991; late-period ship."
+      }
     ],
     "rangedStrength": 38,
     "range": 2,
@@ -460,7 +478,9 @@
     "requiredTech": "Jet Aviation Development",
     "uniqueTo": "Czechoslovakia",
     "civilopediaText": [
-      "Aircraft operated by Czechoslovakia during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Czechoslovakia during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -471,7 +491,9 @@
     "strength": 30,
     "requiredTech": "Air Mobility Command",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -519,7 +541,9 @@
       "Never appears as a Barbarian unit"
     ],
     "civilopediaText": [
-      "Late Cold War Soviet nuclear-powered attack submarine class, noted for its improved quieting and sensors."
+      {
+        "text": "Late Cold War Soviet nuclear-powered attack submarine class, noted for its improved quieting and sensors."
+      }
     ]
   },
   {
@@ -530,7 +554,9 @@
     "strength": 26,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 1171 Tapir large landing ships."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 1171 Tapir large landing ships."
+      }
     ],
     "uniqueTo": "Soviet Union"
   },
@@ -542,7 +568,9 @@
     "strength": 36,
     "requiredTech": "Computers",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: ARA Almirante Brown (D-10), La Argentina, Heroína, Sarandí."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: ARA Almirante Brown (D-10), La Argentina, Heroína, Sarandí."
+      }
     ],
     "rangedStrength": 44,
     "range": 2,
@@ -570,7 +598,9 @@
     "strength": 30,
     "requiredTech": "Amphibious Infantry Warfare",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -581,7 +611,9 @@
     "strength": 32,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Andrea Doria (C 553), Caio Duilio (C 554)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Andrea Doria (C 553), Caio Duilio (C 554)."
+      }
     ],
     "rangedStrength": 20,
     "range": 2,
@@ -665,7 +697,9 @@
     "strength": 31,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Audace (D 551), Ardito (D 550)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Audace (D 551), Ardito (D 550)."
+      }
     ],
     "rangedStrength": 37,
     "range": 2,
@@ -679,7 +713,9 @@
     "strength": 42,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Ark Royal (R09), HMS Eagle (R05)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Ark Royal (R09), HMS Eagle (R05)."
+      }
     ],
     "rangedStrength": 24,
     "range": 2,
@@ -819,7 +855,9 @@
     "strength": 20,
     "requiredTech": "Computers",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Avenger (MCM-1) and sister ships."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Avenger (MCM-1) and sister ships."
+      }
     ],
     "rangedStrength": 12,
     "range": 1,
@@ -836,7 +874,9 @@
     "requiredTech": "Strategic Bombardment Systems",
     "uniqueTo": "United Kingdom",
     "civilopediaText": [
-      "Aircraft operated by United Kingdom during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by United Kingdom during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -849,7 +889,9 @@
     "range": 3,
     "requiredTech": "Strategic Bombardment Systems",
     "civilopediaText": [
-      "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      {
+        "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      }
     ]
   },
   {
@@ -872,7 +914,9 @@
     "range": 3,
     "requiredTech": "Reusable Space Systems",
     "civilopediaText": [
-      "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      {
+        "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      }
     ]
   },
   {
@@ -906,7 +950,9 @@
     "requiredTech": "Jet Aviation Development",
     "uniqueTo": "Finland",
     "civilopediaText": [
-      "Aircraft operated by Finland during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Finland during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -919,7 +965,9 @@
     "range": 4,
     "requiredTech": "Cruise Missile Guidance",
     "civilopediaText": [
-      "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      {
+        "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      }
     ]
   },
   {
@@ -1270,7 +1318,9 @@
     "strength": 40,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Belknap (CG-26), Josephus Daniels, Wainwright, Jouett, Horne, Sterett, William H. Standley, Fox, Biddle, and Robert E. Peary."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Belknap (CG-26), Josephus Daniels, Wainwright, Jouett, Horne, Sterett, William H. Standley, Fox, Biddle, and Robert E. Peary."
+      }
     ],
     "rangedStrength": 52,
     "range": 2,
@@ -1284,7 +1334,9 @@
     "strength": 40,
     "requiredTech": "Nuclear Fission",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Benjamin Franklin (SSBN-640), Simon Bolivar, Kamehameha, George Bancroft, Henry L. Stimson, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Benjamin Franklin (SSBN-640), Simon Bolivar, Kamehameha, George Bancroft, Henry L. Stimson, and others."
+      }
     ],
     "rangedStrength": 62,
     "range": 2,
@@ -1343,7 +1395,9 @@
     "range": 3,
     "requiredTech": "Aerial Refuelling",
     "civilopediaText": [
-      "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      {
+        "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      }
     ]
   },
   {
@@ -1382,7 +1436,9 @@
     "strength": 23,
     "requiredTech": "Counterinsurgency Doctrine",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -1407,7 +1463,9 @@
     "strength": 35,
     "requiredTech": "Computers",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Bremen (F 207), Niedersachsen, Rheinland-Pfalz, Emden, Köln, Karlsruhe, Augsburg, Lübeck."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Bremen (F 207), Niedersachsen, Rheinland-Pfalz, Emden, Köln, Karlsruhe, Augsburg, Lübeck."
+      }
     ],
     "rangedStrength": 42,
     "range": 2,
@@ -1421,7 +1479,9 @@
     "strength": 29,
     "requiredTech": "Modern Combat Engineering",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -1670,7 +1730,9 @@
     "strength": 28,
     "requiredTech": "NBC Protection Systems",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -1684,7 +1746,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Canada",
     "civilopediaText": [
-      "Aircraft operated by Canada during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Canada during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -1698,7 +1762,9 @@
     "requiredTech": "Multirole Combat Aircraft",
     "uniqueTo": "Canada",
     "civilopediaText": [
-      "Aircraft operated by Canada during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Canada during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -1711,7 +1777,9 @@
     "range": 3,
     "requiredTech": "Air Mobility Command",
     "civilopediaText": [
-      "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      {
+        "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      }
     ]
   },
   {
@@ -1820,7 +1888,9 @@
     "strength": 34,
     "requiredTech": "Steam Power",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Centaur, Albion, Bulwark, Hermes."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Centaur, Albion, Bulwark, Hermes."
+      }
     ],
     "rangedStrength": 20,
     "range": 2,
@@ -1842,7 +1912,9 @@
     "strength": 34,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Charles F. Adams (DDG-2), John King, Lawrence, Claude V. Ricketts, Barney, Henry B. Wilson, Lynde McCormick, Towers, Sampson, Sellers, and Semmes."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Charles F. Adams (DDG-2), John King, Lawrence, Claude V. Ricketts, Barney, Henry B. Wilson, Lynde McCormick, Towers, Sampson, Sellers, and Semmes."
+      }
     ],
     "rangedStrength": 38,
     "range": 2,
@@ -1873,7 +1945,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "China",
     "civilopediaText": [
-      "Aircraft operated by China during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by China during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -1948,7 +2022,9 @@
     "strength": 43,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Clemenceau (R98), Foch (R99)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Clemenceau (R98), Foch (R99)."
+      }
     ],
     "rangedStrength": 25,
     "range": 2,
@@ -2032,7 +2108,9 @@
     "strength": 28,
     "requiredTech": "Modern Combat Engineering",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -2071,7 +2149,9 @@
     "strength": 34,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Devonshire, Hampshire, Kent, London, Antrim, Glamorgan, Fife, Norfolk."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Devonshire, Hampshire, Kent, London, Antrim, Glamorgan, Fife, Norfolk."
+      }
     ],
     "rangedStrength": 39,
     "range": 2,
@@ -2130,7 +2210,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "France",
     "civilopediaText": [
-      "Aircraft operated by France during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by France during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -2144,7 +2226,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Argentina",
     "civilopediaText": [
-      "Aircraft operated by Argentina during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Argentina during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -2158,7 +2242,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Australia",
     "civilopediaText": [
-      "Aircraft operated by Australia during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Australia during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -2172,7 +2258,9 @@
     "requiredTech": "Strategic Bombardment Systems",
     "uniqueTo": "France",
     "civilopediaText": [
-      "Aircraft operated by France during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by France during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -2206,7 +2294,9 @@
       "Never appears as a Barbarian unit"
     ],
     "civilopediaText": [
-      "Soviet ballistic missile submarine class deployed during the 1970s."
+      {
+        "text": "Soviet ballistic missile submarine class deployed during the 1970s."
+      }
     ]
   },
   {
@@ -2217,7 +2307,9 @@
     "strength": 25,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Descubierta (F-31), Diana, Infanta Elena, Infanta Cristina, Cazadora, Vencedora."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Descubierta (F-31), Diana, Infanta Elena, Infanta Cristina, Cazadora, Vencedora."
+      }
     ],
     "rangedStrength": 31,
     "range": 2,
@@ -2273,7 +2365,9 @@
     "strength": 27,
     "requiredTech": "Steam Power",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Dédalo (R-01), former USS Cabot; operated by Spain from 1967 to 1989."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Dédalo (R-01), former USS Cabot; operated by Spain from 1967 to 1989."
+      }
     ],
     "rangedStrength": 16,
     "range": 2,
@@ -2287,7 +2381,9 @@
     "strength": 25,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: D’Estienne d’Orves, Amyot d’Inville, Drogou, Décur, Jean Moulin, Commandant Birot, Second-Maître Le Bihan, Lieutenant de vaisseau Lavallée."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: D’Estienne d’Orves, Amyot d’Inville, Drogou, Décur, Jean Moulin, Commandant Birot, Second-Maître Le Bihan, Lieutenant de vaisseau Lavallée."
+      }
     ],
     "rangedStrength": 29,
     "range": 2,
@@ -2303,7 +2399,9 @@
     "range": 3,
     "requiredTech": "Airborne Early Warning",
     "civilopediaText": [
-      "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      {
+        "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      }
     ]
   },
   {
@@ -2410,7 +2508,9 @@
     "strength": 30,
     "requiredTech": "Electronic Warfare Doctrine",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -2424,7 +2524,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "United Kingdom",
     "civilopediaText": [
-      "Aircraft operated by United Kingdom during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by United Kingdom during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -2435,7 +2537,9 @@
     "strength": 58,
     "requiredTech": "Nuclear Fission",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Enterprise (CVN-65), the first nuclear-powered aircraft carrier."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Enterprise (CVN-65), the first nuclear-powered aircraft carrier."
+      }
     ],
     "rangedStrength": 31,
     "range": 2,
@@ -2478,7 +2582,9 @@
     "strength": 35,
     "requiredTech": "Steam Power",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Essex, Yorktown, Intrepid, Hornet, Lexington, Bon Homme Richard, Oriskany, Hancock, Ticonderoga, Shangri-La, Wasp, Bennington, Boxer, Princeton, Valley Forge, Philippine Sea, Lake Champlain, Antietam, Kearsarge, Randolph, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Essex, Yorktown, Intrepid, Hornet, Lexington, Bon Homme Richard, Oriskany, Hancock, Ticonderoga, Shangri-La, Wasp, Bennington, Boxer, Princeton, Valley Forge, Philippine Sea, Lake Champlain, Antietam, Kearsarge, Randolph, and others."
+      }
     ],
     "rangedStrength": 20,
     "range": 2,
@@ -2503,7 +2609,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "West Germany",
     "civilopediaText": [
-      "Aircraft operated by West Germany during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by West Germany during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -2517,7 +2625,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Netherlands",
     "civilopediaText": [
-      "F-104G Starfighter, operated by Netherlands. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "F-104G Starfighter, operated by Netherlands. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -2531,7 +2641,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Italy",
     "civilopediaText": [
-      "Aircraft operated by Italy during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Italy during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -2553,7 +2665,9 @@
     "requiredTech": "Guided Air-to-Air Missiles",
     "uniqueTo": "Iran",
     "civilopediaText": [
-      "F-14A Tomcat, operated by Iran. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "F-14A Tomcat, operated by Iran. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -2566,7 +2680,9 @@
     "range": 3,
     "requiredTech": "Guided Air-to-Air Missiles",
     "civilopediaText": [
-      "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      {
+        "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      }
     ]
   },
   {
@@ -2596,7 +2712,9 @@
     "requiredTech": "Multirole Combat Aircraft",
     "uniqueTo": "Netherlands",
     "civilopediaText": [
-      "F-16A Fighting Falcon, operated by Netherlands. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "F-16A Fighting Falcon, operated by Netherlands. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -2618,7 +2736,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "United States",
     "civilopediaText": [
-      "Aircraft operated by United States during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by United States during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -2632,7 +2752,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "United States",
     "civilopediaText": [
-      "F-4 Phantom II, operated by United States. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "F-4 Phantom II, operated by United States. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -2662,7 +2784,9 @@
     "requiredTech": "Precision Strike Aircraft",
     "uniqueTo": "Iran",
     "civilopediaText": [
-      "F-4E Phantom II, operated by Iran. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "F-4E Phantom II, operated by Iran. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -2684,7 +2808,9 @@
     "requiredTech": "Jet Aviation Development",
     "uniqueTo": "Turkey",
     "civilopediaText": [
-      "Aircraft operated by Turkey during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Turkey during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -2698,7 +2824,9 @@
     "requiredTech": "Jet Aviation Development",
     "uniqueTo": "Turkey",
     "civilopediaText": [
-      "F-5A Freedom Fighter, operated by Turkey. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "F-5A Freedom Fighter, operated by Turkey. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -2712,7 +2840,9 @@
     "requiredTech": "Jet Aviation Development",
     "uniqueTo": "South Korea",
     "civilopediaText": [
-      "Aircraft operated by South Korea during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by South Korea during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -2726,7 +2856,9 @@
     "requiredTech": "Jet Aviation Development",
     "uniqueTo": "South Korea",
     "civilopediaText": [
-      "F-5E Tiger II, operated by South Korea. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "F-5E Tiger II, operated by South Korea. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -2740,7 +2872,9 @@
     "requiredTech": "Multirole Combat Aircraft",
     "uniqueTo": "Chile",
     "civilopediaText": [
-      "Aircraft operated by Chile during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Chile during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -2762,7 +2896,9 @@
     "requiredTech": "Multirole Combat Aircraft",
     "uniqueTo": "Australia",
     "civilopediaText": [
-      "Aircraft operated by Australia during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Australia during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -2893,7 +3029,9 @@
     "strength": 27,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Fearless (L10), Intrepid (L11)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Fearless (L10), Intrepid (L11)."
+      }
     ],
     "uniqueTo": "United Kingdom"
   },
@@ -2922,7 +3060,9 @@
     "requiredTech": "Jet Aviation Development",
     "uniqueTo": "Portugal",
     "civilopediaText": [
-      "Aircraft operated by Portugal during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Portugal during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -2933,7 +3073,9 @@
     "strength": 24,
     "requiredTech": "Integrated Logistics Systems",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -3000,7 +3142,9 @@
     "strength": 12,
     "requiredTech": "Steam Power",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Ocean-going fleet tugs and rescue ships."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Ocean-going fleet tugs and rescue ships."
+      }
     ]
   },
   {
@@ -3039,7 +3183,9 @@
     "strength": 48,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Forrestal (CV-59), USS Saratoga (CV-60), USS Ranger (CV-61), USS Independence (CV-62)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Forrestal (CV-59), USS Saratoga (CV-60), USS Ranger (CV-61), USS Independence (CV-62)."
+      }
     ],
     "rangedStrength": 26,
     "range": 2,
@@ -3053,7 +3199,9 @@
     "strength": 20,
     "requiredTech": "Integrated Logistics Systems",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -3078,7 +3226,9 @@
     "strength": 26,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 641 boats, including B-4, B-36, B-59, B-130, and many export boats."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 641 boats, including B-4, B-36, B-59, B-130, and many export boats."
+      }
     ],
     "rangedStrength": 36,
     "range": 2,
@@ -3162,7 +3312,9 @@
     "strength": 37,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Giuseppe Garibaldi (551)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Giuseppe Garibaldi (551)."
+      }
     ],
     "rangedStrength": 22,
     "range": 2,
@@ -3227,7 +3379,9 @@
       "Never appears as a Barbarian unit"
     ],
     "civilopediaText": [
-      "First operational US fleet ballistic missile submarine class, marking the beginning of the sea-based strategic deterrent."
+      {
+        "text": "First operational US fleet ballistic missile submarine class, marking the beginning of the sea-based strategic deterrent."
+      }
     ]
   },
   {
@@ -3238,7 +3392,9 @@
     "strength": 34,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Georges Leygues, Dupleix, Montcalm, Jean de Vienne, Primauguet, La Motte-Picquet, Latouche-Tréville."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Georges Leygues, Dupleix, Montcalm, Jean de Vienne, Primauguet, La Motte-Picquet, Latouche-Tréville."
+      }
     ],
     "rangedStrength": 39,
     "range": 2,
@@ -3252,7 +3408,9 @@
     "strength": 29,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: INS Godavari (F20), Ganga (F22), Gomati (F21)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: INS Godavari (F20), Ganga (F22), Gomati (F21)."
+      }
     ],
     "rangedStrength": 35,
     "range": 2,
@@ -3322,7 +3480,9 @@
     "strength": 25,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 1124 Albatros coastal anti-submarine corvettes."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 1124 Albatros coastal anti-submarine corvettes."
+      }
     ],
     "rangedStrength": 30,
     "range": 2,
@@ -3378,7 +3538,9 @@
     "strength": 27,
     "requiredTech": "Steam Power",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Halland (J18), Småland (J19)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Halland (J18), Småland (J19)."
+      }
     ],
     "rangedStrength": 32,
     "range": 2,
@@ -3392,7 +3554,9 @@
     "strength": 32,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: JS Haruna (DDH-141), JS Hiei (DDH-142)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: JS Haruna (DDH-141), JS Hiei (DDH-142)."
+      }
     ],
     "rangedStrength": 18,
     "range": 2,
@@ -3406,7 +3570,9 @@
     "strength": 32,
     "requiredTech": "Computers",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: JS Hatsuyuki (DD-122), Shirayuki, Mineyuki, Sawayuki, Hamayuki, Matsuyuki, Isayuki, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: JS Hatsuyuki (DD-122), Shirayuki, Mineyuki, Sawayuki, Hamayuki, Matsuyuki, Isayuki, and others."
+      }
     ],
     "rangedStrength": 38,
     "range": 2,
@@ -3431,7 +3597,9 @@
     "requiredTech": "Close Air Support Doctrine",
     "uniqueTo": "Switzerland",
     "civilopediaText": [
-      "Hawker Hunter, operated by Switzerland. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "Hawker Hunter, operated by Switzerland. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -3445,7 +3613,9 @@
     "requiredTech": "Close Air Support Doctrine",
     "uniqueTo": "Chile",
     "civilopediaText": [
-      "Aircraft operated by Chile during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Chile during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -3456,7 +3626,9 @@
     "strength": 31,
     "requiredTech": "Computer-Aided Manufacturing",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -3540,7 +3712,9 @@
     "requiredTech": "Multirole Combat Aircraft",
     "uniqueTo": "Israel",
     "civilopediaText": [
-      "Aircraft operated by Israel during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Israel during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -3554,7 +3728,9 @@
     "requiredTech": "Multirole Combat Aircraft",
     "uniqueTo": "Israel",
     "civilopediaText": [
-      "IAI Kfir, operated by Israel. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "IAI Kfir, operated by Israel. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -3568,7 +3744,9 @@
     "requiredTech": "Close Air Support Doctrine",
     "uniqueTo": "Romania",
     "civilopediaText": [
-      "Aircraft operated by Romania during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Romania during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -3953,7 +4131,9 @@
     "strength": 43,
     "requiredTech": "Robotics",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Invincible (R05), Illustrious (R06), Ark Royal (R07)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Invincible (R05), Illustrious (R06), Ark Royal (R07)."
+      }
     ],
     "rangedStrength": 26,
     "range": 2,
@@ -3967,7 +4147,9 @@
     "strength": 55,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Iowa (BB-61), New Jersey (BB-62), Missouri (BB-63), Wisconsin (BB-64)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Iowa (BB-61), New Jersey (BB-62), Missouri (BB-63), Wisconsin (BB-64)."
+      }
     ],
     "rangedStrength": 58,
     "range": 2,
@@ -4009,7 +4191,9 @@
     "strength": 36,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMCS Iroquois (DDH 280), Athabaskan, Huron; later converted to area-air-defence destroyers."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMCS Iroquois (DDH 280), Athabaskan, Huron; later converted to area-air-defence destroyers."
+      }
     ],
     "rangedStrength": 43,
     "range": 2,
@@ -4051,7 +4235,9 @@
     "strength": 32,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Ivan Rogov (Иван Рогов), Aleksandr Nikolayev."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Ivan Rogov (Иван Рогов), Aleksandr Nikolayev."
+      }
     ],
     "uniqueTo": "Soviet Union"
   },
@@ -4063,7 +4249,9 @@
     "strength": 28,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Iwo Jima (LPH-2), Okinawa, Guadalcanal, Guam, Tripoli, New Orleans, and Inchon."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Iwo Jima (LPH-2), Okinawa, Guadalcanal, Guam, Tripoli, New Orleans, and Inchon."
+      }
     ],
     "uniqueTo": "United States"
   },
@@ -4197,7 +4385,9 @@
     "strength": 26,
     "requiredTech": "Mountain and Jungle Warfare",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -4306,7 +4496,9 @@
     "strength": 42,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Nikolayev, Ochakov, Kerch, Azov, Petropavlovsk, Tashkent, Tallinn."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Nikolayev, Ochakov, Kerch, Azov, Petropavlovsk, Tashkent, Tallinn."
+      }
     ],
     "rangedStrength": 50,
     "range": 2,
@@ -4320,7 +4512,9 @@
     "strength": 34,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Komsomolets Ukrainy, Soobrazitelny, Provorny, Steregushchy, Ognevoy, and modernized Project 61M ships."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Komsomolets Ukrainy, Soobrazitelny, Provorny, Steregushchy, Ognevoy, and modernized Project 61M ships."
+      }
     ],
     "rangedStrength": 40,
     "range": 2,
@@ -4336,7 +4530,9 @@
     "range": 4,
     "requiredTech": "Cruise Missile Guidance",
     "civilopediaText": [
-      "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      {
+        "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      }
     ]
   },
   {
@@ -4347,7 +4543,9 @@
     "strength": 43,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Kidd (DDG-993), Callaghan, Scott, Chandler."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Kidd (DDG-993), Callaghan, Scott, Chandler."
+      }
     ],
     "rangedStrength": 48,
     "range": 2,
@@ -4361,7 +4559,9 @@
     "strength": 48,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Kiev (Киев), Minsk (Минск), Novorossiysk (Новороссийск), Baku (Баку)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Kiev (Киев), Minsk (Минск), Novorossiysk (Новороссийск), Baku (Баку)."
+      }
     ],
     "rangedStrength": 34,
     "range": 2,
@@ -4375,7 +4575,9 @@
     "strength": 32,
     "requiredTech": "Computers",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 877 Paltus boats; first commissioned in 1980s."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 877 Paltus boats; first commissioned in 1980s."
+      }
     ],
     "rangedStrength": 48,
     "range": 2,
@@ -4389,7 +4591,9 @@
     "strength": 58,
     "requiredTech": "Nuclear Fission",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Kirov (later Admiral Ushakov), Frunze (Admiral Lazarev), Kalinin (Admiral Nakhimov), Yuri Andropov (Pyotr Velikiy; commissioned after 1991, prototype/late-period hull)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Kirov (later Admiral Ushakov), Frunze (Admiral Lazarev), Kalinin (Admiral Nakhimov), Yuri Andropov (Pyotr Velikiy; commissioned after 1991, prototype/late-period hull)."
+      }
     ],
     "rangedStrength": 72,
     "range": 2,
@@ -4404,7 +4608,9 @@
     "strength": 52,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Kitty Hawk (CV-63), USS Constellation (CV-64), USS America (CV-66), USS John F. Kennedy (CV-67)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Kitty Hawk (CV-63), USS Constellation (CV-64), USS America (CV-66), USS John F. Kennedy (CV-67)."
+      }
     ],
     "rangedStrength": 28,
     "range": 2,
@@ -4418,7 +4624,9 @@
     "strength": 28,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Knox (FF-1052), Roark, Gray, Hepburn, Connole, Rathburne, Meyerkord, W.S. Sims, Lang, and Moinester."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Knox (FF-1052), Roark, Gray, Hepburn, Connole, Rathburne, Meyerkord, W.S. Sims, Lang, and Moinester."
+      }
     ],
     "rangedStrength": 32,
     "range": 2,
@@ -4474,7 +4682,9 @@
     "strength": 31,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Kortenaer, Callenburgh, Van Kinsbergen, Banckert, Piet Hein, Philips van Almonde, Witte de With, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Kortenaer, Callenburgh, Van Kinsbergen, Banckert, Piet Hein, Philips van Almonde, Witte de With, and others."
+      }
     ],
     "rangedStrength": 37,
     "range": 2,
@@ -4488,7 +4698,9 @@
     "strength": 32,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Bditelny, Bodry, Rezvy, Razumny, Razyashchy, Bezzavetny, Bezukoriznenny, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Bditelny, Bodry, Rezvy, Razumny, Razyashchy, Bezzavetny, Bezukoriznenny, and others."
+      }
     ],
     "rangedStrength": 40,
     "range": 2,
@@ -4532,7 +4744,9 @@
     "range": 4,
     "requiredTech": "Intercontinental Ballistic Missiles",
     "civilopediaText": [
-      "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      {
+        "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      }
     ]
   },
   {
@@ -4557,7 +4771,9 @@
     "strength": 38,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Leahy (CG-16), Harry E. Yarnell, Worden, Dale, Richmond K. Turner, Gridley, England, Halsey, Reeves, and Bainbridge."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Leahy (CG-16), Harry E. Yarnell, Worden, Dale, Richmond K. Turner, Gridley, England, Halsey, Reeves, and Bainbridge."
+      }
     ],
     "rangedStrength": 48,
     "range": 2,
@@ -4571,7 +4787,9 @@
     "strength": 28,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Leander, Dido, Ajax, Aurora, Euryalus, Galatea, Arethusa, Penelope, Andromeda, Achilles, Diomede, Argonaut, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Leander, Dido, Ajax, Aurora, Euryalus, Galatea, Arethusa, Penelope, Andromeda, Achilles, Diomede, Argonaut, and others."
+      }
     ],
     "rangedStrength": 33,
     "range": 2,
@@ -4615,7 +4833,9 @@
     "strength": 24,
     "requiredTech": "Infantry Reconnaissance Systems",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -4635,7 +4855,9 @@
       "Never appears as a Barbarian unit"
     ],
     "civilopediaText": [
-      "US nuclear-powered attack submarine class entering service in the 1970s; optimized for anti-submarine warfare and fleet operations."
+      {
+        "text": "US nuclear-powered attack submarine class entering service in the 1970s; optimized for anti-submarine warfare and fleet operations."
+      }
     ]
   },
   {
@@ -4656,7 +4878,9 @@
     "strength": 31,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Lupo, Sagittario, Perseo, Orsa; also exported to Peru and Venezuela."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Lupo, Sagittario, Perseo, Orsa; also exported to Peru and Venezuela."
+      }
     ],
     "rangedStrength": 38,
     "range": 2,
@@ -4670,7 +4894,9 @@
     "strength": 34,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Lütjens (D 185), Mölders (D 186), Rommel (D 187)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Lütjens (D 185), Mölders (D 186), Rommel (D 187)."
+      }
     ],
     "rangedStrength": 40,
     "range": 2,
@@ -4874,7 +5100,9 @@
     "strength": 28,
     "requiredTech": "Steam Power",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMCS Magnificent (CVL 21), HMCS Bonaventure (CVL 22)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMCS Magnificent (CVL 21), HMCS Bonaventure (CVL 22)."
+      }
     ],
     "rangedStrength": 16,
     "range": 2,
@@ -4982,7 +5210,9 @@
     "strength": 30,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMAS Melbourne (R21), former HMS Majestic."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMAS Melbourne (R21), former HMS Majestic."
+      }
     ],
     "rangedStrength": 18,
     "range": 2,
@@ -5035,7 +5265,9 @@
     "requiredTech": "Jet Aviation Development",
     "uniqueTo": "North Korea",
     "civilopediaText": [
-      "Aircraft operated by North Korea during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by North Korea during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -5057,7 +5289,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Soviet Union",
     "civilopediaText": [
-      "Aircraft operated by Soviet Union during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Soviet Union during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -5071,7 +5305,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Soviet Union",
     "civilopediaText": [
-      "MiG-21 Fishbed, operated by Soviet Union. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "MiG-21 Fishbed, operated by Soviet Union. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -5085,7 +5321,9 @@
     "requiredTech": "Multirole Combat Aircraft",
     "uniqueTo": "Romania",
     "civilopediaText": [
-      "Aircraft operated by Romania during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Romania during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -5107,7 +5345,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "India",
     "civilopediaText": [
-      "Aircraft operated by India during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by India during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -5129,7 +5369,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Cuba",
     "civilopediaText": [
-      "MiG-21MF, operated by Cuba. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "MiG-21MF, operated by Cuba. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -5143,7 +5385,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Czechoslovakia",
     "civilopediaText": [
-      "MiG-21MF, operated by Czechoslovakia. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "MiG-21MF, operated by Czechoslovakia. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -5157,7 +5401,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Egypt",
     "civilopediaText": [
-      "MiG-21MF, operated by Egypt. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "MiG-21MF, operated by Egypt. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -5171,7 +5417,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "North Korea",
     "civilopediaText": [
-      "Aircraft operated by North Korea during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by North Korea during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -5185,7 +5433,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "East Germany",
     "civilopediaText": [
-      "Aircraft operated by East Germany during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by East Germany during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -5207,7 +5457,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Bulgaria",
     "civilopediaText": [
-      "MiG-21bis, operated by Bulgaria. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "MiG-21bis, operated by Bulgaria. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -5221,7 +5473,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Finland",
     "civilopediaText": [
-      "MiG-21bis, operated by Finland. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "MiG-21bis, operated by Finland. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -5235,7 +5489,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Hungary",
     "civilopediaText": [
-      "MiG-21bis, operated by Hungary. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "MiG-21bis, operated by Hungary. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -5249,7 +5505,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Poland",
     "civilopediaText": [
-      "MiG-21bis, operated by Poland. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "MiG-21bis, operated by Poland. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -5271,7 +5529,9 @@
     "requiredTech": "Multirole Combat Aircraft",
     "uniqueTo": "Hungary",
     "civilopediaText": [
-      "Aircraft operated by Hungary during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Hungary during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -5285,7 +5545,9 @@
     "requiredTech": "Multirole Combat Aircraft",
     "uniqueTo": "Cuba",
     "civilopediaText": [
-      "Aircraft operated by Cuba during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Cuba during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -5299,7 +5561,9 @@
     "requiredTech": "Multirole Combat Aircraft",
     "uniqueTo": "Bulgaria",
     "civilopediaText": [
-      "Aircraft operated by Bulgaria during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Bulgaria during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -5328,7 +5592,9 @@
     "range": 3,
     "requiredTech": "Guided Air-to-Air Missiles",
     "civilopediaText": [
-      "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      {
+        "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      }
     ]
   },
   {
@@ -5347,7 +5613,9 @@
     "strength": 42,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Midway (CV-41), USS Franklin D. Roosevelt (CV-42), USS Coral Sea (CV-43)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Midway (CV-41), USS Franklin D. Roosevelt (CV-42), USS Coral Sea (CV-43)."
+      }
     ],
     "rangedStrength": 23,
     "range": 2,
@@ -5403,7 +5671,9 @@
     "strength": 25,
     "requiredTech": "Counterintelligence Doctrine",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -5428,7 +5698,9 @@
     "strength": 26,
     "requiredTech": "Secure Military Communications",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -5439,7 +5711,9 @@
     "strength": 30,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: NAeL Minas Gerais (A-11), former HMS Vengeance."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: NAeL Minas Gerais (A-11), former HMS Vengeance."
+      }
     ],
     "rangedStrength": 18,
     "range": 2,
@@ -5462,7 +5736,9 @@
       "Never appears as a Barbarian unit"
     ],
     "civilopediaText": [
-      "US silo-based intercontinental ballistic missile introduced in the 1970s, equipped with multiple independently targetable reentry vehicles."
+      {
+        "text": "US silo-based intercontinental ballistic missile introduced in the 1970s, equipped with multiple independently targetable reentry vehicles."
+      }
     ]
   },
   {
@@ -5475,7 +5751,9 @@
     "range": 3,
     "requiredTech": "Guided Air-to-Air Missiles",
     "civilopediaText": [
-      "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      {
+        "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      }
     ]
   },
   {
@@ -5497,7 +5775,9 @@
     "requiredTech": "Close Air Support Doctrine",
     "uniqueTo": "Egypt",
     "civilopediaText": [
-      "Aircraft operated by Egypt during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Egypt during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -5511,7 +5791,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Spain",
     "civilopediaText": [
-      "Aircraft operated by Spain during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Spain during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -5589,7 +5871,9 @@
     "requiredTech": "Close Air Support Doctrine",
     "uniqueTo": "Japan",
     "civilopediaText": [
-      "Aircraft operated by Japan during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Japan during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -5603,7 +5887,9 @@
     "requiredTech": "Multirole Combat Aircraft",
     "uniqueTo": "Japan",
     "civilopediaText": [
-      "Aircraft operated by Japan during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Japan during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -5614,7 +5900,9 @@
     "strength": 34,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Moskva (Москва), Leningrad (Ленинград)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Moskva (Москва), Leningrad (Ленинград)."
+      }
     ],
     "rangedStrength": 25,
     "range": 2,
@@ -5810,7 +6098,9 @@
     "strength": 26,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 1234 Ovod missile corvettes."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 1234 Ovod missile corvettes."
+      }
     ],
     "rangedStrength": 42,
     "range": 2,
@@ -5824,7 +6114,9 @@
     "strength": 24,
     "requiredTech": "Counterinsurgency Doctrine",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -5835,7 +6127,9 @@
     "strength": 27,
     "requiredTech": "Collective Defence Planning",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -5846,7 +6140,9 @@
     "strength": 18,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 266M Natya-class minesweepers."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 266M Natya-class minesweepers."
+      }
     ],
     "rangedStrength": 10,
     "range": 1,
@@ -5944,7 +6240,9 @@
     "strength": 22,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Newport (LST-1179), Manitowoc, Sumter, Fresno, Peoria, Frederick, Schenectady, Cayuga, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Newport (LST-1179), Manitowoc, Sumter, Fresno, Peoria, Frederick, Schenectady, Cayuga, and others."
+      }
     ],
     "uniqueTo": "United States"
   },
@@ -5956,7 +6254,9 @@
     "strength": 62,
     "requiredTech": "Nuclear Fission",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Nimitz (CVN-68), Dwight D. Eisenhower (CVN-69), Carl Vinson (CVN-70), Theodore Roosevelt (CVN-71), Abraham Lincoln (CVN-72)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Nimitz (CVN-68), Dwight D. Eisenhower (CVN-69), Carl Vinson (CVN-70), Theodore Roosevelt (CVN-71), Abraham Lincoln (CVN-72)."
+      }
     ],
     "rangedStrength": 32,
     "range": 2,
@@ -5971,7 +6271,9 @@
     "strength": 29,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Niterói (F-40), Defensora, Constituição, Liberal, Independência, União."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Niterói (F-40), Defensora, Constituição, Liberal, Independência, União."
+      }
     ],
     "rangedStrength": 35,
     "range": 2,
@@ -6002,7 +6304,9 @@
     "requiredTech": "Jet Aviation Development",
     "uniqueTo": "Spain",
     "civilopediaText": [
-      "Aircraft operated by Spain during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Spain during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -6016,7 +6320,9 @@
     "requiredTech": "Jet Aviation Development",
     "uniqueTo": "Switzerland",
     "civilopediaText": [
-      "Aircraft operated by Switzerland during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Switzerland during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -6049,7 +6355,9 @@
     "strength": 26,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Oberon, Onyx, Ocelot, Otus, Oracle, Orpheus, Odin, Olympus, and export boats."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Oberon, Onyx, Ocelot, Otus, Oracle, Orpheus, Odin, Olympus, and export boats."
+      }
     ],
     "rangedStrength": 36,
     "range": 2,
@@ -6063,7 +6371,9 @@
     "strength": 26,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMAS Oxley, Otway, Ovens, Onslow, Orion, Otama."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMAS Oxley, Otway, Ovens, Onslow, Orion, Otama."
+      }
     ],
     "rangedStrength": 36,
     "range": 2,
@@ -6100,7 +6410,9 @@
       "Never appears as a Barbarian unit"
     ],
     "civilopediaText": [
-      "US ballistic missile submarine class entering service in the early 1980s, designed to carry a large strategic missile load."
+      {
+        "text": "US ballistic missile submarine class entering service in the early 1980s, designed to carry a large strategic missile load."
+      }
     ]
   },
   {
@@ -6111,7 +6423,9 @@
     "strength": 32,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Oliver Hazard Perry (FFG-7), McInerney, Wadsworth, Duncan, Clark, Reuben James, Samuel B. Roberts, Stark, and Gary."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Oliver Hazard Perry (FFG-7), McInerney, Wadsworth, Duncan, Clark, Reuben James, Samuel B. Roberts, Stark, and Gary."
+      }
     ],
     "rangedStrength": 37,
     "range": 2,
@@ -6125,7 +6439,9 @@
     "strength": 20,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 205 Moskit missile boats."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 205 Moskit missile boats."
+      }
     ],
     "rangedStrength": 32,
     "range": 2,
@@ -6208,7 +6524,9 @@
     "requiredTech": "Precision Strike Aircraft",
     "uniqueTo": "West Germany",
     "civilopediaText": [
-      "Aircraft operated by West Germany during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by West Germany during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -6367,7 +6685,9 @@
     "strength": 27,
     "requiredTech": "Peacekeeping Operations",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -6380,7 +6700,9 @@
     "range": 4,
     "requiredTech": "Intermediate-Range Ballistic Missiles",
     "civilopediaText": [
-      "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      {
+        "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      }
     ]
   },
   {
@@ -6391,7 +6713,9 @@
     "strength": 32,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMAS Perth (D 38), Hobart (D 39), Brisbane (D 41)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMAS Perth (D 38), Hobart (D 39), Brisbane (D 41)."
+      }
     ],
     "rangedStrength": 39,
     "range": 2,
@@ -6449,7 +6773,9 @@
     "range": 4,
     "requiredTech": "Intermediate-Range Ballistic Missiles",
     "civilopediaText": [
-      "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      {
+        "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      }
     ]
   },
   {
@@ -6469,7 +6795,9 @@
       "Never appears as a Barbarian unit"
     ],
     "civilopediaText": [
-      "Soviet submarine-launched ballistic missile family used by Delta-class ballistic missile submarines."
+      {
+        "text": "Soviet submarine-launched ballistic missile family used by Delta-class ballistic missile submarines."
+      }
     ]
   },
   {
@@ -6489,7 +6817,9 @@
       "Never appears as a Barbarian unit"
     ],
     "civilopediaText": [
-      "Soviet heavy intercontinental ballistic missile family, deployed from hardened launch complexes during the Cold War."
+      {
+        "text": "Soviet heavy intercontinental ballistic missile family, deployed from hardened launch complexes during the Cold War."
+      }
     ]
   },
   {
@@ -6502,7 +6832,9 @@
     "range": 4,
     "requiredTech": "Multiple Independently Targetable Reentry Vehicles",
     "civilopediaText": [
-      "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      {
+        "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      }
     ]
   },
   {
@@ -6515,7 +6847,9 @@
     "range": 4,
     "requiredTech": "Intermediate-Range Ballistic Missiles",
     "civilopediaText": [
-      "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      {
+        "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      }
     ]
   },
   {
@@ -6528,7 +6862,9 @@
     "range": 4,
     "requiredTech": "Intercontinental Ballistic Missiles",
     "civilopediaText": [
-      "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      {
+        "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      }
     ]
   },
   {
@@ -6660,7 +6996,9 @@
       "Never appears as a Barbarian unit"
     ],
     "civilopediaText": [
-      "Soviet mobile intercontinental ballistic missile system introduced in the late 1980s. This unit represents the late-period road-mobile strategic missile capability."
+      {
+        "text": "Soviet mobile intercontinental ballistic missile system introduced in the late 1980s. This unit represents the late-period road-mobile strategic missile capability."
+      }
     ]
   },
   {
@@ -6671,7 +7009,9 @@
     "strength": 24,
     "requiredTech": "Integrated Logistics Systems",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -6766,7 +7106,9 @@
     "strength": 42,
     "requiredTech": "Nuclear Fission",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Le Redoutable, Le Terrible, Le Foudroyant, L’Indomptable, Le Tonnant, L’Inflexible."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Le Redoutable, Le Terrible, Le Foudroyant, L’Indomptable, Le Tonnant, L’Inflexible."
+      }
     ],
     "rangedStrength": 70,
     "range": 2,
@@ -6809,7 +7151,9 @@
     "strength": 18,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Fleet oilers and replenishment ships supporting carrier groups and distant deployments."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Fleet oilers and replenishment ships supporting carrier groups and distant deployments."
+      }
     ]
   },
   {
@@ -6820,7 +7164,9 @@
     "strength": 40,
     "requiredTech": "Nuclear Fission",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Resolution (S22), Repulse, Renown, Revenge."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Resolution (S22), Repulse, Renown, Revenge."
+      }
     ],
     "rangedStrength": 62,
     "range": 2,
@@ -6891,7 +7237,9 @@
     "strength": 24,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 775 large landing ships."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 775 large landing ships."
+      }
     ],
     "uniqueTo": "Soviet Union"
   },
@@ -6953,7 +7301,9 @@
       "Never appears as a Barbarian unit"
     ],
     "civilopediaText": [
-      "French nuclear-powered attack submarine class entering service in the 1980s."
+      {
+        "text": "French nuclear-powered attack submarine class entering service in the 1980s."
+      }
     ]
   },
   {
@@ -6991,7 +7341,9 @@
     "requiredTech": "Close Air Support Doctrine",
     "uniqueTo": "India",
     "civilopediaText": [
-      "Aircraft operated by India during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by India during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -7016,7 +7368,9 @@
     "requiredTech": "Jet Aviation Development",
     "uniqueTo": "Austria",
     "civilopediaText": [
-      "Aircraft operated by Austria during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Austria during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -7038,7 +7392,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Sweden",
     "civilopediaText": [
-      "Saab 35 Draken, operated by Sweden. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "Saab 35 Draken, operated by Sweden. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -7052,7 +7408,9 @@
     "requiredTech": "Supersonic Interceptors",
     "uniqueTo": "Austria",
     "civilopediaText": [
-      "Aircraft operated by Austria during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Austria during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -7074,7 +7432,9 @@
     "requiredTech": "Precision Strike Aircraft",
     "uniqueTo": "Sweden",
     "civilopediaText": [
-      "Saab 37 Viggen, operated by Sweden. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "Saab 37 Viggen, operated by Sweden. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -7085,7 +7445,9 @@
     "strength": 22,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: INS Reshef, Keshet, Romach, Kidon, Tarshish, Yaffo, Nitzachon, Atzmaut."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: INS Reshef, Keshet, Romach, Kidon, Tarshish, Yaffo, Nitzachon, Atzmaut."
+      }
     ],
     "rangedStrength": 34,
     "range": 2,
@@ -7186,7 +7548,9 @@
     "requiredTech": "Jet Aviation Development",
     "uniqueTo": "China",
     "civilopediaText": [
-      "Aircraft operated by China during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by China during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -7197,7 +7561,9 @@
     "strength": 35,
     "requiredTech": "Computers",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: JS Shirane (DDH-143), JS Kurama (DDH-144)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: JS Shirane (DDH-143), JS Kurama (DDH-144)."
+      }
     ],
     "rangedStrength": 20,
     "range": 2,
@@ -7211,7 +7577,9 @@
     "strength": 27,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Sjöormen, Sjölejonet, Sjöhunden, Sjöhästen, Sjöbjörnen."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Sjöormen, Sjölejonet, Sjöhunden, Sjöhästen, Sjöbjörnen."
+      }
     ],
     "rangedStrength": 38,
     "range": 2,
@@ -7225,7 +7593,9 @@
     "strength": 52,
     "requiredTech": "Robotics",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Slava (Москва), Marshal Ustinov, Chervona Ukraina (Varyag; later commissioned)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Slava (Москва), Marshal Ustinov, Chervona Ukraina (Varyag; later commissioned)."
+      }
     ],
     "rangedStrength": 68,
     "range": 2,
@@ -7242,7 +7612,9 @@
     "requiredTech": "Close Air Support Doctrine",
     "uniqueTo": "Yugoslavia",
     "civilopediaText": [
-      "Aircraft operated by Yugoslavia during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Yugoslavia during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -7256,7 +7628,9 @@
     "requiredTech": "Precision Strike Aircraft",
     "uniqueTo": "Yugoslavia",
     "civilopediaText": [
-      "Aircraft operated by Yugoslavia during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by Yugoslavia during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -7281,7 +7655,9 @@
     "strength": 43,
     "requiredTech": "Robotics",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Sovremenny (Современный), Otchayanny, Otlichny, Osmotritelny, Bezuderzhny, Bezuprechny, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Sovremenny (Современный), Otchayanny, Otlichny, Osmotritelny, Bezuderzhny, Bezuprechny, and others."
+      }
     ],
     "rangedStrength": 58,
     "range": 2,
@@ -7379,7 +7755,9 @@
     "strength": 27,
     "requiredTech": "Mountain and Jungle Warfare",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -7418,7 +7796,9 @@
     "strength": 22,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Spica-class torpedo boats, later missile-armed."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Spica-class torpedo boats, later missile-armed."
+      }
     ],
     "rangedStrength": 34,
     "range": 2,
@@ -7432,7 +7812,9 @@
     "strength": 42,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Spruance (DD-963), Paul F. Foster, Kinkaid, Hewitt, Elliott, Arthur W. Radford, Peterson, Caron, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Spruance (DD-963), Paul F. Foster, Kinkaid, Hewitt, Elliott, Arthur W. Radford, Peterson, Caron, and others."
+      }
     ],
     "rangedStrength": 45,
     "range": 2,
@@ -7446,7 +7828,9 @@
     "strength": 24,
     "requiredTech": "Steam Power",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMCS St. Laurent (DDH 205), Saguenay, Skeena, Ottawa, Fraser, Assiniboine, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMCS St. Laurent (DDH 205), Saguenay, Skeena, Ottawa, Fraser, Assiniboine, and others."
+      }
     ],
     "rangedStrength": 28,
     "range": 2,
@@ -7544,7 +7928,9 @@
     "strength": 35,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Sturgeon (SSN-637), Whale, Tautog, Grayling, Puffer, Ray, Sand Lance, Lapon, Gurnard, Hammerhead, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Sturgeon (SSN-637), Whale, Tautog, Grayling, Puffer, Ray, Sand Lance, Lapon, Gurnard, Hammerhead, and others."
+      }
     ],
     "rangedStrength": 45,
     "range": 2,
@@ -7582,7 +7968,9 @@
     "requiredTech": "Precision Strike Aircraft",
     "uniqueTo": "East Germany",
     "civilopediaText": [
-      "Aircraft operated by East Germany during the Cold War period. Service dates and variants should be checked against the historical operator."
+      {
+        "text": "Aircraft operated by East Germany during the Cold War period. Service dates and variants should be checked against the historical operator."
+      }
     ]
   },
   {
@@ -7596,7 +7984,9 @@
     "requiredTech": "Precision Strike Aircraft",
     "uniqueTo": "Poland",
     "civilopediaText": [
-      "Su-22M4, operated by Poland. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      {
+        "text": "Su-22M4, operated by Poland. Operator-specific catalogue entry; model variants and service dates should be verified against national records."
+      }
     ]
   },
   {
@@ -7609,7 +7999,9 @@
     "range": 3,
     "requiredTech": "Close Air Support Doctrine",
     "civilopediaText": [
-      "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      {
+        "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      }
     ]
   },
   {
@@ -7622,7 +8014,9 @@
     "range": 3,
     "requiredTech": "Guided Air-to-Air Missiles",
     "civilopediaText": [
-      "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      {
+        "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      }
     ]
   },
   {
@@ -7651,7 +8045,9 @@
     "strength": 36,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Suffren (D602), Duquesne (D603)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Suffren (D602), Duquesne (D603)."
+      }
     ],
     "rangedStrength": 44,
     "range": 2,
@@ -7693,7 +8089,9 @@
     "strength": 40,
     "requiredTech": "Steam Power",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Sverdlov (Свердлов), Dzerzhinsky, Admiral Nakhimov, Mikhail Kutuzov, Alexander Suvorov, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Sverdlov (Свердлов), Dzerzhinsky, Admiral Nakhimov, Mikhail Kutuzov, Alexander Suvorov, and others."
+      }
     ],
     "rangedStrength": 44,
     "range": 2,
@@ -7875,7 +8273,9 @@
     "strength": 28,
     "requiredTech": "Computers",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 1241 Molniya missile corvettes."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Project 1241 Molniya missile corvettes."
+      }
     ],
     "rangedStrength": 45,
     "range": 2,
@@ -7889,7 +8289,9 @@
     "strength": 38,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Tarawa (LHA-1), Saipan, Belleau Wood, Nassau, Peleliu."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Tarawa (LHA-1), Saipan, Belleau Wood, Nassau, Peleliu."
+      }
     ],
     "uniqueTo": "United States"
   },
@@ -7901,7 +8303,9 @@
     "strength": 21,
     "requiredTech": "Proxy War Doctrine",
     "civilopediaText": [
-      "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      {
+        "text": "Support or specialist formation abstracted using existing Unciv land-unit classes."
+      }
     ]
   },
   {
@@ -7926,7 +8330,9 @@
     "strength": 48,
     "requiredTech": "Robotics",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Ticonderoga (CG-47), Yorktown, Vincennes, Valley Forge, Thomas S. Gates, Bunker Hill, Mobile Bay, and Antietam."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: USS Ticonderoga (CG-47), Yorktown, Vincennes, Valley Forge, Thomas S. Gates, Bunker Hill, Mobile Bay, and Antietam."
+      }
     ],
     "rangedStrength": 65,
     "range": 2,
@@ -7942,7 +8348,9 @@
     "range": 3,
     "requiredTech": "Guided Air-to-Air Missiles",
     "civilopediaText": [
-      "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      {
+        "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      }
     ]
   },
   {
@@ -7971,7 +8379,9 @@
       "Never appears as a Barbarian unit"
     ],
     "civilopediaText": [
-      "British nuclear-powered attack submarine class introduced in the 1980s."
+      {
+        "text": "British nuclear-powered attack submarine class introduced in the 1980s."
+      }
     ]
   },
   {
@@ -7982,7 +8392,9 @@
     "strength": 33,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HNLMS Tromp (F801), De Ruyter (F806)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HNLMS Tromp (F801), De Ruyter (F806)."
+      }
     ],
     "rangedStrength": 40,
     "range": 2,
@@ -8084,7 +8496,9 @@
     "range": 3,
     "requiredTech": "Strategic Bombardment Systems",
     "civilopediaText": [
-      "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      {
+        "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+      }
     ]
   },
   {
@@ -8171,7 +8585,9 @@
     "strength": 28,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Type 051 Luda-class destroyers, including Jinan, Xi’an, Yinchuan, Nanchang, Guilin, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Type 051 Luda-class destroyers, including Jinan, Xi’an, Yinchuan, Nanchang, Guilin, and others."
+      }
     ],
     "rangedStrength": 34,
     "range": 2,
@@ -8185,7 +8601,9 @@
     "strength": 25,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Type 053 Jianghu-class frigates, including Huangshi, Jiujiang, Nantong, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Type 053 Jianghu-class frigates, including Huangshi, Jiujiang, Nantong, and others."
+      }
     ],
     "rangedStrength": 31,
     "range": 2,
@@ -8199,7 +8617,9 @@
     "strength": 34,
     "requiredTech": "Nuclear Fission",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Type 091 Han-class nuclear attack submarines, including Changzheng 1 (401), 402, 403, 404, and 405."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Type 091 Han-class nuclear attack submarines, including Changzheng 1 (401), 402, 403, 404, and 405."
+      }
     ],
     "rangedStrength": 47,
     "range": 2,
@@ -8214,7 +8634,9 @@
     "strength": 24,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: U-13, U-14, U-15, U-16, U-17, U-18, U-19, U-20, U-21, U-22, U-23, U-24, U-25, U-26, U-27, U-28."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: U-13, U-14, U-15, U-16, U-17, U-18, U-19, U-20, U-21, U-22, U-23, U-24, U-25, U-26, U-27, U-28."
+      }
     ],
     "rangedStrength": 35,
     "range": 2,
@@ -8228,7 +8650,9 @@
     "strength": 29,
     "requiredTech": "Computers",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Export design operated by Argentina, Brazil, Chile, Colombia, Ecuador, Greece, India, Indonesia, Peru, South Korea, Turkey, and Venezuela."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Export design operated by Argentina, Brazil, Chile, Colombia, Ecuador, Greece, India, Indonesia, Peru, South Korea, Turkey, and Venezuela."
+      }
     ],
     "rangedStrength": 43,
     "range": 2,
@@ -8242,7 +8666,9 @@
     "strength": 35,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Broadsword, Battleaxe, Brilliant, Brazen, Boxer, Beaver, Brave, London, Sheffield, Coventry, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Broadsword, Battleaxe, Brilliant, Brazen, Boxer, Beaver, Brave, London, Sheffield, Coventry, and others."
+      }
     ],
     "rangedStrength": 42,
     "range": 2,
@@ -8256,7 +8682,9 @@
     "strength": 38,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Sheffield, Birmingham, Newcastle, Glasgow, Coventry, Cardiff, Exeter, Southampton, Nottingham, Liverpool, Manchester, Gloucester, Edinburgh, York."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HMS Sheffield, Birmingham, Newcastle, Glasgow, Coventry, Cardiff, Exeter, Southampton, Nottingham, Liverpool, Manchester, Gloucester, Edinburgh, York."
+      }
     ],
     "rangedStrength": 46,
     "range": 2,
@@ -8348,7 +8776,9 @@
     "strength": 55,
     "requiredTech": "Robotics",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: TK-208 Dmitriy Donskoy, TK-202, TK-12 Simbirsk, TK-13, TK-17 Arkhangelsk, TK-20 Severstal."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: TK-208 Dmitriy Donskoy, TK-202, TK-12 Simbirsk, TK-13, TK-17 Arkhangelsk, TK-20 Severstal."
+      }
     ],
     "rangedStrength": 85,
     "range": 2,
@@ -8373,7 +8803,9 @@
     "range": 4,
     "requiredTech": "Submarine-Launched Ballistic Missiles",
     "civilopediaText": [
-      "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      {
+        "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      }
     ]
   },
   {
@@ -8386,7 +8818,9 @@
     "range": 4,
     "requiredTech": "Submarine-Launched Ballistic Missiles",
     "civilopediaText": [
-      "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      {
+        "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
+      }
     ]
   },
   {
@@ -8406,7 +8840,9 @@
       "Never appears as a Barbarian unit"
     ],
     "civilopediaText": [
-      "US submarine-launched ballistic missile deployed in the late 1970s; intended for launch from fleet ballistic missile submarines."
+      {
+        "text": "US submarine-launched ballistic missile deployed in the late 1970s; intended for launch from fleet ballistic missile submarines."
+      }
     ]
   },
   {
@@ -8547,7 +8983,9 @@
       "Never appears as a Barbarian unit"
     ],
     "civilopediaText": [
-      "Early US nuclear-powered attack submarine class, commissioned in the late 1950s. Represents the first generation of fast nuclear attack submarines."
+      {
+        "text": "Early US nuclear-powered attack submarine class, commissioned in the late 1950s. Represents the first generation of fast nuclear attack submarines."
+      }
     ]
   },
   {
@@ -8558,7 +8996,9 @@
     "strength": 45,
     "requiredTech": "Robotics",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: Udaloy (Удалой), Vice-Admiral Kulakov, Marshal Vasilevsky, Admiral Zakharov, Admiral Spiridonov, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: Udaloy (Удалой), Vice-Admiral Kulakov, Marshal Vasilevsky, Admiral Zakharov, Admiral Spiridonov, and others."
+      }
     ],
     "rangedStrength": 56,
     "range": 2,
@@ -8645,7 +9085,9 @@
       "Never appears as a Barbarian unit"
     ],
     "civilopediaText": [
-      "Soviet third-generation nuclear attack submarine class, developed for anti-submarine warfare and ocean operations."
+      {
+        "text": "Soviet third-generation nuclear attack submarine class, developed for anti-submarine warfare and ocean operations."
+      }
     ]
   },
   {
@@ -8656,7 +9098,9 @@
     "strength": 32,
     "requiredTech": "Combustion",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: INS Vikrant (R11), former HMS Hercules."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: INS Vikrant (R11), former HMS Hercules."
+      }
     ],
     "rangedStrength": 20,
     "range": 2,
@@ -8670,7 +9114,9 @@
     "strength": 35,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: ITS Vittorio Veneto (C 550)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: ITS Vittorio Veneto (C 550)."
+      }
     ],
     "rangedStrength": 22,
     "range": 2,
@@ -8830,7 +9276,9 @@
     "strength": 26,
     "requiredTech": "Radar",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: JS Yubari (DE-227), Yūbari class."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: JS Yubari (DE-227), Yūbari class."
+      }
     ],
     "rangedStrength": 30,
     "range": 2,
@@ -8872,7 +9320,9 @@
     "strength": 30,
     "requiredTech": "Computers",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: JDS Yushio (SS-573), Mochishio, Setoshio, Harushio, Natsushio, Hayashio, Arashio, and others."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: JDS Yushio (SS-573), Mochishio, Setoshio, Harushio, Natsushio, Hayashio, Arashio, and others."
+      }
     ],
     "rangedStrength": 44,
     "range": 2,
@@ -8886,7 +9336,9 @@
     "strength": 28,
     "requiredTech": "Computers",
     "civilopediaText": [
-      "Cold War naval platform (1949–1991). Representative vessels and hulls: HNLMS Zwaardvis (S 806), Tijgerhaai (S 807)."
+      {
+        "text": "Cold War naval platform (1949–1991). Representative vessels and hulls: HNLMS Zwaardvis (S 806), Tijgerhaai (S 807)."
+      }
     ],
     "rangedStrength": 40,
     "range": 2,
@@ -8930,7 +9382,9 @@
     "range": 2,
     "requiredTech": "Mechanized Infantry Doctrine",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -8943,7 +9397,9 @@
     "range": 2,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -8956,7 +9412,9 @@
     "range": 3,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -8969,7 +9427,9 @@
     "range": 3,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -8982,7 +9442,9 @@
     "range": 2,
     "requiredTech": "Mechanized Infantry Doctrine",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -8995,7 +9457,9 @@
     "range": 2,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9008,7 +9472,9 @@
     "range": 2,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9021,7 +9487,9 @@
     "range": 2,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9034,7 +9502,9 @@
     "range": 3,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9047,7 +9517,9 @@
     "range": 3,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9060,7 +9532,9 @@
     "range": 2,
     "requiredTech": "Multiple Rocket Launcher Systems",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9073,7 +9547,9 @@
     "range": 2,
     "requiredTech": "Multiple Rocket Launcher Systems",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9086,7 +9562,9 @@
     "range": 3,
     "requiredTech": "Multiple Rocket Launcher Systems",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9099,7 +9577,9 @@
     "range": 3,
     "requiredTech": "Multiple Rocket Launcher Systems",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9112,7 +9592,9 @@
     "range": 2,
     "requiredTech": "Multiple Rocket Launcher Systems",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9125,7 +9607,9 @@
     "range": 2,
     "requiredTech": "Multiple Rocket Launcher Systems",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9138,7 +9622,9 @@
     "range": 2,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9151,7 +9637,9 @@
     "range": 2,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9164,7 +9652,9 @@
     "range": 2,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9177,7 +9667,9 @@
     "range": 2,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9190,7 +9682,9 @@
     "range": 2,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9203,7 +9697,9 @@
     "range": 2,
     "requiredTech": "Multiple Rocket Launcher Systems",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9216,7 +9712,9 @@
     "range": 3,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9229,7 +9727,9 @@
     "range": 3,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9242,7 +9742,9 @@
     "range": 2,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9255,7 +9757,9 @@
     "range": 3,
     "requiredTech": "Self-Propelled Artillery",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9268,7 +9772,9 @@
     "range": 2,
     "requiredTech": "Multiple Rocket Launcher Systems",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9281,7 +9787,9 @@
     "range": 2,
     "requiredTech": "Multiple Rocket Launcher Systems",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9294,7 +9802,9 @@
     "range": 3,
     "requiredTech": "Ballistic Missile Engineering",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9307,7 +9817,9 @@
     "range": 3,
     "requiredTech": "Ballistic Missile Engineering",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9320,7 +9832,9 @@
     "range": 4,
     "requiredTech": "Intermediate-Range Ballistic Missiles",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9333,7 +9847,9 @@
     "range": 3,
     "requiredTech": "Ballistic Missile Engineering",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9346,7 +9862,9 @@
     "range": 3,
     "requiredTech": "Mobile Ballistic Missile Launchers",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9359,7 +9877,9 @@
     "range": 4,
     "requiredTech": "Intermediate-Range Ballistic Missiles",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9372,7 +9892,9 @@
     "range": 4,
     "requiredTech": "Intermediate-Range Ballistic Missiles",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9385,7 +9907,9 @@
     "range": 4,
     "requiredTech": "Intermediate-Range Ballistic Missiles",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9398,7 +9922,9 @@
     "range": 5,
     "requiredTech": "Intercontinental Ballistic Missiles",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9411,7 +9937,9 @@
     "range": 4,
     "requiredTech": "Intermediate-Range Ballistic Missiles",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9424,7 +9952,9 @@
     "range": 3,
     "requiredTech": "Ballistic Missile Engineering",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9437,7 +9967,9 @@
     "range": 3,
     "requiredTech": "Mobile Ballistic Missile Launchers",
     "civilopediaText": [
-      "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      {
+        "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+      }
     ]
   },
   {
@@ -9451,7 +9983,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "United States",
     "civilopediaText": [
-      "United States — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "United States — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9465,7 +9999,9 @@
     "requiredTech": "Ballistic Missile Engineering",
     "uniqueTo": "United States",
     "civilopediaText": [
-      "United States — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "United States — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9479,7 +10015,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "Soviet Union",
     "civilopediaText": [
-      "Soviet Union — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Soviet Union — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9493,7 +10031,9 @@
     "requiredTech": "Intercontinental Ballistic Missiles",
     "uniqueTo": "Soviet Union",
     "civilopediaText": [
-      "Soviet Union — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Soviet Union — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9507,7 +10047,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "United Kingdom",
     "civilopediaText": [
-      "United Kingdom — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "United Kingdom — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9521,7 +10063,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "France",
     "civilopediaText": [
-      "France — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "France — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9535,7 +10079,9 @@
     "requiredTech": "Mobile Ballistic Missile Launchers",
     "uniqueTo": "France",
     "civilopediaText": [
-      "France — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "France — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9549,7 +10095,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "Canada",
     "civilopediaText": [
-      "Canada — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Canada — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9563,7 +10111,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "West Germany",
     "civilopediaText": [
-      "West Germany — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "West Germany — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9577,7 +10127,9 @@
     "requiredTech": "Multiple Rocket Launcher Systems",
     "uniqueTo": "West Germany",
     "civilopediaText": [
-      "West Germany — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "West Germany — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9591,7 +10143,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "Italy",
     "civilopediaText": [
-      "Italy — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Italy — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9605,7 +10159,9 @@
     "requiredTech": "Multiple Rocket Launcher Systems",
     "uniqueTo": "Spain",
     "civilopediaText": [
-      "Spain — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Spain — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9619,7 +10175,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "East Germany",
     "civilopediaText": [
-      "East Germany — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "East Germany — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9633,7 +10191,9 @@
     "requiredTech": "Multiple Rocket Launcher Systems",
     "uniqueTo": "Poland",
     "civilopediaText": [
-      "Poland — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Poland — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9647,7 +10207,9 @@
     "requiredTech": "Multiple Rocket Launcher Systems",
     "uniqueTo": "Czechoslovakia",
     "civilopediaText": [
-      "Czechoslovakia — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Czechoslovakia — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9661,7 +10223,9 @@
     "requiredTech": "Multiple Rocket Launcher Systems",
     "uniqueTo": "Romania",
     "civilopediaText": [
-      "Romania — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Romania — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9675,7 +10239,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "Romania",
     "civilopediaText": [
-      "Romania — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Romania — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9689,7 +10255,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "China",
     "civilopediaText": [
-      "China — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "China — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9703,7 +10271,9 @@
     "requiredTech": "Multiple Rocket Launcher Systems",
     "uniqueTo": "China",
     "civilopediaText": [
-      "China — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "China — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9717,7 +10287,9 @@
     "requiredTech": "Multiple Rocket Launcher Systems",
     "uniqueTo": "South Korea",
     "civilopediaText": [
-      "South Korea — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "South Korea — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9731,7 +10303,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "Israel",
     "civilopediaText": [
-      "Israel — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Israel — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9745,7 +10319,9 @@
     "requiredTech": "Multiple Rocket Launcher Systems",
     "uniqueTo": "Egypt",
     "civilopediaText": [
-      "Egypt — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Egypt — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9759,7 +10335,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "Argentina",
     "civilopediaText": [
-      "Argentina — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Argentina — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9773,7 +10351,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "Yugoslavia",
     "civilopediaText": [
-      "Yugoslavia — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Yugoslavia — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9787,7 +10367,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "Turkey",
     "civilopediaText": [
-      "Turkey — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Turkey — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9801,7 +10383,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "Finland",
     "civilopediaText": [
-      "Finland — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Finland — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9815,7 +10399,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "Netherlands",
     "civilopediaText": [
-      "Netherlands — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Netherlands — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9829,7 +10415,9 @@
     "requiredTech": "Self-Propelled Artillery",
     "uniqueTo": "Australia",
     "civilopediaText": [
-      "Australia — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Australia — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
@@ -9843,7 +10431,9 @@
     "requiredTech": "Multiple Rocket Launcher Systems",
     "uniqueTo": "Brazil",
     "civilopediaText": [
-      "Brazil — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      {
+        "text": "Brazil — nationally operated or developed Cold War artillery/missile system. Statistics are abstract gameplay values; service history is bounded by the 1949–1991 scenario."
+      }
     ]
   },
   {
