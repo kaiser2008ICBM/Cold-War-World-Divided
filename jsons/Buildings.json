@@ -546,7 +546,8 @@
   "culture": 3,
   "happiness": 2,
   "isWonder": true,
-  "quote": "International institution represented as a unique world wonder. Does not create a new diplomatic interface."
+  "quote": "International institution represented as a unique world wonder. Does not create a new diplomatic interface.",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "CSIC National Research Council",
@@ -2625,7 +2626,8 @@
   "production": 2,
   "gold": 2,
   "culture": 1,
-  "quote": "Cold War strategic infrastructure. Effects use standard Unciv city yields."
+  "quote": "Cold War strategic infrastructure. Effects use standard Unciv city yields.",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Submarine Construction Yard",
@@ -2988,7 +2990,8 @@
   "culture": 4,
   "happiness": 2,
   "isWonder": true,
-  "quote": "International institution represented as a unique world wonder. Does not create a new diplomatic interface."
+  "quote": "International institution represented as a unique world wonder. Does not create a new diplomatic interface.",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Weapons Research Establishment Salisbury",
@@ -3065,7 +3068,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Explorer 1",
@@ -3087,7 +3091,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "United States"
  },
  {
   "name": "Vanguard TV-3 Experimental Programme",
@@ -3108,7 +3113,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "United States"
  },
  {
   "name": "R-7 Semyorka Launch Complex",
@@ -3129,7 +3135,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Atlas-Able and Atlas-Centaur Programme",
@@ -3150,7 +3157,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "United States"
  },
  {
   "name": "Vostok 1",
@@ -3171,7 +3179,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Mercury-Redstone 3 — Freedom 7",
@@ -3193,7 +3202,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "United States"
  },
  {
   "name": "Voskhod 2 — First Spacewalk",
@@ -3214,7 +3224,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Gemini Programme",
@@ -3236,7 +3247,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "United States"
  },
  {
   "name": "Apollo 8 — Lunar Orbit",
@@ -3257,7 +3269,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "United States"
  },
  {
   "name": "Apollo 11 — First Moon Landing",
@@ -3280,7 +3293,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "United States"
  },
  {
   "name": "Lunokhod 1 Robotic Rover",
@@ -3302,7 +3316,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Salyut 1 Space Station",
@@ -3323,7 +3338,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Skylab Orbital Workshop",
@@ -3345,7 +3361,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "United States"
  },
  {
   "name": "Viking 1 Mars Mission",
@@ -3367,7 +3384,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "United States"
  },
  {
   "name": "Voyager Deep Space Programme",
@@ -3388,7 +3406,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "United States"
  },
  {
   "name": "Space Shuttle Experimental Programme",
@@ -3410,7 +3429,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "United States"
  },
  {
   "name": "Mir Core Module",
@@ -3432,7 +3452,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Energia-Buran Experimental Programme",
@@ -3453,7 +3474,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Ariane 1 Commercial Launch Programme",
@@ -3475,7 +3497,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "France"
  },
  {
   "name": "Long March 2 Launch Programme",
@@ -3496,7 +3519,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "China"
  },
  {
   "name": "SLV-3 — Rohini Launch Programme",
@@ -3517,7 +3541,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "India"
  },
  {
   "name": "Brazilian SONDA Sounding Rocket Programme",
@@ -3538,7 +3563,8 @@
     "text": "Cold War space-race project. Completion grants permanent city yields and, where specified, a lasting diplomatic benefit through standard City-State influence mechanics. This is a ruleset abstraction, not a scripted one-time reward event."
    }
   ],
-  "happiness": 2
+  "happiness": 2,
+  "uniqueTo": "Brazil"
  },
  {
   "name": "Neil Armstrong and Apollo 11 Crew Memorial",
@@ -3930,7 +3956,8 @@
    {
     "text": "Historical launch-vehicle programme in the Cold War space race. Completion grants permanent city yields; world-wonder availability creates competition between civilizations."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "Titan II GLV Programme",
@@ -3947,7 +3974,8 @@
    {
     "text": "Historical launch-vehicle programme in the Cold War space race. Completion grants permanent city yields; world-wonder availability creates competition between civilizations."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "Saturn V Moon Rocket",
@@ -3964,7 +3992,8 @@
    {
     "text": "Historical launch-vehicle programme in the Cold War space race. Completion grants permanent city yields; world-wonder availability creates competition between civilizations."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "Proton-K Launch Vehicle",
@@ -3981,7 +4010,8 @@
    {
     "text": "Historical launch-vehicle programme in the Cold War space race. Completion grants permanent city yields; world-wonder availability creates competition between civilizations."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Soyuz Launch Vehicle Programme",
@@ -3998,7 +4028,8 @@
    {
     "text": "Historical launch-vehicle programme in the Cold War space race. Completion grants permanent city yields; world-wonder availability creates competition between civilizations."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Ahmed Zewail Science and Technology Centre",

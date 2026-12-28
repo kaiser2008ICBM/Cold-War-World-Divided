@@ -194,7 +194,8 @@
    {
     "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "A-10A Thunderbolt II",
@@ -204,7 +205,8 @@
   "strength": 55,
   "rangedStrength": 70,
   "range": 2,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "United States"
  },
  {
   "name": "A-4 Skyhawk",
@@ -214,7 +216,8 @@
   "strength": 38,
   "rangedStrength": 48,
   "range": 2,
-  "requiredTech": "Radar"
+  "requiredTech": "Radar",
+  "uniqueTo": "United States"
  },
  {
   "name": "A-4P Skyhawk",
@@ -240,7 +243,8 @@
   "strength": 44,
   "rangedStrength": 58,
   "range": 2,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "United States"
  },
  {
   "name": "A-7P Corsair II",
@@ -285,7 +289,8 @@
    {
     "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "AH-1 Cobra",
@@ -295,7 +300,8 @@
   "strength": 42,
   "rangedStrength": 34,
   "range": 1,
-  "requiredTech": "Radar"
+  "requiredTech": "Radar",
+  "uniqueTo": "United States"
  },
  {
   "name": "AH-64A Apache",
@@ -305,7 +311,8 @@
   "strength": 62,
   "rangedStrength": 52,
   "range": 1,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "United States"
  },
  {
   "name": "AML-90",
@@ -315,7 +322,8 @@
   "strength": 32,
   "rangedStrength": 27,
   "range": 1,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "France"
  },
  {
   "name": "AMX A-1",
@@ -357,7 +365,8 @@
   "strength": 39,
   "rangedStrength": 25,
   "range": 1,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "France"
  },
  {
   "name": "AMX-10RC",
@@ -367,7 +376,8 @@
   "strength": 46,
   "rangedStrength": 34,
   "range": 1,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "France"
  },
  {
   "name": "AMX-32 (prototype)",
@@ -375,7 +385,8 @@
   "cost": 126,
   "movement": 2,
   "strength": 65,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "France"
  },
  {
   "name": "AMX-VCI Mechanized Infantry",
@@ -544,7 +555,8 @@
    {
     "text": "Late Cold War Soviet nuclear-powered attack submarine class, noted for its improved quieting and sensors."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Alligator-class landing ship",
@@ -892,7 +904,8 @@
    {
     "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "B-1B Lancer (prototype)",
@@ -902,7 +915,8 @@
   "strength": 60,
   "rangedStrength": 82,
   "range": 2,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "United States"
  },
  {
   "name": "B-2 Spirit (development programme)",
@@ -917,7 +931,8 @@
    {
     "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "B-47 Stratojet",
@@ -927,7 +942,8 @@
   "strength": 32,
   "rangedStrength": 45,
   "range": 2,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "United States"
  },
  {
   "name": "B-52 Stratofortress",
@@ -937,7 +953,8 @@
   "strength": 42,
   "rangedStrength": 58,
   "range": 2,
-  "requiredTech": "Radar"
+  "requiredTech": "Radar",
+  "uniqueTo": "United States"
  },
  {
   "name": "BAE Hawk Mk.51",
@@ -968,7 +985,8 @@
    {
     "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "BGM-71 TOW Anti-Tank Team",
@@ -992,7 +1010,8 @@
   "strength": 34,
   "rangedStrength": 22,
   "range": 1,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "BMP-1 Gépesített Lövész",
@@ -1072,7 +1091,8 @@
   "strength": 44,
   "rangedStrength": 29,
   "range": 1,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "BMP-2 Mot.-Schützen",
@@ -1124,7 +1144,8 @@
   "strength": 52,
   "rangedStrength": 36,
   "range": 1,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "BMR-600 Mechanized Infantry",
@@ -1148,7 +1169,8 @@
   "strength": 25,
   "rangedStrength": 18,
   "range": 1,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "BRDM-2",
@@ -1158,7 +1180,8 @@
   "strength": 33,
   "rangedStrength": 24,
   "range": 1,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "BTR-152",
@@ -1166,7 +1189,8 @@
   "cost": 52,
   "movement": 3,
   "strength": 24,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "BTR-40",
@@ -1174,7 +1198,8 @@
   "cost": 48,
   "movement": 3,
   "strength": 22,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "BTR-50",
@@ -1182,7 +1207,8 @@
   "cost": 58,
   "movement": 3,
   "strength": 26,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "BTR-50 Mechanized Infantry",
@@ -1204,7 +1230,8 @@
   "cost": 68,
   "movement": 3,
   "strength": 30,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "BTR-70",
@@ -1212,7 +1239,8 @@
   "cost": 78,
   "movement": 3,
   "strength": 34,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "BTR-80",
@@ -1220,7 +1248,8 @@
   "cost": 92,
   "movement": 3,
   "strength": 40,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "BTR-80 Infantry",
@@ -1242,7 +1271,8 @@
   "cost": 105,
   "movement": 3,
   "strength": 45,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "BVP-1",
@@ -1252,7 +1282,8 @@
   "strength": 36,
   "rangedStrength": 23,
   "range": 1,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Czechoslovakia"
  },
  {
   "name": "BVP-1 Mechanized Infantry",
@@ -1398,7 +1429,8 @@
    {
     "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "Boragh Mechanized Infantry (late)",
@@ -1780,7 +1812,8 @@
    {
     "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "Canadian Airborne Regiment",
@@ -1902,7 +1935,8 @@
   "cost": 70,
   "movement": 2,
   "strength": 39,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "United Kingdom"
  },
  {
   "name": "Charles F. Adams-class destroyer",
@@ -1956,7 +1990,8 @@
   "cost": 108,
   "movement": 2,
   "strength": 57,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "United Kingdom"
  },
  {
   "name": "Chile — Infantería de Marina",
@@ -2297,7 +2332,8 @@
    {
     "text": "Soviet ballistic missile submarine class deployed during the 1970s."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Descubierta-class corvette",
@@ -2402,7 +2438,8 @@
    {
     "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "EE-11 Urutu",
@@ -2410,7 +2447,8 @@
   "cost": 80,
   "movement": 3,
   "strength": 35,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Brazil"
  },
  {
   "name": "EE-9 Cascavel",
@@ -2420,7 +2458,8 @@
   "strength": 38,
   "rangedStrength": 30,
   "range": 1,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Brazil"
  },
  {
   "name": "EE-T1 Osório (prototype)",
@@ -2428,7 +2467,8 @@
   "cost": 136,
   "movement": 2,
   "strength": 69,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "Brazil"
  },
  {
   "name": "East Germany — Fallschirmjäger",
@@ -2596,7 +2636,8 @@
   "cost": 84,
   "movement": 9,
   "strength": 45,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "United States"
  },
  {
   "name": "F-104G Starfighter",
@@ -2652,7 +2693,8 @@
   "cost": 138,
   "movement": 10,
   "strength": 69,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "United States"
  },
  {
   "name": "F-14A Tomcat (Iran service)",
@@ -2683,7 +2725,8 @@
    {
     "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "F-15A Eagle",
@@ -2691,7 +2734,8 @@
   "cost": 144,
   "movement": 10,
   "strength": 72,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "United States"
  },
  {
   "name": "F-16A Fighting Falcon",
@@ -2699,7 +2743,8 @@
   "cost": 134,
   "movement": 10,
   "strength": 67,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "United States"
  },
  {
   "name": "F-16A Fighting Falcon (Netherlands service)",
@@ -2723,7 +2768,8 @@
   "cost": 148,
   "movement": 10,
   "strength": 73,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "United States"
  },
  {
   "name": "F-4 Phantom II",
@@ -2763,7 +2809,8 @@
   "cost": 110,
   "movement": 9,
   "strength": 56,
-  "requiredTech": "Radar"
+  "requiredTech": "Radar",
+  "uniqueTo": "United States"
  },
  {
   "name": "F-4E Phantom II",
@@ -2771,7 +2818,8 @@
   "cost": 122,
   "movement": 9,
   "strength": 61,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "United States"
  },
  {
   "name": "F-4E Phantom II (Iran service)",
@@ -2795,7 +2843,8 @@
   "cost": 126,
   "movement": 9,
   "strength": 62,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "United States"
  },
  {
   "name": "F-5A Freedom Fighter",
@@ -2883,7 +2932,8 @@
   "cost": 60,
   "movement": 8,
   "strength": 35,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "United States"
  },
  {
   "name": "F/A-18A Hornet",
@@ -2921,7 +2971,8 @@
   "cost": 72,
   "movement": 3,
   "strength": 32,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "United Kingdom"
  },
  {
   "name": "Fagot Anti-Tank Team",
@@ -3382,7 +3433,8 @@
    {
     "text": "First operational US fleet ballistic missile submarine class, marking the beginning of the sea-based strategic deterrent."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "Georges Leygues-class anti-submarine frigate",
@@ -3584,7 +3636,8 @@
   "cost": 70,
   "movement": 8,
   "strength": 39,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "United Kingdom"
  },
  {
   "name": "Hawker Hunter (Switzerland service)",
@@ -3799,7 +3852,8 @@
   "strength": 30,
   "rangedStrength": 42,
   "range": 2,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Imperial Iranian Army Infantry (G3)",
@@ -4361,7 +4415,8 @@
   "strength": 45,
   "rangedStrength": 60,
   "range": 2,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "United Kingdom"
  },
  {
   "name": "Javelin/Blowpipe Air Defence Section",
@@ -4533,7 +4588,8 @@
    {
     "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Kidd-class destroyer",
@@ -4747,7 +4803,8 @@
    {
     "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "Laguna Amphibious Infantry",
@@ -4815,7 +4872,8 @@
   "cost": 102,
   "movement": 2,
   "strength": 54,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "West Germany"
  },
  {
   "name": "Leopard 2 (prototype)",
@@ -4823,7 +4881,8 @@
   "cost": 132,
   "movement": 2,
   "strength": 68,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "West Germany"
  },
  {
   "name": "Long-Range Reconnaissance Patrol",
@@ -4858,7 +4917,8 @@
    {
     "text": "US nuclear-powered attack submarine class entering service in the 1970s; optimized for anti-submarine warfare and fleet operations."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "Luchs",
@@ -4868,7 +4928,8 @@
   "strength": 41,
   "rangedStrength": 29,
   "range": 1,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "West Germany"
  },
  {
   "name": "Lupo-class frigate",
@@ -4936,7 +4997,8 @@
   "cost": 138,
   "movement": 2,
   "strength": 70,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "United States"
  },
  {
   "name": "M113",
@@ -4944,7 +5006,8 @@
   "cost": 62,
   "movement": 3,
   "strength": 28,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "United States"
  },
  {
   "name": "M113 Mechanized Infantry",
@@ -4982,7 +5045,8 @@
   "strength": 50,
   "rangedStrength": 34,
   "range": 1,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "United States"
  },
  {
   "name": "M48 Patton",
@@ -4990,7 +5054,8 @@
   "cost": 76,
   "movement": 2,
   "strength": 42,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "United States"
  },
  {
   "name": "M59 APC",
@@ -4998,7 +5063,8 @@
   "cost": 50,
   "movement": 3,
   "strength": 24,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "United States"
  },
  {
   "name": "M60 Patton",
@@ -5006,7 +5072,8 @@
   "cost": 96,
   "movement": 2,
   "strength": 52,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "United States"
  },
  {
   "name": "M79 Osa Anti-Tank Team",
@@ -5130,7 +5197,8 @@
   "strength": 38,
   "rangedStrength": 24,
   "range": 1,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "West Germany"
  },
  {
   "name": "Marder Panzergrenadiere",
@@ -5226,7 +5294,8 @@
   "strength": 50,
   "rangedStrength": 40,
   "range": 1,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Mi-8 Hip",
@@ -5236,7 +5305,8 @@
   "strength": 36,
   "rangedStrength": 26,
   "range": 1,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "MiG-15",
@@ -5244,7 +5314,8 @@
   "cost": 58,
   "movement": 8,
   "strength": 34,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "MiG-17",
@@ -5252,7 +5323,8 @@
   "cost": 68,
   "movement": 8,
   "strength": 38,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "MiG-17F",
@@ -5276,7 +5348,8 @@
   "cost": 82,
   "movement": 9,
   "strength": 44,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "MiG-21 Fishbed",
@@ -5332,7 +5405,8 @@
   "cost": 98,
   "movement": 9,
   "strength": 51,
-  "requiredTech": "Radar"
+  "requiredTech": "Radar",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "MiG-21FL",
@@ -5356,7 +5430,8 @@
   "cost": 106,
   "movement": 9,
   "strength": 54,
-  "requiredTech": "Radar"
+  "requiredTech": "Radar",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "MiG-21MF (Cuba service)",
@@ -5444,7 +5519,8 @@
   "cost": 116,
   "movement": 9,
   "strength": 58,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "MiG-21bis (Bulgaria service)",
@@ -5516,7 +5592,8 @@
   "cost": 120,
   "movement": 10,
   "strength": 61,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "MiG-23MF",
@@ -5572,7 +5649,8 @@
   "cost": 132,
   "movement": 10,
   "strength": 66,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "MiG-25R Foxbat-B",
@@ -5580,7 +5658,8 @@
   "cost": 132,
   "movement": 12,
   "strength": 48,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "MiG-29 Fulcrum",
@@ -5595,7 +5674,8 @@
    {
     "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "MiG-29A Fulcrum",
@@ -5603,7 +5683,8 @@
   "cost": 150,
   "movement": 10,
   "strength": 74,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Midway-class aircraft carrier",
@@ -5739,7 +5820,8 @@
    {
     "text": "US silo-based intercontinental ballistic missile introduced in the 1970s, equipped with multiple independently targetable reentry vehicles."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "Mirage 2000",
@@ -5754,7 +5836,8 @@
    {
     "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
    }
-  ]
+  ],
+  "uniqueTo": "France"
  },
  {
   "name": "Mirage 2000C",
@@ -5762,7 +5845,8 @@
   "cost": 146,
   "movement": 10,
   "strength": 72,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "France"
  },
  {
   "name": "Mirage 5E2",
@@ -5802,7 +5886,8 @@
   "cost": 96,
   "movement": 9,
   "strength": 50,
-  "requiredTech": "Radar"
+  "requiredTech": "Radar",
+  "uniqueTo": "France"
  },
  {
   "name": "Misagh/Strela Air Defence Team",
@@ -6345,7 +6430,8 @@
   "cost": 70,
   "movement": 3,
   "strength": 31,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Czechoslovakia"
  },
  {
   "name": "Oberon-class diesel submarine",
@@ -6413,7 +6499,8 @@
    {
     "text": "US ballistic missile submarine class entering service in the early 1980s, designed to carry a large strategic missile load."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "Oliver Hazard Perry-class frigate",
@@ -6455,7 +6542,8 @@
   "strength": 46,
   "rangedStrength": 60,
   "range": 2,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "United States"
  },
  {
   "name": "PLA Airborne Troops",
@@ -6647,7 +6735,8 @@
   "cost": 86,
   "movement": 3,
   "strength": 38,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Sweden"
  },
  {
   "name": "Pbv 302 Mechanized Infantry",
@@ -6703,7 +6792,8 @@
    {
     "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "Perth-class guided-missile destroyer",
@@ -6776,7 +6866,8 @@
    {
     "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "R-29R SLBM",
@@ -6798,7 +6889,8 @@
    {
     "text": "Soviet submarine-launched ballistic missile family used by Delta-class ballistic missile submarines."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "R-36M ICBM",
@@ -6820,7 +6912,8 @@
    {
     "text": "Soviet heavy intercontinental ballistic missile family, deployed from hardened launch complexes during the Cold War."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "R-36M Voevoda",
@@ -6835,7 +6928,8 @@
    {
     "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "R-5M Intermediate-Range Missile",
@@ -6850,7 +6944,8 @@
    {
     "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "R-7 Semyorka ICBM",
@@ -6865,7 +6960,8 @@
    {
     "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "RBS 70 Air Defence Team",
@@ -6999,7 +7095,8 @@
    {
     "text": "Soviet mobile intercontinental ballistic missile system introduced in the late 1980s. This unit represents the late-period road-mobile strategic missile capability."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Railway Troops Battalion",
@@ -7304,7 +7401,8 @@
    {
     "text": "French nuclear-powered attack submarine class entering service in the 1980s."
    }
-  ]
+  ],
+  "uniqueTo": "France"
  },
  {
   "name": "S-2 Tracker",
@@ -7314,7 +7412,8 @@
   "strength": 34,
   "rangedStrength": 44,
   "range": 2,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "United States"
  },
  {
   "name": "SASR Patrol",
@@ -7355,7 +7454,8 @@
   "requiredTech": "Computers",
   "uniques": [
    "Can move after attacking"
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "Saab 105Ö",
@@ -7379,7 +7479,8 @@
   "cost": 112,
   "movement": 9,
   "strength": 57,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Sweden"
  },
  {
   "name": "Saab 35 Draken (Sweden service)",
@@ -7419,7 +7520,8 @@
   "cost": 136,
   "movement": 10,
   "strength": 68,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "Sweden"
  },
  {
   "name": "Saab 37 Viggen (Sweden service)",
@@ -7945,7 +8047,8 @@
   "strength": 46,
   "rangedStrength": 62,
   "range": 2,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Su-22M",
@@ -7955,7 +8058,8 @@
   "strength": 50,
   "rangedStrength": 66,
   "range": 2,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Su-22M4",
@@ -8002,7 +8106,8 @@
    {
     "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Su-27 Flanker",
@@ -8017,7 +8122,8 @@
    {
     "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Su-27S Flanker",
@@ -8025,7 +8131,8 @@
   "cost": 158,
   "movement": 10,
   "strength": 78,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Su-7B",
@@ -8035,7 +8142,8 @@
   "strength": 40,
   "rangedStrength": 54,
   "range": 2,
-  "requiredTech": "Radar"
+  "requiredTech": "Radar",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Suffren-class guided-missile cruiser",
@@ -8159,7 +8267,8 @@
   "cost": 55,
   "movement": 2,
   "strength": 32,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "T-54",
@@ -8167,7 +8276,8 @@
   "cost": 78,
   "movement": 2,
   "strength": 43,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "T-55",
@@ -8175,7 +8285,8 @@
   "cost": 84,
   "movement": 2,
   "strength": 46,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "T-62",
@@ -8183,7 +8294,8 @@
   "cost": 98,
   "movement": 2,
   "strength": 53,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "T-64A",
@@ -8191,7 +8303,8 @@
   "cost": 116,
   "movement": 2,
   "strength": 61,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "T-72 Ural",
@@ -8199,7 +8312,8 @@
   "cost": 122,
   "movement": 2,
   "strength": 64,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "T-80",
@@ -8207,7 +8321,8 @@
   "cost": 142,
   "movement": 2,
   "strength": 72,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "TAB-71 Mechanized Infantry",
@@ -8351,7 +8466,8 @@
    {
     "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
    }
-  ]
+  ],
+  "uniqueTo": "United Kingdom"
  },
  {
   "name": "Tornado IDS",
@@ -8361,7 +8477,8 @@
   "strength": 54,
   "rangedStrength": 72,
   "range": 2,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "United Kingdom"
  },
  {
   "name": "Trafalgar-class SSN",
@@ -8382,7 +8499,8 @@
    {
     "text": "British nuclear-powered attack submarine class introduced in the 1980s."
    }
-  ]
+  ],
+  "uniqueTo": "United Kingdom"
  },
  {
   "name": "Tromp-class frigate",
@@ -8464,7 +8582,8 @@
   "strength": 48,
   "rangedStrength": 64,
   "range": 2,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Tu-16 Badger",
@@ -8474,7 +8593,8 @@
   "strength": 36,
   "rangedStrength": 50,
   "range": 2,
-  "requiredTech": "Radar"
+  "requiredTech": "Radar",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Tu-160 (prototype)",
@@ -8484,7 +8604,8 @@
   "strength": 62,
   "rangedStrength": 84,
   "range": 2,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Tu-160 Blackjack",
@@ -8499,7 +8620,8 @@
    {
     "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Tu-22M Backfire",
@@ -8509,7 +8631,8 @@
   "strength": 56,
   "rangedStrength": 76,
   "range": 2,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Tu-95 Bear",
@@ -8519,7 +8642,8 @@
   "strength": 43,
   "rangedStrength": 60,
   "range": 2,
-  "requiredTech": "Radar"
+  "requiredTech": "Radar",
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Turkey — M113 Mechanized Infantry",
@@ -8696,7 +8820,8 @@
   "cost": 60,
   "movement": 3,
   "strength": 27,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "Japan"
  },
  {
   "name": "Type 63 Amphibious Mechanized Infantry",
@@ -8791,7 +8916,8 @@
   "cost": 92,
   "movement": 12,
   "strength": 28,
-  "requiredTech": "Radar"
+  "requiredTech": "Radar",
+  "uniqueTo": "United States"
  },
  {
   "name": "UGM-27 Polaris",
@@ -8806,7 +8932,8 @@
    {
     "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "UGM-73 Poseidon",
@@ -8821,7 +8948,8 @@
    {
     "text": "Strategic missile system represented abstractly for gameplay. No real-world performance or employment instructions are modelled."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "UGM-96 Trident I SLBM",
@@ -8843,7 +8971,8 @@
    {
     "text": "US submarine-launched ballistic missile deployed in the late 1970s; intended for launch from fleet ballistic missile submarines."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "UH-1 Iroquois",
@@ -8853,7 +8982,8 @@
   "strength": 34,
   "rangedStrength": 24,
   "range": 1,
-  "requiredTech": "Combustion"
+  "requiredTech": "Combustion",
+  "uniqueTo": "United States"
  },
  {
   "name": "US Army Air Defense Team (Stinger)",
@@ -8986,7 +9116,8 @@
    {
     "text": "Early US nuclear-powered attack submarine class, commissioned in the late 1950s. Represents the first generation of fast nuclear attack submarines."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "Udaloy-class destroyer",
@@ -9024,7 +9155,8 @@
   "cost": 88,
   "movement": 3,
   "strength": 38,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "France"
  },
  {
   "name": "VAB Mechanized Infantry",
@@ -9088,7 +9220,8 @@
    {
     "text": "Soviet third-generation nuclear attack submarine class, developed for anti-submarine warfare and ocean operations."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "Vikrant-class aircraft carrier",
@@ -9144,7 +9277,8 @@
   "strength": 48,
   "rangedStrength": 32,
   "range": 1,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "United Kingdom"
  },
  {
   "name": "Warrior Mechanised Infantry",
@@ -9222,7 +9356,8 @@
   "cost": 164,
   "movement": 11,
   "strength": 81,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "United States"
  },
  {
   "name": "YF-23 (prototype)",
@@ -9230,7 +9365,8 @@
   "cost": 166,
   "movement": 11,
   "strength": 82,
-  "requiredTech": "Robotics"
+  "requiredTech": "Robotics",
+  "uniqueTo": "United States"
  },
  {
   "name": "YPR-765",
@@ -9238,7 +9374,8 @@
   "cost": 94,
   "movement": 3,
   "strength": 41,
-  "requiredTech": "Computers"
+  "requiredTech": "Computers",
+  "uniqueTo": "Netherlands"
  },
  {
   "name": "YPR-765 Mechanized Infantry",
@@ -9385,7 +9522,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "M109 155 mm Self-Propelled Howitzer",
@@ -9400,7 +9538,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "M110 203 mm Self-Propelled Howitzer",
@@ -9415,7 +9554,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "M107 175 mm Self-Propelled Gun",
@@ -9430,7 +9570,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "D-30 122 mm Howitzer",
@@ -9445,7 +9586,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "D-20 152 mm Howitzer",
@@ -9460,7 +9602,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "2S1 Gvozdika",
@@ -9475,7 +9618,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "2S3 Akatsiya",
@@ -9490,7 +9634,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "2S5 Giatsint-S",
@@ -9505,7 +9650,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "2S7 Pion",
@@ -9520,7 +9666,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "BM-21 Grad",
@@ -9535,7 +9682,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "BM-27 Uragan",
@@ -9550,7 +9698,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "BM-30 Smerch",
@@ -9565,7 +9714,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "M270 MLRS",
@@ -9580,7 +9730,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "LARS 2",
@@ -9595,7 +9746,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "West Germany"
  },
  {
   "name": "RM-70",
@@ -9610,7 +9762,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Czechoslovakia"
  },
  {
   "name": "FH-70 155 mm Howitzer",
@@ -9640,7 +9793,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "France"
  },
  {
   "name": "TRF1 155 mm Howitzer",
@@ -9655,7 +9809,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "France"
  },
  {
   "name": "Bandkanon 1",
@@ -9670,7 +9825,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Sweden"
  },
  {
   "name": "Type 75 155 mm Self-Propelled Howitzer",
@@ -9685,7 +9841,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Japan"
  },
  {
   "name": "Type 75 Multiple Rocket Launcher",
@@ -9700,7 +9857,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Japan"
  },
  {
   "name": "M-46 130 mm Field Gun",
@@ -9715,7 +9873,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "M-1977 Koksan",
@@ -9730,7 +9889,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "North Korea"
  },
  {
   "name": "Dana vz.77",
@@ -9745,7 +9905,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Czechoslovakia"
  },
  {
   "name": "Nora B-52",
@@ -9760,7 +9921,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Yugoslavia"
  },
  {
   "name": "M-77 Oganj",
@@ -9775,7 +9937,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Yugoslavia"
  },
  {
   "name": "LAR-160",
@@ -9790,7 +9953,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Israel"
  },
  {
   "name": "Pluton Tactical Missile Launcher",
@@ -9805,7 +9969,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "France"
  },
  {
   "name": "MGM-52 Lance Launcher",
@@ -9820,7 +9985,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "MGM-31 Pershing II Launcher",
@@ -9835,7 +10001,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "United States"
  },
  {
   "name": "R-17 Elbrus (Scud-B) Launcher",
@@ -9850,7 +10017,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "9K79 Tochka Launcher",
@@ -9865,7 +10033,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "RSD-10 Pioneer (SS-20) Launcher",
@@ -9880,7 +10049,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "R-12 Dvina Launcher",
@@ -9895,7 +10065,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Soviet Union"
  },
  {
   "name": "DF-3A Launcher",
@@ -9910,7 +10081,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "China"
  },
  {
   "name": "DF-5 ICBM Silo Complex",
@@ -9925,7 +10097,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "China"
  },
  {
   "name": "Jericho II Mobile Launcher",
@@ -9940,7 +10113,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "Israel"
  },
  {
   "name": "Hwasong-5 (Scud-B) Launcher",
@@ -9955,7 +10129,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "North Korea"
  },
  {
   "name": "Hyunmoo-1 Missile Launcher",
@@ -9970,7 +10145,8 @@
    {
     "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
    }
-  ]
+  ],
+  "uniqueTo": "South Korea"
  },
  {
   "name": "M198 155 mm Howitzer",
@@ -13522,5 +13698,1476 @@
     "text": "Civilian disaster-relief and evacuation formation. Cannot attack or capture cities; base-game capture rules still apply."
    }
   ]
+ },
+ {
+  "name": "T-55 (Poland)",
+  "unitType": "Armored",
+  "cost": 84,
+  "movement": 2,
+  "strength": 46,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Poland"
+ },
+ {
+  "name": "T-55 (Czechoslovakia)",
+  "unitType": "Armored",
+  "cost": 84,
+  "movement": 2,
+  "strength": 46,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Czechoslovakia"
+ },
+ {
+  "name": "T-55 (Hungary)",
+  "unitType": "Armored",
+  "cost": 84,
+  "movement": 2,
+  "strength": 46,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Hungary"
+ },
+ {
+  "name": "T-55 (Romania)",
+  "unitType": "Armored",
+  "cost": 84,
+  "movement": 2,
+  "strength": 46,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Romania"
+ },
+ {
+  "name": "T-55 (Bulgaria)",
+  "unitType": "Armored",
+  "cost": 84,
+  "movement": 2,
+  "strength": 46,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Bulgaria"
+ },
+ {
+  "name": "T-55 (East Germany)",
+  "unitType": "Armored",
+  "cost": 84,
+  "movement": 2,
+  "strength": 46,
+  "requiredTech": "Combustion",
+  "uniqueTo": "East Germany"
+ },
+ {
+  "name": "T-55 (Cuba)",
+  "unitType": "Armored",
+  "cost": 84,
+  "movement": 2,
+  "strength": 46,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Cuba"
+ },
+ {
+  "name": "T-55 (Egypt)",
+  "unitType": "Armored",
+  "cost": 84,
+  "movement": 2,
+  "strength": 46,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Egypt"
+ },
+ {
+  "name": "T-55 (India)",
+  "unitType": "Armored",
+  "cost": 84,
+  "movement": 2,
+  "strength": 46,
+  "requiredTech": "Combustion",
+  "uniqueTo": "India"
+ },
+ {
+  "name": "T-55 (Yugoslavia)",
+  "unitType": "Armored",
+  "cost": 84,
+  "movement": 2,
+  "strength": 46,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Yugoslavia"
+ },
+ {
+  "name": "T-55 (Finland)",
+  "unitType": "Armored",
+  "cost": 84,
+  "movement": 2,
+  "strength": 46,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Finland"
+ },
+ {
+  "name": "T-62 (Bulgaria)",
+  "unitType": "Armored",
+  "cost": 98,
+  "movement": 2,
+  "strength": 53,
+  "requiredTech": "Computers",
+  "uniqueTo": "Bulgaria"
+ },
+ {
+  "name": "T-62 (Cuba)",
+  "unitType": "Armored",
+  "cost": 98,
+  "movement": 2,
+  "strength": 53,
+  "requiredTech": "Computers",
+  "uniqueTo": "Cuba"
+ },
+ {
+  "name": "T-62 (Egypt)",
+  "unitType": "Armored",
+  "cost": 98,
+  "movement": 2,
+  "strength": 53,
+  "requiredTech": "Computers",
+  "uniqueTo": "Egypt"
+ },
+ {
+  "name": "T-62 (North Korea)",
+  "unitType": "Armored",
+  "cost": 98,
+  "movement": 2,
+  "strength": 53,
+  "requiredTech": "Computers",
+  "uniqueTo": "North Korea"
+ },
+ {
+  "name": "T-72 Ural (Poland)",
+  "unitType": "Armored",
+  "cost": 122,
+  "movement": 2,
+  "strength": 64,
+  "requiredTech": "Robotics",
+  "uniqueTo": "Poland"
+ },
+ {
+  "name": "T-72 Ural (Czechoslovakia)",
+  "unitType": "Armored",
+  "cost": 122,
+  "movement": 2,
+  "strength": 64,
+  "requiredTech": "Robotics",
+  "uniqueTo": "Czechoslovakia"
+ },
+ {
+  "name": "T-72 Ural (Hungary)",
+  "unitType": "Armored",
+  "cost": 122,
+  "movement": 2,
+  "strength": 64,
+  "requiredTech": "Robotics",
+  "uniqueTo": "Hungary"
+ },
+ {
+  "name": "T-72 Ural (Romania)",
+  "unitType": "Armored",
+  "cost": 122,
+  "movement": 2,
+  "strength": 64,
+  "requiredTech": "Robotics",
+  "uniqueTo": "Romania"
+ },
+ {
+  "name": "T-72 Ural (Bulgaria)",
+  "unitType": "Armored",
+  "cost": 122,
+  "movement": 2,
+  "strength": 64,
+  "requiredTech": "Robotics",
+  "uniqueTo": "Bulgaria"
+ },
+ {
+  "name": "T-72 Ural (East Germany)",
+  "unitType": "Armored",
+  "cost": 122,
+  "movement": 2,
+  "strength": 64,
+  "requiredTech": "Robotics",
+  "uniqueTo": "East Germany"
+ },
+ {
+  "name": "T-72 Ural (India)",
+  "unitType": "Armored",
+  "cost": 122,
+  "movement": 2,
+  "strength": 64,
+  "requiredTech": "Robotics",
+  "uniqueTo": "India"
+ },
+ {
+  "name": "T-72 Ural (Yugoslavia)",
+  "unitType": "Armored",
+  "cost": 122,
+  "movement": 2,
+  "strength": 64,
+  "requiredTech": "Robotics",
+  "uniqueTo": "Yugoslavia"
+ },
+ {
+  "name": "T-72 Ural (Finland)",
+  "unitType": "Armored",
+  "cost": 122,
+  "movement": 2,
+  "strength": 64,
+  "requiredTech": "Robotics",
+  "uniqueTo": "Finland"
+ },
+ {
+  "name": "BMP-1 (Czechoslovakia)",
+  "unitType": "Armored",
+  "cost": 82,
+  "movement": 3,
+  "strength": 34,
+  "rangedStrength": 22,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Czechoslovakia"
+ },
+ {
+  "name": "BMP-1 (Egypt)",
+  "unitType": "Armored",
+  "cost": 82,
+  "movement": 3,
+  "strength": 34,
+  "rangedStrength": 22,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Egypt"
+ },
+ {
+  "name": "BMP-1 (Iran)",
+  "unitType": "Armored",
+  "cost": 82,
+  "movement": 3,
+  "strength": 34,
+  "rangedStrength": 22,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Iran"
+ },
+ {
+  "name": "BTR-60 (Bulgaria)",
+  "unitType": "Armored",
+  "cost": 68,
+  "movement": 3,
+  "strength": 30,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Bulgaria"
+ },
+ {
+  "name": "BTR-60 (East Germany)",
+  "unitType": "Armored",
+  "cost": 68,
+  "movement": 3,
+  "strength": 30,
+  "requiredTech": "Combustion",
+  "uniqueTo": "East Germany"
+ },
+ {
+  "name": "BTR-60 (Romania)",
+  "unitType": "Armored",
+  "cost": 68,
+  "movement": 3,
+  "strength": 30,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Romania"
+ },
+ {
+  "name": "BTR-60 (Finland)",
+  "unitType": "Armored",
+  "cost": 68,
+  "movement": 3,
+  "strength": 30,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Finland"
+ },
+ {
+  "name": "BTR-60 (Yugoslavia)",
+  "unitType": "Armored",
+  "cost": 68,
+  "movement": 3,
+  "strength": 30,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Yugoslavia"
+ },
+ {
+  "name": "MiG-21MF (Poland)",
+  "unitType": "Fighter",
+  "cost": 106,
+  "movement": 9,
+  "strength": 54,
+  "requiredTech": "Radar",
+  "uniqueTo": "Poland"
+ },
+ {
+  "name": "MiG-21MF (Hungary)",
+  "unitType": "Fighter",
+  "cost": 106,
+  "movement": 9,
+  "strength": 54,
+  "requiredTech": "Radar",
+  "uniqueTo": "Hungary"
+ },
+ {
+  "name": "MiG-21MF (Romania)",
+  "unitType": "Fighter",
+  "cost": 106,
+  "movement": 9,
+  "strength": 54,
+  "requiredTech": "Radar",
+  "uniqueTo": "Romania"
+ },
+ {
+  "name": "MiG-21MF (East Germany)",
+  "unitType": "Fighter",
+  "cost": 106,
+  "movement": 9,
+  "strength": 54,
+  "requiredTech": "Radar",
+  "uniqueTo": "East Germany"
+ },
+ {
+  "name": "MiG-21MF (India)",
+  "unitType": "Fighter",
+  "cost": 106,
+  "movement": 9,
+  "strength": 54,
+  "requiredTech": "Radar",
+  "uniqueTo": "India"
+ },
+ {
+  "name": "MiG-23MLD (Bulgaria)",
+  "unitType": "Fighter",
+  "cost": 132,
+  "movement": 10,
+  "strength": 66,
+  "requiredTech": "Robotics",
+  "uniqueTo": "Bulgaria"
+ },
+ {
+  "name": "MiG-29A Fulcrum (Poland)",
+  "unitType": "Fighter",
+  "cost": 150,
+  "movement": 10,
+  "strength": 74,
+  "requiredTech": "Robotics",
+  "uniqueTo": "Poland"
+ },
+ {
+  "name": "MiG-29A Fulcrum (East Germany)",
+  "unitType": "Fighter",
+  "cost": 150,
+  "movement": 10,
+  "strength": 74,
+  "requiredTech": "Robotics",
+  "uniqueTo": "East Germany"
+ },
+ {
+  "name": "MiG-29A Fulcrum (India)",
+  "unitType": "Fighter",
+  "cost": 150,
+  "movement": 10,
+  "strength": 74,
+  "requiredTech": "Robotics",
+  "uniqueTo": "India"
+ },
+ {
+  "name": "MiG-29A Fulcrum (North Korea)",
+  "unitType": "Fighter",
+  "cost": 150,
+  "movement": 10,
+  "strength": 74,
+  "requiredTech": "Robotics",
+  "uniqueTo": "North Korea"
+ },
+ {
+  "name": "MiG-29A Fulcrum (Yugoslavia)",
+  "unitType": "Fighter",
+  "cost": 150,
+  "movement": 10,
+  "strength": 74,
+  "requiredTech": "Robotics",
+  "uniqueTo": "Yugoslavia"
+ },
+ {
+  "name": "MiG-29A Fulcrum (Romania)",
+  "unitType": "Fighter",
+  "cost": 150,
+  "movement": 10,
+  "strength": 74,
+  "requiredTech": "Robotics",
+  "uniqueTo": "Romania"
+ },
+ {
+  "name": "Su-22M (Poland)",
+  "unitType": "Bomber",
+  "cost": 122,
+  "movement": 9,
+  "strength": 50,
+  "rangedStrength": 66,
+  "range": 2,
+  "requiredTech": "Computers",
+  "uniqueTo": "Poland"
+ },
+ {
+  "name": "Su-22M (Czechoslovakia)",
+  "unitType": "Bomber",
+  "cost": 122,
+  "movement": 9,
+  "strength": 50,
+  "rangedStrength": 66,
+  "range": 2,
+  "requiredTech": "Computers",
+  "uniqueTo": "Czechoslovakia"
+ },
+ {
+  "name": "Su-22M (Hungary)",
+  "unitType": "Bomber",
+  "cost": 122,
+  "movement": 9,
+  "strength": 50,
+  "rangedStrength": 66,
+  "range": 2,
+  "requiredTech": "Computers",
+  "uniqueTo": "Hungary"
+ },
+ {
+  "name": "Su-22M (East Germany)",
+  "unitType": "Bomber",
+  "cost": 122,
+  "movement": 9,
+  "strength": 50,
+  "rangedStrength": 66,
+  "range": 2,
+  "requiredTech": "Computers",
+  "uniqueTo": "East Germany"
+ },
+ {
+  "name": "Mi-24 Hind (Poland)",
+  "unitType": "Armored",
+  "cost": 112,
+  "movement": 4,
+  "strength": 50,
+  "rangedStrength": 40,
+  "range": 1,
+  "requiredTech": "Computers",
+  "uniqueTo": "Poland"
+ },
+ {
+  "name": "Mi-24 Hind (Czechoslovakia)",
+  "unitType": "Armored",
+  "cost": 112,
+  "movement": 4,
+  "strength": 50,
+  "rangedStrength": 40,
+  "range": 1,
+  "requiredTech": "Computers",
+  "uniqueTo": "Czechoslovakia"
+ },
+ {
+  "name": "Mi-24 Hind (Hungary)",
+  "unitType": "Armored",
+  "cost": 112,
+  "movement": 4,
+  "strength": 50,
+  "rangedStrength": 40,
+  "range": 1,
+  "requiredTech": "Computers",
+  "uniqueTo": "Hungary"
+ },
+ {
+  "name": "Mi-24 Hind (Bulgaria)",
+  "unitType": "Armored",
+  "cost": 112,
+  "movement": 4,
+  "strength": 50,
+  "rangedStrength": 40,
+  "range": 1,
+  "requiredTech": "Computers",
+  "uniqueTo": "Bulgaria"
+ },
+ {
+  "name": "Mi-24 Hind (East Germany)",
+  "unitType": "Armored",
+  "cost": 112,
+  "movement": 4,
+  "strength": 50,
+  "rangedStrength": 40,
+  "range": 1,
+  "requiredTech": "Computers",
+  "uniqueTo": "East Germany"
+ },
+ {
+  "name": "Mi-24 Hind (Cuba)",
+  "unitType": "Armored",
+  "cost": 112,
+  "movement": 4,
+  "strength": 50,
+  "rangedStrength": 40,
+  "range": 1,
+  "requiredTech": "Computers",
+  "uniqueTo": "Cuba"
+ },
+ {
+  "name": "Mi-24 Hind (India)",
+  "unitType": "Armored",
+  "cost": 112,
+  "movement": 4,
+  "strength": 50,
+  "rangedStrength": 40,
+  "range": 1,
+  "requiredTech": "Computers",
+  "uniqueTo": "India"
+ },
+ {
+  "name": "Mi-8 Hip (Poland)",
+  "unitType": "Armored",
+  "cost": 78,
+  "movement": 4,
+  "strength": 36,
+  "rangedStrength": 26,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Poland"
+ },
+ {
+  "name": "Mi-8 Hip (Czechoslovakia)",
+  "unitType": "Armored",
+  "cost": 78,
+  "movement": 4,
+  "strength": 36,
+  "rangedStrength": 26,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Czechoslovakia"
+ },
+ {
+  "name": "Mi-8 Hip (Hungary)",
+  "unitType": "Armored",
+  "cost": 78,
+  "movement": 4,
+  "strength": 36,
+  "rangedStrength": 26,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Hungary"
+ },
+ {
+  "name": "Mi-8 Hip (Romania)",
+  "unitType": "Armored",
+  "cost": 78,
+  "movement": 4,
+  "strength": 36,
+  "rangedStrength": 26,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Romania"
+ },
+ {
+  "name": "Mi-8 Hip (Bulgaria)",
+  "unitType": "Armored",
+  "cost": 78,
+  "movement": 4,
+  "strength": 36,
+  "rangedStrength": 26,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Bulgaria"
+ },
+ {
+  "name": "Mi-8 Hip (East Germany)",
+  "unitType": "Armored",
+  "cost": 78,
+  "movement": 4,
+  "strength": 36,
+  "rangedStrength": 26,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "East Germany"
+ },
+ {
+  "name": "Mi-8 Hip (Cuba)",
+  "unitType": "Armored",
+  "cost": 78,
+  "movement": 4,
+  "strength": 36,
+  "rangedStrength": 26,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Cuba"
+ },
+ {
+  "name": "Mi-8 Hip (Egypt)",
+  "unitType": "Armored",
+  "cost": 78,
+  "movement": 4,
+  "strength": 36,
+  "rangedStrength": 26,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Egypt"
+ },
+ {
+  "name": "Mi-8 Hip (India)",
+  "unitType": "Armored",
+  "cost": 78,
+  "movement": 4,
+  "strength": 36,
+  "rangedStrength": 26,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "India"
+ },
+ {
+  "name": "Mi-8 Hip (Finland)",
+  "unitType": "Armored",
+  "cost": 78,
+  "movement": 4,
+  "strength": 36,
+  "rangedStrength": 26,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Finland"
+ },
+ {
+  "name": "Mi-8 Hip (Yugoslavia)",
+  "unitType": "Armored",
+  "cost": 78,
+  "movement": 4,
+  "strength": 36,
+  "rangedStrength": 26,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Yugoslavia"
+ },
+ {
+  "name": "M48 Patton (West Germany)",
+  "unitType": "Armored",
+  "cost": 76,
+  "movement": 2,
+  "strength": 42,
+  "requiredTech": "Combustion",
+  "uniqueTo": "West Germany"
+ },
+ {
+  "name": "M48 Patton (Turkey)",
+  "unitType": "Armored",
+  "cost": 76,
+  "movement": 2,
+  "strength": 42,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Turkey"
+ },
+ {
+  "name": "M48 Patton (South Korea)",
+  "unitType": "Armored",
+  "cost": 76,
+  "movement": 2,
+  "strength": 42,
+  "requiredTech": "Combustion",
+  "uniqueTo": "South Korea"
+ },
+ {
+  "name": "M48 Patton (Spain)",
+  "unitType": "Armored",
+  "cost": 76,
+  "movement": 2,
+  "strength": 42,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Spain"
+ },
+ {
+  "name": "M48 Patton (Israel)",
+  "unitType": "Armored",
+  "cost": 76,
+  "movement": 2,
+  "strength": 42,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Israel"
+ },
+ {
+  "name": "M48 Patton (Iran)",
+  "unitType": "Armored",
+  "cost": 76,
+  "movement": 2,
+  "strength": 42,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Iran"
+ },
+ {
+  "name": "M60 Patton (Italy)",
+  "unitType": "Armored",
+  "cost": 96,
+  "movement": 2,
+  "strength": 52,
+  "requiredTech": "Computers",
+  "uniqueTo": "Italy"
+ },
+ {
+  "name": "M60 Patton (Israel)",
+  "unitType": "Armored",
+  "cost": 96,
+  "movement": 2,
+  "strength": 52,
+  "requiredTech": "Computers",
+  "uniqueTo": "Israel"
+ },
+ {
+  "name": "M60 Patton (Egypt)",
+  "unitType": "Armored",
+  "cost": 96,
+  "movement": 2,
+  "strength": 52,
+  "requiredTech": "Computers",
+  "uniqueTo": "Egypt"
+ },
+ {
+  "name": "M60 Patton (Turkey)",
+  "unitType": "Armored",
+  "cost": 96,
+  "movement": 2,
+  "strength": 52,
+  "requiredTech": "Computers",
+  "uniqueTo": "Turkey"
+ },
+ {
+  "name": "M60 Patton (Iran)",
+  "unitType": "Armored",
+  "cost": 96,
+  "movement": 2,
+  "strength": 52,
+  "requiredTech": "Computers",
+  "uniqueTo": "Iran"
+ },
+ {
+  "name": "M60 Patton (Austria)",
+  "unitType": "Armored",
+  "cost": 96,
+  "movement": 2,
+  "strength": 52,
+  "requiredTech": "Computers",
+  "uniqueTo": "Austria"
+ },
+ {
+  "name": "M113 (West Germany)",
+  "unitType": "Armored",
+  "cost": 62,
+  "movement": 3,
+  "strength": 28,
+  "requiredTech": "Combustion",
+  "uniqueTo": "West Germany"
+ },
+ {
+  "name": "M113 (Netherlands)",
+  "unitType": "Armored",
+  "cost": 62,
+  "movement": 3,
+  "strength": 28,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Netherlands"
+ },
+ {
+  "name": "Leopard 1 (Italy)",
+  "unitType": "Armored",
+  "cost": 102,
+  "movement": 2,
+  "strength": 54,
+  "requiredTech": "Computers",
+  "uniqueTo": "Italy"
+ },
+ {
+  "name": "Leopard 1 (Netherlands)",
+  "unitType": "Armored",
+  "cost": 102,
+  "movement": 2,
+  "strength": 54,
+  "requiredTech": "Computers",
+  "uniqueTo": "Netherlands"
+ },
+ {
+  "name": "Leopard 1 (Canada)",
+  "unitType": "Armored",
+  "cost": 102,
+  "movement": 2,
+  "strength": 54,
+  "requiredTech": "Computers",
+  "uniqueTo": "Canada"
+ },
+ {
+  "name": "Leopard 1 (Australia)",
+  "unitType": "Armored",
+  "cost": 102,
+  "movement": 2,
+  "strength": 54,
+  "requiredTech": "Computers",
+  "uniqueTo": "Australia"
+ },
+ {
+  "name": "Leopard 1 (Turkey)",
+  "unitType": "Armored",
+  "cost": 102,
+  "movement": 2,
+  "strength": 54,
+  "requiredTech": "Computers",
+  "uniqueTo": "Turkey"
+ },
+ {
+  "name": "F-4E Phantom II (West Germany)",
+  "unitType": "Fighter",
+  "cost": 122,
+  "movement": 9,
+  "strength": 61,
+  "requiredTech": "Computers",
+  "uniqueTo": "West Germany"
+ },
+ {
+  "name": "F-4E Phantom II (Israel)",
+  "unitType": "Fighter",
+  "cost": 122,
+  "movement": 9,
+  "strength": 61,
+  "requiredTech": "Computers",
+  "uniqueTo": "Israel"
+ },
+ {
+  "name": "F-4E Phantom II (Turkey)",
+  "unitType": "Fighter",
+  "cost": 122,
+  "movement": 9,
+  "strength": 61,
+  "requiredTech": "Computers",
+  "uniqueTo": "Turkey"
+ },
+ {
+  "name": "F-4E Phantom II (Japan)",
+  "unitType": "Fighter",
+  "cost": 122,
+  "movement": 9,
+  "strength": 61,
+  "requiredTech": "Computers",
+  "uniqueTo": "Japan"
+ },
+ {
+  "name": "F-4E Phantom II (South Korea)",
+  "unitType": "Fighter",
+  "cost": 122,
+  "movement": 9,
+  "strength": 61,
+  "requiredTech": "Computers",
+  "uniqueTo": "South Korea"
+ },
+ {
+  "name": "F-4E Phantom II (Egypt)",
+  "unitType": "Fighter",
+  "cost": 122,
+  "movement": 9,
+  "strength": 61,
+  "requiredTech": "Computers",
+  "uniqueTo": "Egypt"
+ },
+ {
+  "name": "F-16A Fighting Falcon (Israel)",
+  "unitType": "Fighter",
+  "cost": 134,
+  "movement": 10,
+  "strength": 67,
+  "requiredTech": "Robotics",
+  "uniqueTo": "Israel"
+ },
+ {
+  "name": "F-16A Fighting Falcon (Egypt)",
+  "unitType": "Fighter",
+  "cost": 134,
+  "movement": 10,
+  "strength": 67,
+  "requiredTech": "Robotics",
+  "uniqueTo": "Egypt"
+ },
+ {
+  "name": "F-16A Fighting Falcon (Turkey)",
+  "unitType": "Fighter",
+  "cost": 134,
+  "movement": 10,
+  "strength": 67,
+  "requiredTech": "Robotics",
+  "uniqueTo": "Turkey"
+ },
+ {
+  "name": "F-16A Fighting Falcon (Portugal)",
+  "unitType": "Fighter",
+  "cost": 134,
+  "movement": 10,
+  "strength": 67,
+  "requiredTech": "Robotics",
+  "uniqueTo": "Portugal"
+ },
+ {
+  "name": "F-86 Sabre (Japan)",
+  "unitType": "Fighter",
+  "cost": 60,
+  "movement": 8,
+  "strength": 35,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Japan"
+ },
+ {
+  "name": "F-86 Sabre (Spain)",
+  "unitType": "Fighter",
+  "cost": 60,
+  "movement": 8,
+  "strength": 35,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Spain"
+ },
+ {
+  "name": "F-86 Sabre (Portugal)",
+  "unitType": "Fighter",
+  "cost": 60,
+  "movement": 8,
+  "strength": 35,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Portugal"
+ },
+ {
+  "name": "F-86 Sabre (Turkey)",
+  "unitType": "Fighter",
+  "cost": 60,
+  "movement": 8,
+  "strength": 35,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Turkey"
+ },
+ {
+  "name": "F-86 Sabre (Argentina)",
+  "unitType": "Fighter",
+  "cost": 60,
+  "movement": 8,
+  "strength": 35,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Argentina"
+ },
+ {
+  "name": "UH-1 Iroquois (West Germany)",
+  "unitType": "Armored",
+  "cost": 74,
+  "movement": 4,
+  "strength": 34,
+  "rangedStrength": 24,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "West Germany"
+ },
+ {
+  "name": "UH-1 Iroquois (Italy)",
+  "unitType": "Armored",
+  "cost": 74,
+  "movement": 4,
+  "strength": 34,
+  "rangedStrength": 24,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Italy"
+ },
+ {
+  "name": "UH-1 Iroquois (Australia)",
+  "unitType": "Armored",
+  "cost": 74,
+  "movement": 4,
+  "strength": 34,
+  "rangedStrength": 24,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Australia"
+ },
+ {
+  "name": "UH-1 Iroquois (Brazil)",
+  "unitType": "Armored",
+  "cost": 74,
+  "movement": 4,
+  "strength": 34,
+  "rangedStrength": 24,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Brazil"
+ },
+ {
+  "name": "UH-1 Iroquois (Turkey)",
+  "unitType": "Armored",
+  "cost": 74,
+  "movement": 4,
+  "strength": 34,
+  "rangedStrength": 24,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Turkey"
+ },
+ {
+  "name": "UH-1 Iroquois (South Korea)",
+  "unitType": "Armored",
+  "cost": 74,
+  "movement": 4,
+  "strength": 34,
+  "rangedStrength": 24,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "South Korea"
+ },
+ {
+  "name": "UH-1 Iroquois (Japan)",
+  "unitType": "Armored",
+  "cost": 74,
+  "movement": 4,
+  "strength": 34,
+  "rangedStrength": 24,
+  "range": 1,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Japan"
+ },
+ {
+  "name": "CH-47 Chinook (United Kingdom)",
+  "unitType": "Fighter",
+  "cost": 180,
+  "movement": 9,
+  "strength": 30,
+  "rangedStrength": 20,
+  "range": 3,
+  "requiredTech": "Air Mobility Command",
+  "civilopediaText": [
+   {
+    "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+   }
+  ],
+  "uniqueTo": "United Kingdom"
+ },
+ {
+  "name": "CH-47 Chinook (Japan)",
+  "unitType": "Fighter",
+  "cost": 180,
+  "movement": 9,
+  "strength": 30,
+  "rangedStrength": 20,
+  "range": 3,
+  "requiredTech": "Air Mobility Command",
+  "civilopediaText": [
+   {
+    "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+   }
+  ],
+  "uniqueTo": "Japan"
+ },
+ {
+  "name": "CH-47 Chinook (Italy)",
+  "unitType": "Fighter",
+  "cost": 180,
+  "movement": 9,
+  "strength": 30,
+  "rangedStrength": 20,
+  "range": 3,
+  "requiredTech": "Air Mobility Command",
+  "civilopediaText": [
+   {
+    "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+   }
+  ],
+  "uniqueTo": "Italy"
+ },
+ {
+  "name": "CH-47 Chinook (Spain)",
+  "unitType": "Fighter",
+  "cost": 180,
+  "movement": 9,
+  "strength": 30,
+  "rangedStrength": 20,
+  "range": 3,
+  "requiredTech": "Air Mobility Command",
+  "civilopediaText": [
+   {
+    "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+   }
+  ],
+  "uniqueTo": "Spain"
+ },
+ {
+  "name": "CH-47 Chinook (Australia)",
+  "unitType": "Fighter",
+  "cost": 180,
+  "movement": 9,
+  "strength": 30,
+  "rangedStrength": 20,
+  "range": 3,
+  "requiredTech": "Air Mobility Command",
+  "civilopediaText": [
+   {
+    "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+   }
+  ],
+  "uniqueTo": "Australia"
+ },
+ {
+  "name": "CH-47 Chinook (Argentina)",
+  "unitType": "Fighter",
+  "cost": 180,
+  "movement": 9,
+  "strength": 30,
+  "rangedStrength": 20,
+  "range": 3,
+  "requiredTech": "Air Mobility Command",
+  "civilopediaText": [
+   {
+    "text": "Representative late-Cold-War aviation platform. Some entries are prototypes or development programmes and are not treated as operational before their historical introduction."
+   }
+  ],
+  "uniqueTo": "Argentina"
+ },
+ {
+  "name": "Centurion Mk 3 (Israel)",
+  "unitType": "Armored",
+  "cost": 70,
+  "movement": 2,
+  "strength": 39,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Israel"
+ },
+ {
+  "name": "Centurion Mk 3 (India)",
+  "unitType": "Armored",
+  "cost": 70,
+  "movement": 2,
+  "strength": 39,
+  "requiredTech": "Combustion",
+  "uniqueTo": "India"
+ },
+ {
+  "name": "Centurion Mk 3 (Sweden)",
+  "unitType": "Armored",
+  "cost": 70,
+  "movement": 2,
+  "strength": 39,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Sweden"
+ },
+ {
+  "name": "Centurion Mk 3 (Switzerland)",
+  "unitType": "Armored",
+  "cost": 70,
+  "movement": 2,
+  "strength": 39,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Switzerland"
+ },
+ {
+  "name": "Centurion Mk 3 (Netherlands)",
+  "unitType": "Armored",
+  "cost": 70,
+  "movement": 2,
+  "strength": 39,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Netherlands"
+ },
+ {
+  "name": "Centurion Mk 3 (Canada)",
+  "unitType": "Armored",
+  "cost": 70,
+  "movement": 2,
+  "strength": 39,
+  "requiredTech": "Combustion",
+  "uniqueTo": "Canada"
+ },
+ {
+  "name": "Mirage III (Israel)",
+  "unitType": "Fighter",
+  "cost": 96,
+  "movement": 9,
+  "strength": 50,
+  "requiredTech": "Radar",
+  "uniqueTo": "Israel"
+ },
+ {
+  "name": "Mirage III (Australia)",
+  "unitType": "Fighter",
+  "cost": 96,
+  "movement": 9,
+  "strength": 50,
+  "requiredTech": "Radar",
+  "uniqueTo": "Australia"
+ },
+ {
+  "name": "Mirage III (Brazil)",
+  "unitType": "Fighter",
+  "cost": 96,
+  "movement": 9,
+  "strength": 50,
+  "requiredTech": "Radar",
+  "uniqueTo": "Brazil"
+ },
+ {
+  "name": "Mirage III (Argentina)",
+  "unitType": "Fighter",
+  "cost": 96,
+  "movement": 9,
+  "strength": 50,
+  "requiredTech": "Radar",
+  "uniqueTo": "Argentina"
+ },
+ {
+  "name": "Mirage III (Switzerland)",
+  "unitType": "Fighter",
+  "cost": 96,
+  "movement": 9,
+  "strength": 50,
+  "requiredTech": "Radar",
+  "uniqueTo": "Switzerland"
+ },
+ {
+  "name": "Mirage III (Spain)",
+  "unitType": "Fighter",
+  "cost": 96,
+  "movement": 9,
+  "strength": 50,
+  "requiredTech": "Radar",
+  "uniqueTo": "Spain"
+ },
+ {
+  "name": "M109 155 mm Self-Propelled Howitzer (West Germany)",
+  "unitType": "Siege",
+  "cost": 105,
+  "movement": 2,
+  "strength": 24,
+  "rangedStrength": 42,
+  "range": 2,
+  "requiredTech": "Self-Propelled Artillery",
+  "civilopediaText": [
+   {
+    "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+   }
+  ],
+  "uniqueTo": "West Germany"
+ },
+ {
+  "name": "M109 155 mm Self-Propelled Howitzer (United Kingdom)",
+  "unitType": "Siege",
+  "cost": 105,
+  "movement": 2,
+  "strength": 24,
+  "rangedStrength": 42,
+  "range": 2,
+  "requiredTech": "Self-Propelled Artillery",
+  "civilopediaText": [
+   {
+    "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+   }
+  ],
+  "uniqueTo": "United Kingdom"
+ },
+ {
+  "name": "M109 155 mm Self-Propelled Howitzer (Italy)",
+  "unitType": "Siege",
+  "cost": 105,
+  "movement": 2,
+  "strength": 24,
+  "rangedStrength": 42,
+  "range": 2,
+  "requiredTech": "Self-Propelled Artillery",
+  "civilopediaText": [
+   {
+    "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+   }
+  ],
+  "uniqueTo": "Italy"
+ },
+ {
+  "name": "M109 155 mm Self-Propelled Howitzer (Canada)",
+  "unitType": "Siege",
+  "cost": 105,
+  "movement": 2,
+  "strength": 24,
+  "rangedStrength": 42,
+  "range": 2,
+  "requiredTech": "Self-Propelled Artillery",
+  "civilopediaText": [
+   {
+    "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+   }
+  ],
+  "uniqueTo": "Canada"
+ },
+ {
+  "name": "M109 155 mm Self-Propelled Howitzer (Netherlands)",
+  "unitType": "Siege",
+  "cost": 105,
+  "movement": 2,
+  "strength": 24,
+  "rangedStrength": 42,
+  "range": 2,
+  "requiredTech": "Self-Propelled Artillery",
+  "civilopediaText": [
+   {
+    "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+   }
+  ],
+  "uniqueTo": "Netherlands"
+ },
+ {
+  "name": "M109 155 mm Self-Propelled Howitzer (Israel)",
+  "unitType": "Siege",
+  "cost": 105,
+  "movement": 2,
+  "strength": 24,
+  "rangedStrength": 42,
+  "range": 2,
+  "requiredTech": "Self-Propelled Artillery",
+  "civilopediaText": [
+   {
+    "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+   }
+  ],
+  "uniqueTo": "Israel"
+ },
+ {
+  "name": "M109 155 mm Self-Propelled Howitzer (Switzerland)",
+  "unitType": "Siege",
+  "cost": 105,
+  "movement": 2,
+  "strength": 24,
+  "rangedStrength": 42,
+  "range": 2,
+  "requiredTech": "Self-Propelled Artillery",
+  "civilopediaText": [
+   {
+    "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+   }
+  ],
+  "uniqueTo": "Switzerland"
+ },
+ {
+  "name": "M109 155 mm Self-Propelled Howitzer (Austria)",
+  "unitType": "Siege",
+  "cost": 105,
+  "movement": 2,
+  "strength": 24,
+  "rangedStrength": 42,
+  "range": 2,
+  "requiredTech": "Self-Propelled Artillery",
+  "civilopediaText": [
+   {
+    "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+   }
+  ],
+  "uniqueTo": "Austria"
+ },
+ {
+  "name": "BM-21 Grad (Hungary)",
+  "unitType": "Siege",
+  "cost": 105,
+  "movement": 2,
+  "strength": 20,
+  "rangedStrength": 48,
+  "range": 2,
+  "requiredTech": "Multiple Rocket Launcher Systems",
+  "civilopediaText": [
+   {
+    "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+   }
+  ],
+  "uniqueTo": "Hungary"
+ },
+ {
+  "name": "BM-21 Grad (Bulgaria)",
+  "unitType": "Siege",
+  "cost": 105,
+  "movement": 2,
+  "strength": 20,
+  "rangedStrength": 48,
+  "range": 2,
+  "requiredTech": "Multiple Rocket Launcher Systems",
+  "civilopediaText": [
+   {
+    "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+   }
+  ],
+  "uniqueTo": "Bulgaria"
+ },
+ {
+  "name": "BM-21 Grad (East Germany)",
+  "unitType": "Siege",
+  "cost": 105,
+  "movement": 2,
+  "strength": 20,
+  "rangedStrength": 48,
+  "range": 2,
+  "requiredTech": "Multiple Rocket Launcher Systems",
+  "civilopediaText": [
+   {
+    "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+   }
+  ],
+  "uniqueTo": "East Germany"
+ },
+ {
+  "name": "BM-21 Grad (Cuba)",
+  "unitType": "Siege",
+  "cost": 105,
+  "movement": 2,
+  "strength": 20,
+  "rangedStrength": 48,
+  "range": 2,
+  "requiredTech": "Multiple Rocket Launcher Systems",
+  "civilopediaText": [
+   {
+    "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+   }
+  ],
+  "uniqueTo": "Cuba"
+ },
+ {
+  "name": "BM-21 Grad (Egypt)",
+  "unitType": "Siege",
+  "cost": 105,
+  "movement": 2,
+  "strength": 20,
+  "rangedStrength": 48,
+  "range": 2,
+  "requiredTech": "Multiple Rocket Launcher Systems",
+  "civilopediaText": [
+   {
+    "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+   }
+  ],
+  "uniqueTo": "Egypt"
+ },
+ {
+  "name": "BM-21 Grad (India)",
+  "unitType": "Siege",
+  "cost": 105,
+  "movement": 2,
+  "strength": 20,
+  "rangedStrength": 48,
+  "range": 2,
+  "requiredTech": "Multiple Rocket Launcher Systems",
+  "civilopediaText": [
+   {
+    "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+   }
+  ],
+  "uniqueTo": "India"
+ },
+ {
+  "name": "BM-21 Grad (Iran)",
+  "unitType": "Siege",
+  "cost": 105,
+  "movement": 2,
+  "strength": 20,
+  "rangedStrength": 48,
+  "range": 2,
+  "requiredTech": "Multiple Rocket Launcher Systems",
+  "civilopediaText": [
+   {
+    "text": "Cold War artillery or missile-launch system. Values are abstract gameplay representations, not real-world performance specifications."
+   }
+  ],
+  "uniqueTo": "Iran"
  }
 ]
